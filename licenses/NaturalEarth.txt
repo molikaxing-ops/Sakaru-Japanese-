@@ -1,0 +1,5 @@
+Map outline of Japan (app/src/main/assets/japan_map.txt)
+
+Derived from Natural Earth (https://www.naturalearthdata.com/) land polygons.
+Natural Earth data is in the public domain. No attribution is required; it is given here as a courtesy.
+The outline was simplified (about 700 points) for the illustrated Explorer map.

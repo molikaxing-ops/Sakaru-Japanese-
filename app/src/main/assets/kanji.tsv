@@ -1,0 +1,111 @@
+1	一	one	イチ、イツ	ひと-つ	一月=いちがつ=ichigatsu=January;一つ=ひとつ=hitotsu=one thing	りんごを一つください。	りんご を ひとつ ください。	Ringo o hitotsu kudasai.	One apple, please.
+1	二	two	ニ	ふた-つ	二月=にがつ=nigatsu=February;二人=ふたり=futari=two people	二月は寒いです。	にがつ は さむい です。	Nigatsu wa samui desu.	February is cold.
+1	三	three	サン	みっ-つ	三月=さんがつ=sangatsu=March;三日=みっか=mikka=third day	三月に卒業します。	さんがつ に そつぎょう します。	Sangatsu ni sotsugyou shimasu.	I graduate in March.
+1	四	four	シ	よん、よっ-つ	四月=しがつ=shigatsu=April;四つ=よっつ=yottsu=four things	四月は暖かいです。	しがつ は あたたかい です。	Shigatsu wa atatakai desu.	April is warm.
+1	五	five	ゴ	いつ-つ	五月=ごがつ=gogatsu=May;五日=いつか=itsuka=fifth day	五月五日は休みです。	ごがつ いつか は やすみ です。	Gogatsu itsuka wa yasumi desu.	May 5th is a holiday.
+1	六	six	ロク	むっ-つ	六月=ろくがつ=rokugatsu=June;六百=ろっぴゃく=roppyaku=six hundred	六月は雨が多いです。	ろくがつ は あめ が おおい です。	Rokugatsu wa ame ga ooi desu.	June is rainy.
+1	七	seven	シチ	なな-つ	七月=しちがつ=shichigatsu=July;七つ=ななつ=nanatsu=seven things	七月に海へ行きます。	しちがつ に うみ へ いきます。	Shichigatsu ni umi e ikimasu.	I go to the sea in July.
+1	八	eight	ハチ	やっ-つ	八月=はちがつ=hachigatsu=August;八百屋=やおや=yaoya=greengrocer	八月はとても暑いです。	はちがつ は とても あつい です。	Hachigatsu wa totemo atsui desu.	August is very hot.
+1	九	nine	キュウ、ク	ここの-つ	九月=くがつ=kugatsu=September;九つ=ここのつ=kokonotsu=nine things	九月から学校です。	くがつ から がっこう です。	Kugatsu kara gakkou desu.	School starts in September.
+1	十	ten	ジュウ	とお	十月=じゅうがつ=juugatsu=October;十日=とおか=tooka=tenth day	十月は涼しいです。	じゅうがつ は すずしい です。	Juugatsu wa suzushii desu.	October is cool.
+1	百	hundred	ヒャク		百円=ひゃくえん=hyakuen=100 yen;三百=さんびゃく=sanbyaku=three hundred	これは百円です。	これ は ひゃくえん です。	Kore wa hyakuen desu.	This is 100 yen.
+1	千	thousand	セン	ち	千円=せんえん=sen'en=1,000 yen;三千=さんぜん=sanzen=three thousand	切符は千円です。	きっぷ は せんえん です。	Kippu wa sen'en desu.	The ticket is 1,000 yen.
+1	万	ten thousand	マン、バン		一万=いちまん=ichiman=ten thousand;万年筆=まんねんひつ=mannenhitsu=fountain pen	一万円を両替します。	いちまんえん を りょうがえ します。	Ichiman'en o ryougae shimasu.	I'll change a 10,000 yen note.
+1	円	yen; circle	エン	まる-い	百円=ひゃくえん=hyakuen=100 yen;円い=まるい=marui=round	水は百円です。	みず は ひゃくえん です。	Mizu wa hyakuen desu.	The water is 100 yen.
+2	日	day; sun	ニチ、ジツ	ひ、か	日本=にほん=nihon=Japan;毎日=まいにち=mainichi=every day	今日はいい日です。	きょう は いい ひ です。	Kyou wa ii hi desu.	Today is a good day.
+2	月	month; moon	ゲツ、ガツ	つき	今月=こんげつ=kongetsu=this month;月曜日=げつようび=getsuyoubi=Monday	月がきれいです。	つき が きれい です。	Tsuki ga kirei desu.	The moon is beautiful.
+2	火	fire	カ	ひ	火曜日=かようび=kayoubi=Tuesday;花火=はなび=hanabi=fireworks	夏に花火を見ます。	なつ に はなび を みます。	Natsu ni hanabi o mimasu.	We watch fireworks in summer.
+2	水	water	スイ	みず	水曜日=すいようび=suiyoubi=Wednesday;水道=すいどう=suidou=water supply	冷たい水を飲みます。	つめたい みず を のみます。	Tsumetai mizu o nomimasu.	I drink cold water.
+2	木	tree; wood	モク、ボク	き	木曜日=もくようび=mokuyoubi=Thursday;木=き=ki=tree	大きい木があります。	おおきい き が あります。	Ookii ki ga arimasu.	There is a big tree.
+2	金	gold; money	キン	かね	金曜日=きんようび=kin'youbi=Friday;お金=おかね=okane=money	お金を払います。	おかね を はらいます。	Okane o haraimasu.	I pay money.
+2	土	soil; earth	ド、ト	つち	土曜日=どようび=doyoubi=Saturday;土地=とち=tochi=land	土曜日は暇です。	どようび は ひま です。	Doyoubi wa hima desu.	I'm free on Saturday.
+2	年	year	ネン	とし	今年=ことし=kotoshi=this year;来年=らいねん=rainen=next year	来年は大学生です。	らいねん は だいがくせい です。	Rainen wa daigakusei desu.	Next year I'll be a university student.
+2	時	time; hour	ジ	とき	時間=じかん=jikan=time;時計=とけい=tokei=clock	今、何時ですか。	いま、 なんじ です か。	Ima, nanji desu ka.	What time is it now?
+2	分	minute; part; understand	ブン、フン	わ-かる	半分=はんぶん=hanbun=half;分かる=わかる=wakaru=to understand	よく分かりました。	よく わかりました。	Yoku wakarimashita.	I understood well.
+2	半	half	ハン	なか-ば	半分=はんぶん=hanbun=half;半年=はんとし=hantoshi=half a year	九時半に始まります。	くじはん に はじまります。	Kujihan ni hajimarimasu.	It starts at 9:30.
+2	今	now	コン、キン	いま	今日=きょう=kyou=today;今週=こんしゅう=konshuu=this week	今週は忙しいです。	こんしゅう は いそがしい です。	Konshuu wa isogashii desu.	I'm busy this week.
+2	週	week	シュウ		毎週=まいしゅう=maishuu=every week;一週間=いっしゅうかん=isshuukan=one week	毎週テニスをします。	まいしゅう テニス を します。	Maishuu tenisu o shimasu.	I play tennis every week.
+2	毎	every	マイ		毎朝=まいあさ=maiasa=every morning;毎晩=まいばん=maiban=every night	毎朝走ります。	まいあさ はしります。	Maiasa hashirimasu.	I run every morning.
+3	人	person	ジン、ニン	ひと	日本人=にほんじん=nihonjin=Japanese person;三人=さんにん=sannin=three people	あの人は日本人です。	あの ひと は にほんじん です。	Ano hito wa nihonjin desu.	That person is Japanese.
+3	男	man	ダン、ナン	おとこ	男の子=おとこのこ=otokonoko=boy;男性=だんせい=dansei=male	男の子が走っています。	おとこのこ が はしって います。	Otokonoko ga hashitte imasu.	A boy is running.
+3	女	woman	ジョ、ニョ	おんな	女の子=おんなのこ=onnanoko=girl;女性=じょせい=josei=female	あの女の人は先生です。	あの おんな の ひと は せんせい です。	Ano onna no hito wa sensei desu.	That woman is a teacher.
+3	子	child	シ、ス	こ	子供=こども=kodomo=child;女の子=おんなのこ=onnanoko=girl	子供が三人います。	こども が さんにん います。	Kodomo ga sannin imasu.	I have three children.
+3	父	father	フ	ちち	お父さん=おとうさん=otousan=father;祖父=そふ=sofu=grandfather	父は忙しいです。	ちち は いそがしい です。	Chichi wa isogashii desu.	My father is busy.
+3	母	mother	ボ	はは	お母さん=おかあさん=okaasan=mother;母国=ぼこく=bokoku=home country	母に電話します。	はは に でんわ します。	Haha ni denwa shimasu.	I call my mother.
+3	友	friend	ユウ	とも	友達=ともだち=tomodachi=friend;友人=ゆうじん=yuujin=friend (formal)	友達と遊びます。	ともだち と あそびます。	Tomodachi to asobimasu.	I hang out with friends.
+3	先	previous; ahead	セン	さき	先生=せんせい=sensei=teacher;先週=せんしゅう=senshuu=last week	お先に失礼します。	おさき に しつれい します。	Osaki ni shitsurei shimasu.	Excuse me for leaving first.
+3	生	life; birth	セイ、ショウ	い-きる、う-まれる、なま	学生=がくせい=gakusei=student;先生=せんせい=sensei=teacher	東京で生まれました。	とうきょう で うまれました。	Toukyou de umaremashita.	I was born in Tokyo.
+3	学	study	ガク	まな-ぶ	学校=がっこう=gakkou=school;大学=だいがく=daigaku=university	大学で学びます。	だいがく で まなびます。	Daigaku de manabimasu.	I study at university.
+3	校	school	コウ		学校=がっこう=gakkou=school;高校=こうこう=koukou=high school	学校は楽しいです。	がっこう は たのしい です。	Gakkou wa tanoshii desu.	School is fun.
+3	名	name; famous	メイ、ミョウ	な	名前=なまえ=namae=name;有名=ゆうめい=yuumei=famous	富士山は有名です。	ふじさん は ゆうめい です。	Fujisan wa yuumei desu.	Mt. Fuji is famous.
+3	本	book; origin	ホン	もと	日本=にほん=nihon=Japan;本屋=ほんや=hon'ya=bookstore	本屋で本を買います。	ほんや で ほん を かいます。	Hon'ya de hon o kaimasu.	I buy a book at the bookstore.
+4	大	big	ダイ、タイ	おお-きい	大きい=おおきい=ookii=big;大学=だいがく=daigaku=university	大きい犬ですね。	おおきい いぬ です ね。	Ookii inu desu ne.	What a big dog.
+4	小	small	ショウ	ちい-さい、こ	小さい=ちいさい=chiisai=small;小学校=しょうがっこう=shougakkou=elementary school	小さい花が咲きました。	ちいさい はな が さきました。	Chiisai hana ga sakimashita.	A small flower bloomed.
+4	高	high; expensive	コウ	たか-い	高い=たかい=takai=high, expensive;高校=こうこう=koukou=high school	あの山は高いです。	あの やま は たかい です。	Ano yama wa takai desu.	That mountain is high.
+4	安	cheap; safe	アン	やす-い	安い=やすい=yasui=cheap;安心=あんしん=anshin=relief	この店は安いです。	この みせ は やすい です。	Kono mise wa yasui desu.	This shop is cheap.
+4	新	new	シン	あたら-しい	新しい=あたらしい=atarashii=new;新聞=しんぶん=shinbun=newspaper	新しい車を買いました。	あたらしい くるま を かいました。	Atarashii kuruma o kaimashita.	I bought a new car.
+4	古	old (things)	コ	ふる-い	古い=ふるい=furui=old;中古=ちゅうこ=chuuko=secondhand	京都には古い寺があります。	きょうと に は ふるい てら が あります。	Kyouto ni wa furui tera ga arimasu.	Kyoto has old temples.
+4	長	long; chief	チョウ	なが-い	長い=ながい=nagai=long;社長=しゃちょう=shachou=company president	長い川です。	ながい かわ です。	Nagai kawa desu.	It is a long river.
+4	多	many	タ	おお-い	多い=おおい=ooi=many;多分=たぶん=tabun=probably	東京は人が多いです。	とうきょう は ひと が おおい です。	Toukyou wa hito ga ooi desu.	Tokyo has many people.
+4	少	few	ショウ	すく-ない、すこ-し	少ない=すくない=sukunai=few;少し=すこし=sukoshi=a little	今日は客が少ないです。	きょう は きゃく が すくない です。	Kyou wa kyaku ga sukunai desu.	There are few customers today.
+4	白	white	ハク、ビャク	しろ、しろ-い	白い=しろい=shiroi=white;白紙=はくし=hakushi=blank paper	白い雪が降ります。	しろい ゆき が ふります。	Shiroi yuki ga furimasu.	White snow falls.
+4	上	up; above	ジョウ	うえ、あ-げる	上手=じょうず=jouzu=skillful;上着=うわぎ=uwagi=jacket	机の上に本があります。	つくえ の うえ に ほん が あります。	Tsukue no ue ni hon ga arimasu.	There is a book on the desk.
+4	下	down; below	カ、ゲ	した、さ-がる、くだ-さる	下手=へた=heta=unskillful;地下鉄=ちかてつ=chikatetsu=subway	椅子の下に猫がいます。	いす の した に ねこ が います。	Isu no shita ni neko ga imasu.	There is a cat under the chair.
+4	中	middle; inside	チュウ	なか	中国=ちゅうごく=chuugoku=China;一日中=いちにちじゅう=ichinichijuu=all day	箱の中は空です。	はこ の なか は から です。	Hako no naka wa kara desu.	The box is empty inside.
+4	外	outside	ガイ、ゲ	そと、ほか	外国=がいこく=gaikoku=foreign country;外国人=がいこくじん=gaikokujin=foreigner	外は寒いです。	そと は さむい です。	Soto wa samui desu.	It's cold outside.
+4	右	right	ウ、ユウ	みぎ	右手=みぎて=migite=right hand;左右=さゆう=sayuu=left and right	右に曲がります。	みぎ に まがります。	Migi ni magarimasu.	I turn right.
+4	左	left	サ	ひだり	左手=ひだりて=hidarite=left hand;左側=ひだりがわ=hidarigawa=left side	左を見てください。	ひだり を みて ください。	Hidari o mite kudasai.	Please look left.
+4	前	before; front	ゼン	まえ	午前=ごぜん=gozen=a.m.;名前=なまえ=namae=name	駅の前で会いましょう。	えき の まえ で あいましょう。	Eki no mae de aimashou.	Let's meet in front of the station.
+4	後	after; behind	ゴ、コウ	うし-ろ、あと	午後=ごご=gogo=p.m.;後ろ=うしろ=ushiro=behind	食事の後で勉強します。	しょくじ の あと で べんきょう します。	Shokuji no ato de benkyou shimasu.	I study after the meal.
+4	午	noon	ゴ		午前=ごぜん=gozen=a.m.;午後=ごご=gogo=p.m.	午後は暇です。	ごご は ひま です。	Gogo wa hima desu.	I'm free in the afternoon.
+4	東	east	トウ	ひがし	東京=とうきょう=toukyou=Tokyo;東口=ひがしぐち=higashiguchi=east exit	太陽は東から昇ります。	たいよう は ひがし から のぼります。	Taiyou wa higashi kara noborimasu.	The sun rises in the east.
+4	西	west	セイ、サイ	にし	西口=にしぐち=nishiguchi=west exit;関西=かんさい=kansai=Kansai region	西口で待っています。	にしぐち で まって います。	Nishiguchi de matte imasu.	I'm waiting at the west exit.
+4	南	south	ナン	みなみ	南口=みなみぐち=minamiguchi=south exit;南米=なんべい=nanbei=South America	南の島へ行きたいです。	みなみ の しま へ いきたい です。	Minami no shima e ikitai desu.	I want to go to a southern island.
+4	北	north	ホク	きた	北海道=ほっかいどう=hokkaidou=Hokkaido;北口=きたぐち=kitaguchi=north exit	北海道は寒いです。	ほっかいどう は さむい です。	Hokkaidou wa samui desu.	Hokkaido is cold.
+5	山	mountain	サン	やま	富士山=ふじさん=fujisan=Mt. Fuji;火山=かざん=kazan=volcano	山に登ります。	やま に のぼります。	Yama ni noborimasu.	I climb mountains.
+5	川	river	セン	かわ	川口=かわぐち=kawaguchi=river mouth;小川=おがわ=ogawa=stream	川で泳ぎます。	かわ で およぎます。	Kawa de oyogimasu.	I swim in the river.
+5	天	heaven; sky	テン	あま	天気=てんき=tenki=weather;天才=てんさい=tensai=genius	今日は天気がいいです。	きょう は てんき が いい です。	Kyou wa tenki ga ii desu.	The weather is good today.
+5	気	spirit; air	キ、ケ		元気=げんき=genki=healthy;電気=でんき=denki=electricity	電気をつけてください。	でんき を つけて ください。	Denki o tsukete kudasai.	Please turn on the light.
+5	雨	rain	ウ	あめ	大雨=おおあめ=ooame=heavy rain;雨天=うてん=uten=rainy weather	雨が降っています。	あめ が ふって います。	Ame ga futte imasu.	It's raining.
+5	花	flower	カ	はな	花火=はなび=hanabi=fireworks;花見=はなみ=hanami=flower viewing	春は花見をします。	はる は はなみ を します。	Haru wa hanami o shimasu.	We view blossoms in spring.
+5	空	sky; empty	クウ	そら、あ-く、から	空港=くうこう=kuukou=airport;空気=くうき=kuuki=air	空が青いです。	そら が あおい です。	Sora ga aoi desu.	The sky is blue.
+5	車	car	シャ	くるま	電車=でんしゃ=densha=train;自転車=じてんしゃ=jitensha=bicycle	車で行きます。	くるま で いきます。	Kuruma de ikimasu.	I go by car.
+5	電	electricity	デン		電話=でんわ=denwa=telephone;電車=でんしゃ=densha=train	電話番号を教えてください。	でんわばんごう を おしえて ください。	Denwabangou o oshiete kudasai.	Please tell me your phone number.
+5	駅	station	エキ		駅員=えきいん=ekiin=station staff;駅前=えきまえ=ekimae=in front of the station	次の駅で降ります。	つぎ の えき で おります。	Tsugi no eki de orimasu.	I get off at the next station.
+5	店	shop	テン	みせ	店員=てんいん=ten'in=shop clerk;喫茶店=きっさてん=kissaten=coffee shop	喫茶店で休みます。	きっさてん で やすみます。	Kissaten de yasumimasu.	I rest at a coffee shop.
+5	国	country	コク	くに	外国=がいこく=gaikoku=foreign country;中国=ちゅうごく=chuugoku=China	お国はどちらですか。	おくに は どちら です か。	Okuni wa dochira desu ka.	Which country are you from?
+5	語	language; word	ゴ	かた-る	日本語=にほんご=nihongo=Japanese;英語=えいご=eigo=English	日本語を話します。	にほんご を はなします。	Nihongo o hanashimasu.	I speak Japanese.
+5	目	eye	モク	め	目薬=めぐすり=megusuri=eye drops;目的=もくてき=mokuteki=purpose	目が疲れました。	め が つかれました。	Me ga tsukaremashita.	My eyes are tired.
+5	耳	ear	ジ	みみ	耳鼻科=じびか=jibika=ENT clinic;耳=みみ=mimi=ear	うさぎの耳は長いです。	うさぎ の みみ は ながい です。	Usagi no mimi wa nagai desu.	Rabbits have long ears.
+5	口	mouth	コウ、ク	くち	入口=いりぐち=iriguchi=entrance;出口=でぐち=deguchi=exit	口を開けてください。	くち を あけて ください。	Kuchi o akete kudasai.	Please open your mouth.
+5	手	hand	シュ	て	手紙=てがみ=tegami=letter;上手=じょうず=jouzu=skillful	手を洗います。	て を あらいます。	Te o araimasu.	I wash my hands.
+5	足	foot; leg; enough	ソク	あし、た-りる	足りる=たりる=tariru=to be enough;一足=いっそく=issoku=one pair (shoes)	足が痛いです。	あし が いたい です。	Ashi ga itai desu.	My leg hurts.
+5	力	power	リョク、リキ	ちから	体力=たいりょく=tairyoku=stamina;力持ち=ちからもち=chikaramochi=strong person	彼は力が強いです。	かれ は ちから が つよい です。	Kare wa chikara ga tsuyoi desu.	He is strong.
+6	見	see	ケン	み-る	見物=けんぶつ=kenbutsu=sightseeing;花見=はなみ=hanami=flower viewing	映画を見ます。	えいが を みます。	Eiga o mimasu.	I watch a movie.
+6	行	go; line	コウ、ギョウ	い-く、おこな-う	旅行=りょこう=ryokou=travel;銀行=ぎんこう=ginkou=bank	銀行へ行きます。	ぎんこう へ いきます。	Ginkou e ikimasu.	I go to the bank.
+6	来	come	ライ	く-る	来週=らいしゅう=raishuu=next week;来月=らいげつ=raigetsu=next month	友達が家に来ます。	ともだち が いえ に きます。	Tomodachi ga ie ni kimasu.	A friend is coming to my house.
+6	食	eat; food	ショク	た-べる	食事=しょくじ=shokuji=meal;食堂=しょくどう=shokudou=cafeteria	食堂で食べます。	しょくどう で たべます。	Shokudou de tabemasu.	I eat at the cafeteria.
+6	飲	drink	イン	の-む	飲み物=のみもの=nomimono=drink;飲食=いんしょく=inshoku=eating and drinking	飲み物は何がいいですか。	のみもの は なに が いい です か。	Nomimono wa nani ga ii desu ka.	What would you like to drink?
+6	読	read	ドク	よ-む	読書=どくしょ=dokusho=reading books;読み方=よみかた=yomikata=way of reading	読み方を教えてください。	よみかた を おしえて ください。	Yomikata o oshiete kudasai.	Please tell me how to read it.
+6	書	write	ショ	か-く	辞書=じしょ=jisho=dictionary;図書館=としょかん=toshokan=library	手紙を書きます。	てがみ を かきます。	Tegami o kakimasu.	I write a letter.
+6	聞	hear; ask	ブン、モン	き-く	新聞=しんぶん=shinbun=newspaper;聞き手=ききて=kikite=listener	先生に聞きます。	せんせい に ききます。	Sensei ni kikimasu.	I ask the teacher.
+6	話	talk	ワ	はな-す、はなし	電話=でんわ=denwa=telephone;会話=かいわ=kaiwa=conversation	会話の練習をします。	かいわ の れんしゅう を します。	Kaiwa no renshuu o shimasu.	I practice conversation.
+6	言	say	ゲン、ゴン	い-う	言葉=ことば=kotoba=word;伝言=でんごん=dengon=message	何と言いましたか。	なん と いいました か。	Nan to iimashita ka.	What did you say?
+6	買	buy	バイ	か-う	買い物=かいもの=kaimono=shopping;売買=ばいばい=baibai=buying and selling	買い物に行きます。	かいもの に いきます。	Kaimono ni ikimasu.	I go shopping.
+6	立	stand	リツ	た-つ	国立=こくりつ=kokuritsu=national;立場=たちば=tachiba=standpoint	立ってください。	たって ください。	Tatte kudasai.	Please stand up.
+6	休	rest	キュウ	やす-む	休日=きゅうじつ=kyuujitsu=holiday;昼休み=ひるやすみ=hiruyasumi=lunch break	少し休みましょう。	すこし やすみましょう。	Sukoshi yasumimashou.	Let's rest a little.
+6	出	go out	シュツ	で-る、だ-す	出口=でぐち=deguchi=exit;外出=がいしゅつ=gaishutsu=going out	七時に家を出ます。	しちじ に いえ を でます。	Shichiji ni ie o demasu.	I leave home at seven.
+6	入	enter	ニュウ	はい-る、い-れる	入口=いりぐち=iriguchi=entrance;入学=にゅうがく=nyuugaku=school enrollment	部屋に入ります。	へや に はいります。	Heya ni hairimasu.	I enter the room.
+6	会	meet; meeting	カイ	あ-う	会社=かいしゃ=kaisha=company;会話=かいわ=kaiwa=conversation	また会いましょう。	また あいましょう。	Mata aimashou.	Let's meet again.
+7	家	house; family	カ、ケ	いえ、うち	家族=かぞく=kazoku=family;作家=さっか=sakka=writer	家族は元気です。	かぞく は げんき です。	Kazoku wa genki desu.	My family is well.
+7	肉	meat	ニク		牛肉=ぎゅうにく=gyuuniku=beef;鶏肉=とりにく=toriniku=chicken meat	牛肉は高いです。	ぎゅうにく は たかい です。	Gyuuniku wa takai desu.	Beef is expensive.
+7	魚	fish	ギョ	さかな	魚屋=さかなや=sakanaya=fish shop;金魚=きんぎょ=kingyo=goldfish	金魚を飼っています。	きんぎょ を かって います。	Kingyo o katte imasu.	I keep goldfish.
+7	犬	dog	ケン	いぬ	子犬=こいぬ=koinu=puppy;番犬=ばんけん=banken=watchdog	犬と散歩します。	いぬ と さんぽ します。	Inu to sanpo shimasu.	I walk with my dog.
+7	体	body	タイ	からだ	体力=たいりょく=tairyoku=stamina;体重=たいじゅう=taijuu=body weight	体に気をつけてください。	からだ に き を つけて ください。	Karada ni ki o tsukete kudasai.	Please take care of yourself.
+7	朝	morning	チョウ	あさ	今朝=けさ=kesa=this morning;朝食=ちょうしょく=choushoku=breakfast	今朝は寒かったです。	けさ は さむかった です。	Kesa wa samukatta desu.	It was cold this morning.
+7	昼	noon; daytime	チュウ	ひる	昼食=ちゅうしょく=chuushoku=lunch;昼休み=ひるやすみ=hiruyasumi=lunch break	昼休みは一時間です。	ひるやすみ は いちじかん です。	Hiruyasumi wa ichijikan desu.	Lunch break is one hour.
+7	夜	night	ヤ	よる、よ	今夜=こんや=kon'ya=tonight;夜中=よなか=yonaka=middle of the night	今夜は暇ですか。	こんや は ひま です か。	Kon'ya wa hima desu ka.	Are you free tonight?
+7	赤	red	セキ	あか、あか-い	赤い=あかい=akai=red;赤ちゃん=あかちゃん=akachan=baby	赤い花です。	あかい はな です。	Akai hana desu.	It's a red flower.
+7	青	blue	セイ	あお、あお-い	青い=あおい=aoi=blue;青年=せいねん=seinen=youth	青い海が見えます。	あおい うみ が みえます。	Aoi umi ga miemasu.	I can see the blue sea.
+7	道	road; way	ドウ	みち	北海道=ほっかいどう=hokkaidou=Hokkaido;道具=どうぐ=dougu=tool	この道は広いです。	この みち は ひろい です。	Kono michi wa hiroi desu.	This road is wide.
+7	海	sea	カイ	うみ	海外=かいがい=kaigai=overseas;海岸=かいがん=kaigan=coast	海外旅行が好きです。	かいがい りょこう が すき です。	Kaigai ryokou ga suki desu.	I like traveling abroad.

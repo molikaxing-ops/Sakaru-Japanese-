@@ -1,0 +1,95 @@
+C	n4-verbs	Everyday Verbs (N4)	🏃
+W	起きる	おきる	okiru	to get up	毎朝六時に起きます。	まいあさ ろくじ に おきます。	Maiasa rokuji ni okimasu.	I get up at six every morning.
+W	寝る	ねる	neru	to sleep; to go to bed	十一時に寝ます。	じゅういちじ に ねます。	Juuichiji ni nemasu.	I go to bed at eleven.
+W	働く	はたらく	hataraku	to work	銀行で働いています。	ぎんこう で はたらいて います。	Ginkou de hataraite imasu.	I work at a bank.
+W	休む	やすむ	yasumu	to rest; to be absent	今日は学校を休みます。	きょう は がっこう を やすみます。	Kyou wa gakkou o yasumimasu.	I will be absent from school today.
+W	教える	おしえる	oshieru	to teach; to tell	先生が英語を教えます。	せんせい が えいご を おしえます。	Sensei ga eigo o oshiemasu.	The teacher teaches English.
+W	習う	ならう	narau	to learn	日本語を習っています。	にほんご を ならって います。	Nihongo o naratte imasu.	I am learning Japanese.
+W	覚える	おぼえる	oboeru	to remember; to memorise	新しい言葉を覚えます。	あたらしい ことば を おぼえます。	Atarashii kotoba o oboemasu.	I memorise new words.
+W	忘れる	わすれる	wasureru	to forget	宿題を忘れました。	しゅくだい を わすれました。	Shukudai o wasuremashita.	I forgot my homework.
+W	借りる	かりる	kariru	to borrow	図書館で本を借ります。	としょかん で ほん を かります。	Toshokan de hon o karimasu.	I borrow books at the library.
+W	貸す	かす	kasu	to lend	友達にペンを貸します。	ともだち に ペン を かします。	Tomodachi ni pen o kashimasu.	I lend my friend a pen.
+W	開ける	あける	akeru	to open	窓を開けてもいいですか。	まど を あけて も いい です か。	Mado o akete mo ii desu ka.	May I open the window?
+W	閉める	しめる	shimeru	to close	ドアを閉めてください。	ドア を しめて ください。	Doa o shimete kudasai.	Please close the door.
+W	消す	けす	kesu	to turn off; to erase	電気を消します。	でんき を けします。	Denki o keshimasu.	I turn off the light.
+W	乗る	のる	noru	to ride; to get on	バスに乗ります。	バス に のります。	Basu ni norimasu.	I take the bus.
+W	降りる	おりる	oriru	to get off	次の駅で降ります。	つぎ の えき で おります。	Tsugi no eki de orimasu.	I get off at the next station.
+W	洗う	あらう	arau	to wash	手を洗います。	て を あらいます。	Te o araimasu.	I wash my hands.
+W	作る	つくる	tsukuru	to make	母がケーキを作ります。	はは が ケーキ を つくります。	Haha ga keeki o tsukurimasu.	My mother makes a cake.
+W	答える	こたえる	kotaeru	to answer	質問に答えてください。	しつもん に こたえて ください。	Shitsumon ni kotaete kudasai.	Please answer the question.
+C	n4-adjectives	Describing Things (N4)	🎨
+W	暑い	あつい	atsui	hot (weather)	夏は暑いです。	なつ は あつい です。	Natsu wa atsui desu.	Summer is hot.
+W	寒い	さむい	samui	cold (weather)	冬は寒いです。	ふゆ は さむい です。	Fuyu wa samui desu.	Winter is cold.
+W	涼しい	すずしい	suzushii	pleasantly cool	今朝は涼しいです。	けさ は すずしい です。	Kesa wa suzushii desu.	It is cool this morning.
+W	暖かい	あたたかい	atatakai	warm	春は暖かいです。	はる は あたたかい です。	Haru wa atatakai desu.	Spring is warm.
+W	重い	おもい	omoi	heavy	このかばんは重いです。	この かばん は おもい です。	Kono kaban wa omoi desu.	This bag is heavy.
+W	軽い	かるい	karui	light (weight)	この傘は軽いです。	この かさ は かるい です。	Kono kasa wa karui desu.	This umbrella is light.
+W	速い	はやい	hayai	fast	新幹線は速いです。	しんかんせん は はやい です。	Shinkansen wa hayai desu.	The bullet train is fast.
+W	遅い	おそい	osoi	slow; late	電車が遅いです。	でんしゃ が おそい です。	Densha ga osoi desu.	The train is slow.
+W	近い	ちかい	chikai	near	駅は家から近いです。	えき は いえ から ちかい です。	Eki wa ie kara chikai desu.	The station is close to my house.
+W	遠い	とおい	tooi	far	学校は遠いです。	がっこう は とおい です。	Gakkou wa tooi desu.	The school is far.
+W	広い	ひろい	hiroi	wide; spacious	この部屋は広いです。	この へや は ひろい です。	Kono heya wa hiroi desu.	This room is spacious.
+W	狭い	せまい	semai	narrow; cramped	私の部屋は狭いです。	わたし の へや は せまい です。	Watashi no heya wa semai desu.	My room is cramped.
+W	明るい	あかるい	akarui	bright	教室は明るいです。	きょうしつ は あかるい です。	Kyoushitsu wa akarui desu.	The classroom is bright.
+W	暗い	くらい	kurai	dark	夜は暗いです。	よる は くらい です。	Yoru wa kurai desu.	It is dark at night.
+W	忙しい	いそがしい	isogashii	busy	今週は忙しいです。	こんしゅう は いそがしい です。	Konshuu wa isogashii desu.	I am busy this week.
+W	静か	しずか	shizuka	quiet	図書館は静かです。	としょかん は しずか です。	Toshokan wa shizuka desu.	The library is quiet.
+W	便利	べんり	benri	convenient	地下鉄は便利です。	ちかてつ は べんり です。	Chikatetsu wa benri desu.	The subway is convenient.
+W	有名	ゆうめい	yuumei	famous	京都は有名な町です。	きょうと は ゆうめい な まち です。	Kyouto wa yuumei na machi desu.	Kyoto is a famous town.
+C	n4-town	Home and Town (N4)	🏙️
+W	部屋	へや	heya	room	私の部屋は二階です。	わたし の へや は にかい です。	Watashi no heya wa nikai desu.	My room is on the second floor.
+W	台所	だいどころ	daidokoro	kitchen	母は台所にいます。	はは は だいどころ に います。	Haha wa daidokoro ni imasu.	My mother is in the kitchen.
+W	階段	かいだん	kaidan	stairs	階段で三階まで行きます。	かいだん で さんがい まで いきます。	Kaidan de sangai made ikimasu.	I go up to the third floor by the stairs.
+W	窓	まど	mado	window	窓から山が見えます。	まど から やま が みえます。	Mado kara yama ga miemasu.	I can see a mountain from the window.
+W	電気	でんき	denki	electricity; electric light	電気をつけてください。	でんき を つけて ください。	Denki o tsukete kudasai.	Please turn on the light.
+W	冷蔵庫	れいぞうこ	reizouko	refrigerator	牛乳は冷蔵庫にあります。	ぎゅうにゅう は れいぞうこ に あります。	Gyuunyuu wa reizouko ni arimasu.	The milk is in the refrigerator.
+W	地下鉄	ちかてつ	chikatetsu	subway	地下鉄で会社へ行きます。	ちかてつ で かいしゃ へ いきます。	Chikatetsu de kaisha e ikimasu.	I go to the office by subway.
+W	公園	こうえん	kouen	park	日曜日に公園へ行きます。	にちようび に こうえん へ いきます。	Nichiyoubi ni kouen e ikimasu.	I go to the park on Sunday.
+W	銀行	ぎんこう	ginkou	bank	銀行はあそこです。	ぎんこう は あそこ です。	Ginkou wa asoko desu.	The bank is over there.
+W	郵便局	ゆうびんきょく	yuubinkyoku	post office	郵便局で切手を買います。	ゆうびんきょく で きって を かいます。	Yuubinkyoku de kitte o kaimasu.	I buy stamps at the post office.
+W	病院	びょういん	byouin	hospital	熱があるので、病院へ行きます。	ねつ が ある ので、 びょういん へ いきます。	Netsu ga aru node, byouin e ikimasu.	I have a fever, so I am going to the hospital.
+W	交差点	こうさてん	kousaten	intersection	交差点を右に曲がります。	こうさてん を みぎ に まがります。	Kousaten o migi ni magarimasu.	Turn right at the intersection.
+W	信号	しんごう	shingou	traffic light	信号が赤になりました。	しんごう が あか に なりました。	Shingou ga aka ni narimashita.	The traffic light has turned red.
+W	橋	はし	hashi	bridge	あの橋を渡ります。	あの はし を わたります。	Ano hashi o watarimasu.	I cross that bridge.
+W	隣	となり	tonari	next door; next to	隣の部屋はうるさいです。	となり の へや は うるさい です。	Tonari no heya wa urusai desu.	The room next door is noisy.
+W	近所	きんじょ	kinjo	neighbourhood	近所にいいパン屋があります。	きんじょ に いい パンや が あります。	Kinjo ni ii pan'ya ga arimasu.	There is a good bakery in the neighbourhood.
+W	引っ越し	ひっこし	hikkoshi	moving house	来月、引っ越しをします。	らいげつ、 ひっこし を します。	Raigetsu, hikkoshi o shimasu.	I am moving house next month.
+W	掃除	そうじ	souji	cleaning	土曜日に部屋を掃除します。	どようび に へや を そうじ します。	Doyoubi ni heya o souji shimasu.	I clean my room on Saturday.
+C	n4-work	Work and Study (N4)	💼
+W	会社	かいしゃ	kaisha	company	私の会社は駅の近くです。	わたし の かいしゃ は えき の ちかく です。	Watashi no kaisha wa eki no chikaku desu.	My company is near the station.
+W	会議	かいぎ	kaigi	meeting; conference	三時から会議があります。	さんじ から かいぎ が あります。	Sanji kara kaigi ga arimasu.	There is a meeting from three o'clock.
+W	意見	いけん	iken	opinion	あなたの意見を聞かせてください。	あなた の いけん を きかせて ください。	Anata no iken o kikasete kudasai.	Please tell me your opinion.
+W	予定	よてい	yotei	plan; schedule	週末の予定は何ですか。	しゅうまつ の よてい は なん です か。	Shuumatsu no yotei wa nan desu ka.	What are your plans for the weekend?
+W	約束	やくそく	yakusoku	promise; appointment	友達と約束があります。	ともだち と やくそく が あります。	Tomodachi to yakusoku ga arimasu.	I have an appointment with a friend.
+W	準備	じゅんび	junbi	preparation	旅行の準備をします。	りょこう の じゅんび を します。	Ryokou no junbi o shimasu.	I prepare for the trip.
+W	連絡	れんらく	renraku	contact; getting in touch	後で連絡します。	あとで れんらく します。	Atode renraku shimasu.	I will contact you later.
+W	説明	せつめい	setsumei	explanation	先生が説明します。	せんせい が せつめい します。	Sensei ga setsumei shimasu.	The teacher will explain.
+W	注意	ちゅうい	chuui	caution; attention	足元に注意してください。	あしもと に ちゅうい して ください。	Ashimoto ni chuui shite kudasai.	Please watch your step.
+W	練習	れんしゅう	renshuu	practice	毎日日本語を練習します。	まいにち にほんご を れんしゅう します。	Mainichi nihongo o renshuu shimasu.	I practise Japanese every day.
+W	研究	けんきゅう	kenkyuu	research	大学で研究をしています。	だいがく で けんきゅう を して います。	Daigaku de kenkyuu o shite imasu.	I do research at university.
+W	経験	けいけん	keiken	experience	日本で働いた経験があります。	にほん で はたらいた けいけん が あります。	Nihon de hataraita keiken ga arimasu.	I have experience of working in Japan.
+W	理由	りゆう	riyuu	reason	遅れた理由を話してください。	おくれた りゆう を はなして ください。	Okureta riyuu o hanashite kudasai.	Please tell me why you were late.
+W	目的	もくてき	mokuteki	purpose	旅行の目的は何ですか。	りょこう の もくてき は なん です か。	Ryokou no mokuteki wa nan desu ka.	What is the purpose of your trip?
+W	資料	しりょう	shiryou	materials; documents	資料を送ります。	しりょう を おくります。	Shiryou o okurimasu.	I will send the documents.
+W	残業	ざんぎょう	zangyou	overtime work	今日は残業があります。	きょう は ざんぎょう が あります。	Kyou wa zangyou ga arimasu.	I have overtime today.
+W	出張	しゅっちょう	shutchou	business trip	来週、大阪へ出張します。	らいしゅう、 おおさか へ しゅっちょう します。	Raishuu, oosaka e shutchou shimasu.	I am going on a business trip to Osaka next week.
+W	遅刻	ちこく	chikoku	being late	遅刻しないでください。	ちこく しないで ください。	Chikoku shinaide kudasai.	Please don't be late.
+C	n4-health	Health and Travel (N4)	🧳
+W	体	からだ	karada	body	体に気をつけてください。	からだ に き を つけて ください。	Karada ni ki o tsukete kudasai.	Please take care of yourself.
+W	頭	あたま	atama	head	頭が痛いです。	あたま が いたい です。	Atama ga itai desu.	I have a headache.
+W	お腹	おなか	onaka	stomach; belly	お腹がすきました。	おなか が すきました。	Onaka ga sukimashita.	I am hungry.
+W	熱	ねつ	netsu	fever	熱があります。	ねつ が あります。	Netsu ga arimasu.	I have a fever.
+W	風邪	かぜ	kaze	a cold	風邪をひきました。	かぜ を ひきました。	Kaze o hikimashita.	I caught a cold.
+W	咳	せき	seki	cough	咳が出ます。	せき が でます。	Seki ga demasu.	I have a cough.
+W	痛い	いたい	itai	painful	歯が痛いです。	は が いたい です。	Wa ga itai desu.	My tooth hurts.
+W	医者	いしゃ	isha	doctor	兄は医者です。	あに は いしゃ です。	Ani wa isha desu.	My older brother is a doctor.
+W	予約	よやく	yoyaku	reservation	ホテルを予約しました。	ホテル を よやく しました。	Hoteru o yoyaku shimashita.	I booked a hotel.
+W	出発	しゅっぱつ	shuppatsu	departure	飛行機は九時に出発します。	ひこうき は くじ に しゅっぱつ します。	Hikouki wa kuji ni shuppatsu shimasu.	The plane departs at nine.
+W	到着	とうちゃく	touchaku	arrival	電車は十時に到着します。	でんしゃ は じゅうじ に とうちゃく します。	Densha wa juuji ni touchaku shimasu.	The train arrives at ten.
+W	乗り換える	のりかえる	norikaeru	to change trains	新宿で電車を乗り換えます。	しんじゅく で でんしゃ を のりかえます。	Shinjuku de densha o norikaemasu.	I change trains at Shinjuku.
+W	観光	かんこう	kankou	sightseeing	京都で観光をしました。	きょうと で かんこう を しました。	Kyouto de kankou o shimashita.	I went sightseeing in Kyoto.
+W	お土産	おみやげ	omiyage	souvenir	友達にお土産を買いました。	ともだち に おみやげ を かいました。	Tomodachi ni omiyage o kaimashita.	I bought my friend a souvenir.
+W	旅館	りょかん	ryokan	Japanese inn	旅館に泊まりました。	りょかん に とまりました。	Ryokan ni tomarimashita.	I stayed at a Japanese inn.
+W	泊まる	とまる	tomaru	to stay overnight	ホテルに二日泊まります。	ホテル に ふつか とまります。	Hoteru ni futsuka tomarimasu.	I will stay two nights at the hotel.
+W	景色	けしき	keshiki	scenery	山の景色がきれいです。	やま の けしき が きれい です。	Yama no keshiki ga kirei desu.	The mountain scenery is beautiful.
+W	空気	くうき	kuuki	air	山の空気はきれいです。	やま の くうき は きれい です。	Yama no kuuki wa kirei desu.	The mountain air is clean.

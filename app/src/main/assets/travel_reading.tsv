@@ -1,0 +1,72 @@
+P	t-tokyo	N5	Tokyo, the Capital	🗼	A short text about Tokyo.
+S		東京は 日本の 首都です。	とうきょう は にほん の しゅと です。	Toukyou wa nihon no shuto desu.	Tokyo is the capital of Japan.
+S		人が たくさん います。	ひと が たくさん います。	Hito ga takusan imasu.	There are a lot of people.
+S		渋谷の 交差点は とても 有名です。	しぶや の こうさてん は とても ゆうめい です。	Shibuya no kousaten wa totemo yuumei desu.	The Shibuya crossing is very famous.
+S		夜は ネオンが きれいです。	よる は ネオン が きれい です。	Yoru wa neon ga kirei desu.	At night the neon lights are beautiful.
+S		私は 電車で 浅草へ 行きます。	わたし は でんしゃ で あさくさ へ いきます。	Watashi wa densha de asakusa e ikimasu.	I go to Asakusa by train.
+Q	What is Tokyo?	The capital of Japan	A small village	A mountain	An island	東京は 日本の 首都です: 首都 (しゅと) means capital city.
+Q	Which place is very famous?	The Shibuya crossing	The Kyoto temple	The Nara park	The Okinawa beach	The text says 渋谷の 交差点は とても 有名です.
+Q	How does the writer go to Asakusa?	By train	By bus	By bicycle	On foot	電車で 浅草へ 行きます: 電車 is a train.
+P	t-fuji	N4	Mount Fuji	🗻	A short text about Japan's highest mountain.
+S		富士山は 日本で いちばん 高い 山です。	ふじさん は にほん で いちばん たかい やま です。	Fujisan wa nihon de ichiban takai yama desu.	Mount Fuji is the highest mountain in Japan.
+S		高さは 三千七百七十六メートルです。	たかさ は さんぜん ななひゃく ななじゅうろく メートル です。	Takasa wa sanzen nanahyaku nanajuuroku meetoru desu.	Its height is 3,776 metres.
+S		夏に 登る 人が 多いです。	なつ に のぼる ひと が おおい です。	Natsu ni noboru hito ga ooi desu.	Many people climb it in summer.
+S		冬は 雪が 多くて、寒いです。	ふゆ は ゆき が おおくて、 さむい です。	Fuyu wa yuki ga ookute, samui desu.	In winter there is a lot of snow and it is cold.
+S		山の 上の 朝日は とても きれいです。	やま の うえ の あさひ は とても きれい です。	Yama no ue no asahi wa totemo kirei desu.	The morning sun at the top of the mountain is very beautiful.
+Q	What is the height of Mount Fuji?	3,776 metres	2,776 metres	4,776 metres	1,776 metres	The text says 三千七百七十六メートル.
+Q	When do many people climb it?	In summer	In winter	In spring	At night only	夏に 登る 人が 多いです: 夏 is summer.
+Q	What is it like in winter?	Snowy and cold	Hot and dry	Rainy and warm	Windy and hot	冬は 雪が 多くて、寒いです.
+P	t-kyoto	N4	Old Kyoto	⛩️	A short text about a visit to Kyoto.
+S		京都は 古い 町です。	きょうと は ふるい まち です。	Kyouto wa furui machi desu.	Kyoto is an old town.
+S		お寺と 神社が たくさん あります。	おてら と じんじゃ が たくさん あります。	Otera to jinja ga takusan arimasu.	There are many temples and shrines.
+S		秋は もみじが 有名です。	あき は もみじ が ゆうめい です。	Aki wa momiji ga yuumei desu.	In autumn the maple leaves are famous.
+S		私は 清水寺へ 行きました。	わたし は きよみずでら へ いきました。	Watashi wa kiyomizudera e ikimashita.	I went to Kiyomizu Temple.
+S		そして、お茶を 飲みました。	そして、 おちゃ を のみました。	Soshite, ocha o nomimashita.	And then I drank tea.
+Q	Which season are the maple leaves famous in?	Autumn	Spring	Summer	Winter	秋は もみじが 有名です: 秋 is autumn.
+Q	Where did the writer go?	Kiyomizu Temple	Osaka Castle	Mount Fuji	Nara Park	清水寺へ 行きました.
+Q	What did the writer drink?	Tea	Coffee	Milk	Juice	お茶を 飲みました: お茶 is tea.
+P	t-nara	N4	The Deer of Nara	🦌	A short text about Nara Park.
+S		奈良は むかし 日本の 都でした。	なら は むかし にほん の みやこ でした。	Nara wa mukashi nihon no miyako deshita.	Long ago Nara was the capital of Japan.
+S		公園に 鹿が たくさん います。	こうえん に しか が たくさん います。	Kouen ni shika ga takusan imasu.	There are many deer in the park.
+S		鹿は しかせんべいが 好きです。	しか は しかせんべい が すき です。	Shika wa shikasenbei ga suki desu.	The deer like deer crackers.
+S		東大寺に 大きい 大仏が あります。	とうだいじ に おおきい だいぶつ が あります。	Toudaiji ni ookii daibutsu ga arimasu.	At Todai-ji there is a big Buddha statue.
+S		私は 鹿に せんべいを あげました。	わたし は しか に せんべい を あげました。	Watashi wa shika ni senbei o agemashita.	I gave crackers to the deer.
+Q	What do the deer like?	Deer crackers	Fish	Ice cream	Coffee	鹿は しかせんべいが 好きです.
+Q	Where is the big Buddha?	At Todai-ji	At Osaka Castle	At the station	At the beach	東大寺に 大きい 大仏が あります.
+Q	What did the writer do?	Fed the deer	Rode a deer	Painted a deer	Bought a deer	鹿に せんべいを あげました: あげる means to give.
+P	t-osaka	N5	Delicious Osaka	🐙	A short text about food in Osaka.
+S		大阪は 食べ物が おいしい 町です。	おおさか は たべもの が おいしい まち です。	Oosaka wa tabemono ga oishii machi desu.	Osaka is a town with delicious food.
+S		たこやきと お好み焼きが 有名です。	たこやき と おこのみやき が ゆうめい です。	Takoyaki to okonomiyaki ga yuumei desu.	Takoyaki and okonomiyaki are famous.
+S		大阪の 人は 明るいです。	おおさか の ひと は あかるい です。	Oosaka no hito wa akarui desu.	People in Osaka are cheerful.
+S		道頓堀には 大きい かんばんが あります。	どうとんぼり に は おおきい かんばん が あります。	Doutonbori ni wa ookii kanban ga arimasu.	There are big signs in Dotonbori.
+S		私は 友達と たこやきを 食べました。	わたし は ともだち と たこやき を たべました。	Watashi wa tomodachi to takoyaki o tabemashita.	I ate takoyaki with a friend.
+Q	What kind of town is Osaka?	A town with delicious food	A very quiet town	A town without people	A town with no food	大阪は 食べ物が おいしい 町です.
+Q	What are the people in Osaka like?	Cheerful	Sleepy	Angry	Shy	大阪の 人は 明るいです: 明るい means cheerful or bright.
+Q	Who did the writer eat takoyaki with?	A friend	A teacher	A cat	Nobody	友達と たこやきを 食べました: 友達 is a friend.
+P	t-hiroshima	N4	Hiroshima and Miyajima	🕊️	A short text about two places near Hiroshima.
+S		広島には 平和記念公園が あります。	ひろしま に は へいわ きねん こうえん が あります。	Hiroshima ni wa heiwa kinen kouen ga arimasu.	In Hiroshima there is the Peace Memorial Park.
+S		公園では 静かに 歩きます。	こうえん で は しずか に あるきます。	Kouen de wa shizuka ni arukimasu.	In the park we walk quietly.
+S		宮島の 海に 大きい 赤い 鳥居が あります。	みやじま の うみ に おおきい あかい とりい が あります。	Miyajima no umi ni ookii akai torii ga arimasu.	There is a big red torii in the sea at Miyajima.
+S		お好み焼きも 有名です。	おこのみやき も ゆうめい です。	Okonomiyaki mo yuumei desu.	Okonomiyaki is also famous.
+S		私は 船で 宮島へ 行きました。	わたし は ふね で みやじま へ いきました。	Watashi wa fune de miyajima e ikimashita.	I went to Miyajima by boat.
+Q	How do people walk in the park?	Quietly	Loudly	Running	Dancing	公園では 静かに 歩きます: 静かに means quietly.
+Q	What colour is the torii?	Red	Blue	Green	Black	大きい 赤い 鳥居: 赤い is red.
+Q	How did the writer go to Miyajima?	By boat	By plane	By bicycle	By taxi	船で 宮島へ 行きました: 船 is a boat.
+P	t-okinawa	N4	Islands of the South	🌺	A short text about Okinawa.
+S		沖縄は 日本の 南に あります。	おきなわ は にほん の みなみ に あります。	Okinawa wa nihon no minami ni arimasu.	Okinawa is in the south of Japan.
+S		冬も あまり 寒く ありません。	ふゆ も あまり さむく ありません。	Fuyu mo amari samuku arimasen.	It is not very cold even in winter.
+S		海が とても きれいです。	うみ が とても きれい です。	Umi ga totemo kirei desu.	The sea is very beautiful.
+S		ちんすこうと ゴーヤチャンプルーが 有名です。	ちんすこう と ゴーヤチャンプルー が ゆうめい です。	Chinsukou to gooyachanpuruu ga yuumei desu.	Chinsuko and goya champuru are famous.
+S		むかしは 琉球という 国でした。	むかし は りゅうきゅう という くに でした。	Mukashi wa ryuukyuu toiu kuni deshita.	Long ago it was a country called Ryukyu.
+Q	Where is Okinawa?	In the south of Japan	In the north of Japan	In the middle of Tokyo	In China	沖縄は 日本の 南に あります: 南 is south.
+Q	What is the sea like?	Very beautiful	Very dirty	Frozen	Very small	海が とても きれいです.
+Q	What was Okinawa called long ago?	Ryukyu	Hokkaido	Kyoto	Nara	むかしは 琉球という 国でした.
+P	t-hokkaido	N5	Snowy Hokkaido	❄️	A short text about Hokkaido.
+S		北海道は 日本の 北に あります。	ほっかいどう は にほん の きた に あります。	Hokkaidou wa nihon no kita ni arimasu.	Hokkaido is in the north of Japan.
+S		冬は 雪が たくさん 降ります。	ふゆ は ゆき が たくさん ふります。	Fuyu wa yuki ga takusan furimasu.	In winter a lot of snow falls.
+S		二月に 札幌で 雪まつりが あります。	にがつ に さっぽろ で ゆきまつり が あります。	Nigatsu ni sapporo de yukimatsuri ga arimasu.	In February there is a snow festival in Sapporo.
+S		みそラーメンと かにが 有名です。	みそラーメン と かに が ゆうめい です。	Misoraamen to kani ga yuumei desu.	Miso ramen and crab are famous.
+S		夏は すずしくて、花が きれいです。	なつ は すずしくて、 はな が きれい です。	Natsu wa suzushikute, hana ga kirei desu.	In summer it is cool and the flowers are beautiful.
+Q	Where is Hokkaido?	In the north of Japan	In the south of Japan	In the sea near Okinawa	In Tokyo	北海道は 日本の 北に あります: 北 is north.
+Q	When is the snow festival?	In February	In August	In May	In October	二月に 札幌で 雪まつりが あります.
+Q	What is the summer like?	Cool, with beautiful flowers	Very hot and dry	Snowy	Dark all day	夏は すずしくて、花が きれいです: すずしい is cool.

@@ -1,0 +1,220 @@
+C	greetings	Greetings	👋
+W	おはよう	おはよう	ohayou	good morning (casual)	おはよう、ゆきさん。	おはよう、 ゆき さん。	Ohayou, yuki san.	Good morning, Yuki.
+W	おはようございます	おはようございます	ohayou gozaimasu	good morning (polite)	先生、おはようございます。	せんせい、 おはようございます。	Sensei, ohayougozaimasu.	Good morning, teacher.
+W	こんにちは	こんにちは	konnichiwa	hello; good afternoon	こんにちは、お元気ですか。	こんにちは、 おげんき です か。	Konnichiwa, ogenki desu ka.	Hello, how are you?
+W	こんばんは	こんばんは	konbanwa	good evening	こんばんは、田中さん。	こんばんは、 たなか さん。	Konbanwa, tanaka san.	Good evening, Mr. Tanaka.
+W	おやすみなさい	おやすみなさい	oyasuminasai	good night	じゃあ、おやすみなさい。	じゃあ、 おやすみなさい。	Jaa, oyasuminasai.	Well then, good night.
+W	さようなら	さようなら	sayounara	goodbye	先生、さようなら。	せんせい、 さようなら。	Sensei, sayounara.	Goodbye, teacher.
+W	またね	またね	matane	see you	じゃあ、またね。	じゃあ、 またね。	Jaa, matane.	Well, see you.
+W	ありがとう	ありがとう	arigatou	thanks (casual)	手伝ってくれて、ありがとう。	てつだって くれて、 ありがとう。	Tetsudatte kurete, arigatou.	Thanks for helping me.
+W	ありがとうございます	ありがとうございます	arigatou gozaimasu	thank you (polite)	どうもありがとうございます。	どうも ありがとうございます。	Doumo arigatougozaimasu.	Thank you very much.
+W	どういたしまして	どういたしまして	dou itashimashite	you're welcome	いいえ、どういたしまして。	いいえ、 どういたしまして。	Iie, douitashimashite.	No, you're welcome.
+W	すみません	すみません	sumimasen	excuse me; sorry	すみません、駅はどこですか。	すみません、 えき は どこ です か。	Sumimasen, eki wa doko desu ka.	Excuse me, where is the station?
+W	ごめんなさい	ごめんなさい	gomennasai	I'm sorry	遅くなって、ごめんなさい。	おそく なって、 ごめんなさい。	Osoku natte, gomennasai.	I'm sorry I'm late.
+W	お願いします	おねがいします	onegaishimasu	please	お水をお願いします。	おみず を おねがいします。	Omizu o onegaishimasu.	Water, please.
+W	はい	はい	hai	yes	はい、そうです。	はい、 そう です。	Hai, sou desu.	Yes, that's right.
+W	いいえ	いいえ	iie	no	いいえ、違います。	いいえ、 ちがいます。	Iie, chigaimasu.	No, that's wrong.
+W	初めまして	はじめまして	hajimemashite	nice to meet you	初めまして、マリアです。	はじめまして、 マリア です。	Hajimemashite, maria desu.	Nice to meet you, I'm Maria.
+W	よろしくお願いします	よろしくおねがいします	yoroshiku onegaishimasu	pleased to meet you	どうぞよろしくお願いします。	どうぞ よろしくおねがいします。	Douzo yoroshikuonegaishimasu.	I'm very pleased to meet you.
+W	元気	げんき	genki	healthy; energetic; well	はい、元気です。	はい、 げんき です。	Hai, genki desu.	Yes, I'm fine.
+W	いただきます	いただきます	itadakimasu	said before eating	では、いただきます。	では、 いただきます。	Dewa, itadakimasu.	Well then, let's eat.
+W	ごちそうさまでした	ごちそうさまでした	gochisousama deshita	said after eating	おいしかったです。ごちそうさまでした。	おいしかった です。 ごちそうさまでした。	Oishikatta desu. gochisousamadeshita.	It was delicious. Thank you for the meal.
+W	行ってきます	いってきます	ittekimasu	I'm off (and will be back)	お母さん、行ってきます。	おかあさん、 いってきます。	Okaasan, ittekimasu.	I'm off, Mom.
+W	ただいま	ただいま	tadaima	I'm home	ただいま。疲れた。	ただいま。 つかれた。	Tadaima. tsukareta.	I'm home. I'm tired.
+W	お帰りなさい	おかえりなさい	okaerinasai	welcome home	お帰りなさい。ご飯ですよ。	おかえりなさい。 ごはん です よ。	Okaerinasai. gohan desu yo.	Welcome home. Dinner's ready.
+C	numbers	Numbers	🔢
+W	零	れい	rei	zero	気温は零度です。	きおん は れいど です。	Kion wa reido desu.	The temperature is zero degrees.
+W	一	いち	ichi	one	一から始めましょう。	いち から はじめましょう。	Ichi kara hajimemashou.	Let's start from one.
+W	二	に	ni	two	二階に部屋があります。	にかい に へや が あります。	Nikai ni heya ga arimasu.	There is a room on the second floor.
+W	三	さん	san	three	今、三時です。	いま、 さんじ です。	Ima, sanji desu.	It's three o'clock now.
+W	四	よん	yon	four	猫が四匹います。	ねこ が よんひき います。	Neko ga yonhiki imasu.	There are four cats.
+W	五	ご	go	five	五分待ってください。	ごふん まって ください。	Gofun matte kudasai.	Please wait five minutes.
+W	六	ろく	roku	six	六時に起きます。	ろくじ に おきます。	Rokuji ni okimasu.	I get up at six.
+W	七	なな	nana	seven	七階で降ります。	ななかい で おります。	Nanakai de orimasu.	I get off at the seventh floor.
+W	八	はち	hachi	eight	八時に学校へ行きます。	はちじ に がっこう へ いきます。	Hachiji ni gakkou e ikimasu.	I go to school at eight.
+W	九	きゅう	kyuu	nine	九時に寝ます。	くじ に ねます。	Kuji ni nemasu.	I go to bed at nine.
+W	十	じゅう	juu	ten	りんごを十個買いました。	りんご を じゅっこ かいました。	Ringo o jukko kaimashita.	I bought ten apples.
+W	百	ひゃく	hyaku	hundred	このペンは百円です。	この ペン は ひゃくえん です。	Kono pen wa hyakuen desu.	This pen is 100 yen.
+W	千	せん	sen	thousand	千円しかありません。	せんえん しか ありません。	Sen'en shika arimasen.	I only have 1,000 yen.
+W	一万	いちまん	ichiman	ten thousand	この靴は一万円です。	この くつ は いちまんえん です。	Kono kutsu wa ichiman'en desu.	These shoes are 10,000 yen.
+W	一つ	ひとつ	hitotsu	one (thing)	これを一つください。	これ を ひとつ ください。	Kore o hitotsu kudasai.	One of these, please.
+W	二つ	ふたつ	futatsu	two (things)	パンを二つ食べました。	パン を ふたつ たべました。	Pan o futatsu tabemashita.	I ate two pieces of bread.
+W	三つ	みっつ	mittsu	three (things)	みかんが三つあります。	みかん が みっつ あります。	Mikan ga mittsu arimasu.	There are three mandarins.
+W	一人	ひとり	hitori	one person; alone	一人で旅行します。	ひとり で りょこう します。	Hitori de ryokou shimasu.	I travel alone.
+W	二人	ふたり	futari	two people	二人で映画を見ました。	ふたり で えいが を みました。	Futari de eiga o mimashita.	The two of us watched a movie.
+W	何人	なんにん	nannin	how many people	家族は何人ですか。	かぞく は なんにん です か。	Kazoku wa nannin desu ka.	How many people are in your family?
+C	family	Family	👨‍👩‍👧
+W	家族	かぞく	kazoku	family	私の家族は四人です。	わたし の かぞく は よにん です。	Watashi no kazoku wa yonin desu.	My family has four people.
+W	父	ちち	chichi	(my) father	父は会社員です。	ちち は かいしゃいん です。	Chichi wa kaishain desu.	My father is an office worker.
+W	母	はは	haha	(my) mother	母は料理が上手です。	はは は りょうり が じょうず です。	Haha wa ryouri ga jouzu desu.	My mother is good at cooking.
+W	お父さん	おとうさん	otousan	father (polite)	お父さんはお元気ですか。	おとうさん は おげんき です か。	Otousan wa ogenki desu ka.	Is your father well?
+W	お母さん	おかあさん	okaasan	mother (polite)	お母さんは先生ですか。	おかあさん は せんせい です か。	Okaasan wa sensei desu ka.	Is your mother a teacher?
+W	兄	あに	ani	(my) older brother	兄は大学生です。	あに は だいがくせい です。	Ani wa daigakusei desu.	My older brother is a university student.
+W	姉	あね	ane	(my) older sister	姉は東京に住んでいます。	あね は とうきょう に すんで います。	Ane wa toukyou ni sunde imasu.	My older sister lives in Tokyo.
+W	弟	おとうと	otouto	younger brother	弟はサッカーが好きです。	おとうと は サッカー が すき です。	Otouto wa sakkaa ga suki desu.	My younger brother likes soccer.
+W	妹	いもうと	imouto	younger sister	妹は五歳です。	いもうと は ごさい です。	Imouto wa gosai desu.	My younger sister is five.
+W	お兄さん	おにいさん	oniisan	older brother (polite)	お兄さんは何歳ですか。	おにいさん は なんさい です か。	Oniisan wa nansai desu ka.	How old is your older brother?
+W	お姉さん	おねえさん	oneesan	older sister (polite)	お姉さんはきれいですね。	おねえさん は きれい です ね。	Oneesan wa kirei desu ne.	Your older sister is pretty.
+W	祖父	そふ	sofu	(my) grandfather	祖父は八十歳です。	そふ は はちじゅっさい です。	Sofu wa hachijussai desu.	My grandfather is eighty.
+W	祖母	そぼ	sobo	(my) grandmother	祖母の料理はおいしいです。	そぼ の りょうり は おいしい です。	Sobo no ryouri wa oishii desu.	My grandmother's cooking is delicious.
+W	両親	りょうしん	ryoushin	parents	両親は大阪にいます。	りょうしん は おおさか に います。	Ryoushin wa oosaka ni imasu.	My parents are in Osaka.
+W	兄弟	きょうだい	kyoudai	siblings	兄弟がいますか。	きょうだい が います か。	Kyoudai ga imasu ka.	Do you have any siblings?
+W	子供	こども	kodomo	child	公園に子供がいます。	こうえん に こども が います。	Kouen ni kodomo ga imasu.	There is a child in the park.
+W	夫	おっと	otto	(my) husband	夫はコーヒーが好きです。	おっと は コーヒー が すき です。	Otto wa koohii ga suki desu.	My husband likes coffee.
+W	妻	つま	tsuma	(my) wife	妻は看護師です。	つま は かんごし です。	Tsuma wa kangoshi desu.	My wife is a nurse.
+W	友達	ともだち	tomodachi	friend	友達とゲームをします。	ともだち と ゲーム を します。	Tomodachi to geemu o shimasu.	I play games with a friend.
+W	人	ひと	hito	person	あの人は誰ですか。	あの ひと は だれ です か。	Ano hito wa dare desu ka.	Who is that person?
+C	food	Food	🍣
+W	ご飯	ごはん	gohan	cooked rice; meal	朝ご飯を食べます。	あさごはん を たべます。	Asagohan o tabemasu.	I eat breakfast.
+W	パン	パン	pan	bread	毎朝パンを食べます。	まいあさ パン を たべます。	Maiasa pan o tabemasu.	I eat bread every morning.
+W	水	みず	mizu	water	水を飲みます。	みず を のみます。	Mizu o nomimasu.	I drink water.
+W	お茶	おちゃ	ocha	tea; green tea	温かいお茶はいかがですか。	あたたかい おちゃ は いかが です か。	Atatakai ocha wa ikaga desu ka.	Would you like some warm tea?
+W	コーヒー	コーヒー	koohii	coffee	コーヒーを一杯ください。	コーヒー を いっぱい ください。	Koohii o ippai kudasai.	A cup of coffee, please.
+W	牛乳	ぎゅうにゅう	gyuunyuu	milk	牛乳は冷蔵庫にあります。	ぎゅうにゅう は れいぞうこ に あります。	Gyuunyuu wa reizouko ni arimasu.	The milk is in the refrigerator.
+W	肉	にく	niku	meat	私は肉を食べません。	わたし は にく を たべません。	Watashi wa niku o tabemasen.	I don't eat meat.
+W	魚	さかな	sakana	fish	この魚は新鮮です。	この さかな は しんせん です。	Kono sakana wa shinsen desu.	This fish is fresh.
+W	野菜	やさい	yasai	vegetables	野菜をたくさん食べます。	やさい を たくさん たべます。	Yasai o takusan tabemasu.	I eat lots of vegetables.
+W	果物	くだもの	kudamono	fruit	どんな果物が好きですか。	どんな くだもの が すき です か。	Donna kudamono ga suki desu ka.	What kind of fruit do you like?
+W	卵	たまご	tamago	egg	卵を二つ使います。	たまご を ふたつ つかいます。	Tamago o futatsu tsukaimasu.	I use two eggs.
+W	りんご	りんご	ringo	apple	赤いりんごを買いました。	あかい りんご を かいました。	Akai ringo o kaimashita.	I bought a red apple.
+W	寿司	すし	sushi	sushi	寿司が大好きです。	すし が だいすき です。	Sushi ga daisuki desu.	I love sushi.
+W	ラーメン	ラーメン	raamen	ramen	昼にラーメンを食べました。	ひる に ラーメン を たべました。	Hiru ni raamen o tabemashita.	I ate ramen at noon.
+W	味噌汁	みそしる	misoshiru	miso soup	味噌汁は熱いです。	みそしる は あつい です。	Misoshiru wa atsui desu.	The miso soup is hot.
+W	お菓子	おかし	okashi	sweets; snacks	お菓子はいりません。	おかし は いりません。	Okashi wa irimasen.	I don't need any sweets.
+W	朝ご飯	あさごはん	asagohan	breakfast	朝ご飯は何でしたか。	あさごはん は なん でした か。	Asagohan wa nan deshita ka.	What was breakfast?
+W	昼ご飯	ひるごはん	hirugohan	lunch	一緒に昼ご飯を食べませんか。	いっしょ に ひるごはん を たべません か。	Issho ni hirugohan o tabemasen ka.	Shall we have lunch together?
+W	晩ご飯	ばんごはん	bangohan	dinner	晩ご飯を作ります。	ばんごはん を つくります。	Bangohan o tsukurimasu.	I make dinner.
+W	美味しい	おいしい	oishii	delicious	このケーキは美味しいです。	この ケーキ は おいしい です。	Kono keeki wa oishii desu.	This cake is delicious.
+W	食べる	たべる	taberu	to eat	何を食べる？	なに を たべる？	Nani o taberu?	What will you eat?
+W	飲む	のむ	nomu	to drink	ジュースを飲む。	ジュース を のむ。	Juusu o nomu.	I drink juice.
+C	school	School	🎒
+W	学校	がっこう	gakkou	school	学校は九時に始まります。	がっこう は くじ に はじまります。	Gakkou wa kuji ni hajimarimasu.	School starts at nine.
+W	先生	せんせい	sensei	teacher	先生は親切です。	せんせい は しんせつ です。	Sensei wa shinsetsu desu.	The teacher is kind.
+W	学生	がくせい	gakusei	student	私は学生です。	わたし は がくせい です。	Watashi wa gakusei desu.	I am a student.
+W	大学	だいがく	daigaku	university	大学で日本語を勉強します。	だいがく で にほんご を べんきょう します。	Daigaku de nihongo o benkyou shimasu.	I study Japanese at university.
+W	教室	きょうしつ	kyoushitsu	classroom	教室に誰もいません。	きょうしつ に だれ も いません。	Kyoushitsu ni dare mo imasen.	There is nobody in the classroom.
+W	本	ほん	hon	book	図書館で本を読みます。	としょかん で ほん を よみます。	Toshokan de hon o yomimasu.	I read books at the library.
+W	ペン	ペン	pen	pen	ペンを貸してください。	ペン を かして ください。	Pen o kashite kudasai.	Please lend me a pen.
+W	鉛筆	えんぴつ	enpitsu	pencil	鉛筆で書いてください。	えんぴつ で かいて ください。	Enpitsu de kaite kudasai.	Please write with a pencil.
+W	辞書	じしょ	jisho	dictionary	これは日本語の辞書です。	これ は にほんご の じしょ です。	Kore wa nihongo no jisho desu.	This is a Japanese dictionary.
+W	宿題	しゅくだい	shukudai	homework	宿題を忘れました。	しゅくだい を わすれました。	Shukudai o wasuremashita.	I forgot my homework.
+W	試験	しけん	shiken	examination	明日は試験です。	あした は しけん です。	Ashita wa shiken desu.	There's an exam tomorrow.
+W	勉強	べんきょう	benkyou	study	毎日勉強しています。	まいにち べんきょう して います。	Mainichi benkyou shite imasu.	I study every day.
+W	日本語	にほんご	nihongo	Japanese language	日本語は楽しいです。	にほんご は たのしい です。	Nihongo wa tanoshii desu.	Japanese is fun.
+W	英語	えいご	eigo	English language	英語を話せますか。	えいご を はなせます か。	Eigo o hanasemasu ka.	Can you speak English?
+W	図書館	としょかん	toshokan	library	図書館は静かです。	としょかん は しずか です。	Toshokan wa shizuka desu.	The library is quiet.
+W	質問	しつもん	shitsumon	question	質問があります。	しつもん が あります。	Shitsumon ga arimasu.	I have a question.
+W	読む	よむ	yomu	to read	新聞を読む。	しんぶん を よむ。	Shinbun o yomu.	I read the newspaper.
+W	書く	かく	kaku	to write	名前を書いてください。	なまえ を かいて ください。	Namae o kaite kudasai.	Please write your name.
+W	聞く	きく	kiku	to listen; to ask	音楽を聞きます。	おんがく を ききます。	Ongaku o kikimasu.	I listen to music.
+W	話す	はなす	hanasu	to speak	もっとゆっくり話してください。	もっと ゆっくり はなして ください。	Motto yukkuri hanashite kudasai.	Please speak more slowly.
+C	travel	Travel	🚄
+W	駅	えき	eki	station	駅は近いです。	えき は ちかい です。	Eki wa chikai desu.	The station is close.
+W	電車	でんしゃ	densha	train	電車で会社へ行きます。	でんしゃ で かいしゃ へ いきます。	Densha de kaisha e ikimasu.	I go to work by train.
+W	新幹線	しんかんせん	shinkansen	bullet train	新幹線はとても速いです。	しんかんせん は とても はやい です。	Shinkansen wa totemo hayai desu.	The bullet train is very fast.
+W	バス	バス	basu	bus	バスはまだ来ません。	バス は まだ きません。	Basu wa mada kimasen.	The bus hasn't come yet.
+W	タクシー	タクシー	takushii	taxi	タクシーを呼んでください。	タクシー を よんで ください。	Takushii o yonde kudasai.	Please call a taxi.
+W	飛行機	ひこうき	hikouki	airplane	飛行機で日本へ行きます。	ひこうき で にほん へ いきます。	Hikouki de nihon e ikimasu.	I'm going to Japan by plane.
+W	空港	くうこう	kuukou	airport	空港まで一時間です。	くうこう まで いちじかん です。	Kuukou made ichijikan desu.	It's one hour to the airport.
+W	切符	きっぷ	kippu	ticket	切符を二枚ください。	きっぷ を にまい ください。	Kippu o nimai kudasai.	Two tickets, please.
+W	ホテル	ホテル	hoteru	hotel	ホテルを予約しました。	ホテル を よやく しました。	Hoteru o yoyaku shimashita.	I booked a hotel.
+W	地図	ちず	chizu	map	地図を見せてください。	ちず を みせて ください。	Chizu o misete kudasai.	Please show me the map.
+W	道	みち	michi	road; way	道に迷いました。	みち に まよいました。	Michi ni mayoimashita.	I've lost my way.
+W	右	みぎ	migi	right	次の角を右に曲がってください。	つぎ の かど を みぎ に まがって ください。	Tsugi no kado o migi ni magatte kudasai.	Turn right at the next corner.
+W	左	ひだり	hidari	left	銀行は左にあります。	ぎんこう は ひだり に あります。	Ginkou wa hidari ni arimasu.	The bank is on the left.
+W	真っ直ぐ	まっすぐ	massugu	straight ahead	真っ直ぐ行ってください。	まっすぐ いって ください。	Massugu itte kudasai.	Please go straight.
+W	どこ	どこ	doko	where	トイレはどこですか。	トイレ は どこ です か。	Toire wa doko desu ka.	Where is the toilet?
+W	旅行	りょこう	ryokou	trip; travel	旅行は楽しかったです。	りょこう は たのしかった です。	Ryokou wa tanoshikatta desu.	The trip was fun.
+W	パスポート	パスポート	pasupooto	passport	パスポートを見せてください。	パスポート を みせて ください。	Pasupooto o misete kudasai.	Please show your passport.
+W	荷物	にもつ	nimotsu	luggage	荷物が重いです。	にもつ が おもい です。	Nimotsu ga omoi desu.	The luggage is heavy.
+W	出口	でぐち	deguchi	exit	出口はあそこです。	でぐち は あそこ です。	Deguchi wa asoko desu.	The exit is over there.
+W	入口	いりぐち	iriguchi	entrance	入口で待っています。	いりぐち で まって います。	Iriguchi de matte imasu.	I'm waiting at the entrance.
+C	shopping	Shopping	🛍️
+W	店	みせ	mise	shop	あの店は安いです。	あの みせ は やすい です。	Ano mise wa yasui desu.	That shop is cheap.
+W	コンビニ	コンビニ	konbini	convenience store	コンビニで水を買います。	コンビニ で みず を かいます。	Konbini de mizu o kaimasu.	I buy water at the convenience store.
+W	お金	おかね	okane	money	お金がありません。	おかね が ありません。	Okane ga arimasen.	I have no money.
+W	円	えん	en	yen	全部で五百円です。	ぜんぶ で ごひゃくえん です。	Zenbu de gohyakuen desu.	It's 500 yen altogether.
+W	いくら	いくら	ikura	how much	これはいくらですか。	これ は いくら です か。	Kore wa ikura desu ka.	How much is this?
+W	高い	たかい	takai	expensive; high	この時計は高いです。	この とけい は たかい です。	Kono tokei wa takai desu.	This watch is expensive.
+W	安い	やすい	yasui	cheap	もっと安いのはありますか。	もっと やすい の は あります か。	Motto yasui no wa arimasu ka.	Do you have a cheaper one?
+W	買う	かう	kau	to buy	新しい服を買う。	あたらしい ふく を かう。	Atarashii fuku o kau.	I buy new clothes.
+W	売る	うる	uru	to sell	この店は靴を売っています。	この みせ は くつ を うって います。	Kono mise wa kutsu o utte imasu.	This shop sells shoes.
+W	財布	さいふ	saifu	wallet	財布を忘れました。	さいふ を わすれました。	Saifu o wasuremashita.	I forgot my wallet.
+W	服	ふく	fuku	clothes	可愛い服ですね。	かわいい ふく です ね。	Kawaii fuku desu ne.	Those are cute clothes.
+W	靴	くつ	kutsu	shoes	靴を脱いでください。	くつ を ぬいで ください。	Kutsu o nuide kudasai.	Please take off your shoes.
+W	かばん	かばん	kaban	bag	かばんの中に何がありますか。	かばん の なか に なに が あります か。	Kaban no naka ni nani ga arimasu ka.	What is in the bag?
+W	傘	かさ	kasa	umbrella	傘を持っていますか。	かさ を もって います か。	Kasa o motte imasu ka.	Do you have an umbrella?
+W	袋	ふくろ	fukuro	bag (shopping)	袋はいりません。	ふくろ は いりません。	Fukuro wa irimasen.	I don't need a bag.
+W	これ	これ	kore	this one	これをください。	これ を ください。	Kore o kudasai.	I'll take this, please.
+W	それ	それ	sore	that one (near you)	それは何ですか。	それ は なん です か。	Sore wa nan desu ka.	What is that?
+W	あれ	あれ	are	that one (over there)	あれは私の車です。	あれ は わたし の くるま です。	Are wa watashi no kuruma desu.	That over there is my car.
+W	カード	カード	kaado	card	カードで払えますか。	カード で はらえます か。	Kaado de haraemasu ka.	Can I pay by card?
+W	現金	げんきん	genkin	cash	現金だけです。	げんきん だけ です。	Genkin dake desu.	Cash only.
+C	daily	Everyday Conversation	💬
+W	名前	なまえ	namae	name	お名前は何ですか。	おなまえ は なん です か。	Onamae wa nan desu ka.	What is your name?
+W	私	わたし	watashi	I; me	私はアンナです。	わたし は アンナ です。	Watashi wa anna desu.	I am Anna.
+W	あなた	あなた	anata	you	あなたの趣味は何ですか。	あなた の しゅみ は なん です か。	Anata no shumi wa nan desu ka.	What is your hobby?
+W	何	なに	nani	what	何をしていますか。	なに を して います か。	Nani o shite imasu ka.	What are you doing?
+W	誰	だれ	dare	who	誰が来ますか。	だれ が きます か。	Dare ga kimasu ka.	Who is coming?
+W	いつ	いつ	itsu	when	誕生日はいつですか。	たんじょうび は いつ です か。	Tanjoubi wa itsu desu ka.	When is your birthday?
+W	どうして	どうして	doushite	why	どうして日本語を勉強しますか。	どうして にほんご を べんきょう します か。	Doushite nihongo o benkyou shimasu ka.	Why do you study Japanese?
+W	どう	どう	dou	how	天気はどうですか。	てんき は どう です か。	Tenki wa dou desu ka.	How is the weather?
+W	分かる	わかる	wakaru	to understand	日本語が少し分かります。	にほんご が すこし わかります。	Nihongo ga sukoshi wakarimasu.	I understand a little Japanese.
+W	もう一度	もういちど	mouichido	one more time	もう一度お願いします。	もう いちど おねがいします。	Mou ichido onegaishimasu.	One more time, please.
+W	ゆっくり	ゆっくり	yukkuri	slowly	ゆっくりお願いします。	ゆっくり おねがいします。	Yukkuri onegaishimasu.	Slowly, please.
+W	大丈夫	だいじょうぶ	daijoubu	all right; OK	大丈夫ですか。	だいじょうぶ です か。	Daijoubu desu ka.	Are you all right?
+W	本当	ほんとう	hontou	true; really	本当ですか。	ほんとう です か。	Hontou desu ka.	Really?
+W	ちょっと	ちょっと	chotto	a little; just a moment	ちょっと待ってください。	ちょっと まって ください。	Chotto matte kudasai.	Please wait a moment.
+W	たくさん	たくさん	takusan	a lot	友達がたくさんいます。	ともだち が たくさん います。	Tomodachi ga takusan imasu.	I have many friends.
+W	少し	すこし	sukoshi	a little	少し疲れました。	すこし つかれました。	Sukoshi tsukaremashita.	I'm a little tired.
+W	行く	いく	iku	to go	どこへ行きますか。	どこ へ いきます か。	Doko e ikimasu ka.	Where are you going?
+W	来る	くる	kuru	to come	明日また来ます。	あした また きます。	Ashita mata kimasu.	I'll come again tomorrow.
+W	見る	みる	miru	to see; to watch	テレビを見ます。	テレビ を みます。	Terebi o mimasu.	I watch TV.
+W	する	する	suru	to do	週末は何をしますか。	しゅうまつ は なに を します か。	Shuumatsu wa nani o shimasu ka.	What do you do on weekends?
+W	天気	てんき	tenki	weather	いい天気ですね。	いい てんき です ね。	Ii tenki desu ne.	Nice weather, isn't it?
+W	仕事	しごと	shigoto	work; job	仕事は忙しいです。	しごと は いそがしい です。	Shigoto wa isogashii desu.	Work is busy.
+C	time	Time and Dates	📅
+W	今	いま	ima	now	今、何時ですか。	いま、 なんじ です か。	Ima, nanji desu ka.	What time is it now?
+W	今日	きょう	kyou	today	今日は暑いですね。	きょう は あつい です ね。	Kyou wa atsui desu ne.	It's hot today, isn't it?
+W	明日	あした	ashita	tomorrow	明日は休みです。	あした は やすみ です。	Ashita wa yasumi desu.	Tomorrow is a day off.
+W	昨日	きのう	kinou	yesterday	昨日は雨でした。	きのう は あめ でした。	Kinou wa ame deshita.	It rained yesterday.
+W	朝	あさ	asa	morning	朝は早く起きます。	あさ は はやく おきます。	Asa wa hayaku okimasu.	I get up early in the morning.
+W	昼	ひる	hiru	noon; daytime	昼は忙しいです。	ひる は いそがしい です。	Hiru wa isogashii desu.	I'm busy during the day.
+W	夜	よる	yoru	night; evening	夜は本を読みます。	よる は ほん を よみます。	Yoru wa hon o yomimasu.	I read in the evening.
+W	毎日	まいにち	mainichi	every day	毎日走っています。	まいにち はしって います。	Mainichi hashitte imasu.	I run every day.
+W	週末	しゅうまつ	shuumatsu	weekend	週末は何をしましたか。	しゅうまつ は なに を しました か。	Shuumatsu wa nani o shimashita ka.	What did you do on the weekend?
+W	月曜日	げつようび	getsuyoubi	Monday	月曜日は忙しいです。	げつようび は いそがしい です。	Getsuyoubi wa isogashii desu.	Mondays are busy.
+W	火曜日	かようび	kayoubi	Tuesday	火曜日にテストがあります。	かようび に テスト が あります。	Kayoubi ni tesuto ga arimasu.	There's a test on Tuesday.
+W	水曜日	すいようび	suiyoubi	Wednesday	水曜日は休みです。	すいようび は やすみ です。	Suiyoubi wa yasumi desu.	Wednesday is my day off.
+W	木曜日	もくようび	mokuyoubi	Thursday	木曜日に会いましょう。	もくようび に あいましょう。	Mokuyoubi ni aimashou.	Let's meet on Thursday.
+W	金曜日	きんようび	kin'youbi	Friday	今日は金曜日です。	きょう は きんようび です。	Kyou wa kin'youbi desu.	Today is Friday.
+W	土曜日	どようび	doyoubi	Saturday	土曜日に買い物をします。	どようび に かいもの を します。	Doyoubi ni kaimono o shimasu.	I go shopping on Saturday.
+W	日曜日	にちようび	nichiyoubi	Sunday	日曜日は家にいます。	にちようび は いえ に います。	Nichiyoubi wa ie ni imasu.	I'm at home on Sunday.
+W	来週	らいしゅう	raishuu	next week	来週、京都へ行きます。	らいしゅう、 きょうと へ いきます。	Raishuu, kyouto e ikimasu.	I'm going to Kyoto next week.
+W	先週	せんしゅう	senshuu	last week	先週は寒かったです。	せんしゅう は さむかった です。	Senshuu wa samukatta desu.	It was cold last week.
+W	今年	ことし	kotoshi	this year	今年は二十歳になります。	ことし は はたち に なります。	Kotoshi wa hatachi ni narimasu.	I turn twenty this year.
+W	来年	らいねん	rainen	next year	来年、日本に行きたいです。	らいねん、 にほん に いきたい です。	Rainen, nihon ni ikitai desu.	I want to go to Japan next year.
+W	時間	じかん	jikan	time; hours	時間がありません。	じかん が ありません。	Jikan ga arimasen.	I don't have time.
+W	誕生日	たんじょうび	tanjoubi	birthday	誕生日おめでとう。	たんじょうび おめでとう。	Tanjoubi omedetou.	Happy birthday.
+C	emotions	Emotions	😊
+W	嬉しい	うれしい	ureshii	happy; glad	会えて嬉しいです。	あえて うれしい です。	Aete ureshii desu.	I'm glad to meet you.
+W	楽しい	たのしい	tanoshii	fun; enjoyable	パーティーは楽しいです。	パーティー は たのしい です。	Paatii wa tanoshii desu.	The party is fun.
+W	悲しい	かなしい	kanashii	sad	この映画は悲しいです。	この えいが は かなしい です。	Kono eiga wa kanashii desu.	This movie is sad.
+W	寂しい	さびしい	sabishii	lonely	一人は寂しいです。	ひとり は さびしい です。	Hitori wa sabishii desu.	Being alone is lonely.
+W	怒る	おこる	okoru	to get angry	父は怒りませんでした。	ちち は おこりません でした。	Chichi wa okorimasen deshita.	My father didn't get angry.
+W	怖い	こわい	kowai	scary; afraid	犬が怖いです。	いぬ が こわい です。	Inu ga kowai desu.	I'm afraid of dogs.
+W	好き	すき	suki	liked; to like	音楽が好きです。	おんがく が すき です。	Ongaku ga suki desu.	I like music.
+W	嫌い	きらい	kirai	disliked; to dislike	虫が嫌いです。	むし が きらい です。	Mushi ga kirai desu.	I dislike bugs.
+W	大好き	だいすき	daisuki	to love; favorite	猫が大好きです。	ねこ が だいすき です。	Neko ga daisuki desu.	I love cats.
+W	面白い	おもしろい	omoshiroi	interesting; funny	その本は面白いです。	その ほん は おもしろい です。	Sono hon wa omoshiroi desu.	That book is interesting.
+W	つまらない	つまらない	tsumaranai	boring	テレビはつまらないです。	テレビ は つまらない です。	Terebi wa tsumaranai desu.	The TV is boring.
+W	疲れる	つかれる	tsukareru	to get tired	今日は疲れました。	きょう は つかれました。	Kyou wa tsukaremashita.	I got tired today.
+W	眠い	ねむい	nemui	sleepy	朝はいつも眠いです。	あさ は いつも ねむい です。	Asa wa itsumo nemui desu.	I'm always sleepy in the morning.
+W	心配	しんぱい	shinpai	worry; worried	母は心配しています。	はは は しんぱい して います。	Haha wa shinpai shite imasu.	My mother is worried.
+W	安心	あんしん	anshin	relief; peace of mind	それを聞いて安心しました。	それ を きいて あんしん しました。	Sore o kiite anshin shimashita.	I was relieved to hear that.
+W	驚く	おどろく	odoroku	to be surprised	ニュースに驚きました。	ニュース に おどろきました。	Nyuusu ni odorokimashita.	I was surprised by the news.
+W	恥ずかしい	はずかしい	hazukashii	embarrassed	とても恥ずかしかったです。	とても はずかしかった です。	Totemo hazukashikatta desu.	I was very embarrassed.
+W	幸せ	しあわせ	shiawase	happiness; happy	私は幸せです。	わたし は しあわせ です。	Watashi wa shiawase desu.	I am happy.
+W	残念	ざんねん	zannen	unfortunate; too bad	それは残念ですね。	それ は ざんねん です ね。	Sore wa zannen desu ne.	That's too bad.
+W	笑う	わらう	warau	to laugh	赤ちゃんが笑っています。	あかちゃん が わらって います。	Akachan ga waratte imasu.	The baby is laughing.
+W	泣く	なく	naku	to cry	子供が泣いています。	こども が ないて います。	Kodomo ga naite imasu.	A child is crying.

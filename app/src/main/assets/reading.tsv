@@ -1,0 +1,91 @@
+P	r5-morning	N5	My Morning	🌅	A short text about a morning routine.
+S		私は毎朝六時に起きます。	わたし は まいあさ ろくじ に おきます。	Watashi wa maiasa rokuji ni okimasu.	I get up at six every morning.
+S		朝ご飯にパンを食べて、牛乳を飲みます。	あさごはん に パン を たべて、 ぎゅうにゅう を のみます。	Asagohan ni pan o tabete, gyuunyuu o nomimasu.	For breakfast I eat bread and drink milk.
+S		七時半に家を出ます。	しちじはん に いえ を でます。	Shichijihan ni ie o demasu.	I leave home at half past seven.
+S		電車で学校へ行きます。	でんしゃ で がっこう へ いきます。	Densha de gakkou e ikimasu.	I go to school by train.
+S		学校は八時に始まります。	がっこう は はちじ に はじまります。	Gakkou wa hachiji ni hajimarimasu.	School starts at eight o'clock.
+Q	What time does the writer get up?	Six o'clock	Seven o'clock	Half past seven	Eight o'clock	The text begins with 毎朝六時に起きます: ろくじ is six o'clock.
+Q	What does the writer drink for breakfast?	Milk	Tea	Coffee	Water	牛乳 (ぎゅうにゅう) means milk.
+Q	How does the writer go to school?	By train	By bus	On foot	By taxi	電車で学校へ行きます: 電車 is a train.
+P	r5-family	N5	My Family	👨‍👩‍👧	A short self-introduction about the writer's family.
+S		私の家族は四人です。	わたし の かぞく は よにん です。	Watashi no kazoku wa yonin desu.	My family has four people.
+S		父と母と弟と私です。	ちち と はは と おとうと と わたし です。	Chichi to haha to otouto to watashi desu.	It is my father, my mother, my younger brother and me.
+S		父は会社員です。	ちち は かいしゃいん です。	Chichi wa kaishain desu.	My father is an office worker.
+S		母は先生です。学校で英語を教えます。	はは は せんせい です。 がっこう で えいご を おしえます。	Haha wa sensei desu. gakkou de eigo o oshiemasu.	My mother is a teacher. She teaches English at a school.
+S		弟は十歳です。サッカーが好きです。	おとうと は じゅっさい です。 サッカー が すき です。	Otouto wa jussai desu. sakkaa ga suki desu.	My younger brother is ten years old. He likes soccer.
+Q	How many people are in the writer's family?	Four	Three	Five	Six	四人 (よにん) is four people.
+Q	What does the writer's mother teach?	English	Japanese	Maths	Music	母は…英語を教えます: 英語 is English.
+Q	What does the younger brother like?	Soccer	Baseball	Music	Reading	弟は…サッカーが好きです。
+P	r5-shopping	N5	Shopping with a Friend	🛍️	A short diary entry about a shopping trip.
+S		昨日、友達とデパートへ行きました。	きのう、 ともだち と デパート へ いきました。	Kinou, tomodachi to depaato e ikimashita.	Yesterday I went to a department store with a friend.
+S		私は白いシャツを買いました。	わたし は しろい シャツ を かいました。	Watashi wa shiroi shatsu o kaimashita.	I bought a white shirt.
+S		友達は黒いかばんを買いました。	ともだち は くろい かばん を かいました。	Tomodachi wa kuroi kaban o kaimashita.	My friend bought a black bag.
+S		かばんは五千円でした。	かばん は ごせんえん でした。	Kaban wa gosen'en deshita.	The bag was five thousand yen.
+S		そのあと、二人でコーヒーを飲みました。	そのあと、 ふたり で コーヒー を のみました。	Sonoato, futari de koohii o nomimashita.	After that, the two of us had coffee.
+Q	Who did the writer go to the department store with?	A friend	Family	A teacher	Alone	友達と (ともだちと) means with a friend.
+Q	What did the writer buy?	A white shirt	A black bag	A blue shirt	Shoes	私は白いシャツを買いました。
+Q	How much was the bag?	5,000 yen	500 yen	3,000 yen	15,000 yen	五千円 is five thousand yen.
+P	r5-weekend	N5	Weekend Plans	⛰️	A short text about the weather and a plan.
+S		今日は雨です。	きょう は あめ です。	Kyou wa ame desu.	Today it is rainy.
+S		明日は天気がいいです。土曜日です。	あした は てんき が いい です。 どようび です。	Ashita wa tenki ga ii desu. doyoubi desu.	Tomorrow the weather will be nice. It is Saturday.
+S		友達と山へ行きます。	ともだち と やま へ いきます。	Tomodachi to yama e ikimasu.	I will go to the mountain with a friend.
+S		朝、お弁当を作ります。	あさ、 おべんとう を つくります。	Asa, obentou o tsukurimasu.	In the morning I will make a lunch box.
+S		山でおにぎりを食べます。	やま で おにぎり を たべます。	Yama de onigiri o tabemasu.	On the mountain I will eat rice balls.
+Q	What is the weather like today?	Rainy	Sunny	Snowy	Cloudy	今日は雨です: 雨 is rain.
+Q	On which day will the writer go to the mountain?	Saturday	Friday	Sunday	Monday	明日は…土曜日です。
+Q	What will the writer make in the morning?	A lunch box	Breakfast	Tea	A cake	お弁当を作ります。
+P	r5-room	N5	My Room	🏠	A short description of a room.
+S		私の部屋は小さいです。	わたし の へや は ちいさい です。	Watashi no heya wa chiisai desu.	My room is small.
+S		部屋に机とベッドがあります。	へや に つくえ と ベッド が あります。	Heya ni tsukue to beddo ga arimasu.	There is a desk and a bed in my room.
+S		机の上に本が三冊あります。	つくえ の うえ に ほん が さんさつ あります。	Tsukue no ue ni hon ga sansatsu arimasu.	There are three books on the desk.
+S		窓のそばに猫がいます。	まど の そば に ねこ が います。	Mado no soba ni neko ga imasu.	There is a cat by the window.
+S		猫の名前はミミです。	ねこ の なまえ は ミミ です。	Neko no namae wa mimi desu.	The cat's name is Mimi.
+Q	How many books are on the desk?	Three	Two	Four	Five	三冊 (さんさつ) is three volumes.
+Q	Where is the cat?	By the window	On the bed	On the desk	Outside	窓のそばに猫がいます: 窓 is window.
+Q	What is the cat's name?	Mimi	Yuki	Tama	Koro	猫の名前はミミです。
+P	r4-study	N4	Studying Japanese	📚	A short text from a learner of Japanese.
+S		私は去年から日本語を勉強しています。	わたし は きょねん から にほんご を べんきょう して います。	Watashi wa kyonen kara nihongo o benkyou shite imasu.	I have been studying Japanese since last year.
+S		毎日三十分、単語を覚えます。	まいにち さんじゅっぷん、 たんご を おぼえます。	Mainichi sanjuppun, tango o oboemasu.	Every day I memorise words for thirty minutes.
+S		漢字は難しいですが、おもしろいです。	かんじ は むずかしい です が、 おもしろい です。	Kanji wa muzukashii desu ga, omoshiroi desu.	Kanji is difficult, but it is interesting.
+S		来年、日本へ行って、友達と日本語で話したいです。	らいねん、 にほん へ いって、 ともだち と にほんご で はなしたい です。	Rainen, nihon e itte, tomodachi to nihongo de hanashitai desu.	Next year I want to go to Japan and talk with my friends in Japanese.
+S		そのために、毎週土曜日に先生とオンラインで練習しています。	そのために、 まいしゅう どようび に せんせい と オンライン で れんしゅう して います。	Sonotameni, maishuu doyoubi ni sensei to onrain de renshuu shite imasu.	For that, I practise online with my teacher every Saturday.
+Q	How long does the writer memorise words each day?	Thirty minutes	One hour	Ten minutes	Two hours	三十分 is thirty minutes.
+Q	What does the writer find difficult?	Kanji	Speaking	Listening	Grammar	漢字は難しいです: 漢字 is kanji.
+Q	What does the writer want to do next year?	Go to Japan	Take a test	Change jobs	Teach Japanese	来年、日本へ行って…話したいです。
+Q	When does the writer practise with the teacher?	Every Saturday	Every Sunday	Every day	Once a month	毎週土曜日 means every Saturday.
+P	r4-train	N4	Missed the Train	🚉	A short story about a bad morning.
+S		今朝、寝坊してしまいました。	けさ、 ねぼう して しまいました。	Kesa, nebou shite shimaimashita.	This morning I overslept, I'm afraid.
+S		急いで駅へ走りましたが、電車はもう出ていました。	いそいで えき へ はしりましたが、 でんしゃ は もう でて いました。	Isoide eki e hashirimashitaga, densha wa mou dete imashita.	I hurried and ran to the station, but the train had already left.
+S		次の電車は二十分後でした。	つぎ の でんしゃ は にじゅっぷんご でした。	Tsugi no densha wa nijuppungo deshita.	The next train was twenty minutes later.
+S		会社に遅れるので、上司に電話しました。	かいしゃ に おくれる ので、 じょうし に でんわ しました。	Kaisha ni okureru node, joushi ni denwa shimashita.	Because I was going to be late for work, I phoned my boss.
+S		上司は「大丈夫ですよ」と言ってくれました。	じょうし は 「だいじょうぶ です よ」 と いって くれました。	Joushi wa daijoubu desu yo to itte kuremashita.	My boss kindly said, "It's all right."
+Q	Why was the writer late?	They overslept	The train stopped	They were ill	They lost a key	寝坊してしまいました means overslept.
+Q	How long until the next train?	Twenty minutes	Ten minutes	Two hours	Five minutes	二十分後 is twenty minutes later.
+Q	What did the writer do about being late?	Phoned the boss	Took a taxi	Went home	Sent a letter	上司に電話しました: 上司 is the boss.
+P	r4-kyoto	N4	A Trip to Kyoto	🏯	A short travel diary.
+S		先月、家族と京都へ旅行しました。	せんげつ、 かぞく と きょうと へ りょこう しました。	Sengetsu, kazoku to kyouto e ryokou shimashita.	Last month I travelled to Kyoto with my family.
+S		新幹線で二時間ぐらいかかりました。	しんかんせん で にじかん ぐらい かかりました。	Shinkansen de nijikan gurai kakarimashita.	It took about two hours by bullet train.
+S		京都では、有名なお寺を見たり、お土産を買ったりしました。	きょうと では、 ゆうめい な おてら を みたり、 おみやげ を かったり しました。	Kyouto dewa, yuumei na otera o mitari, omiyage o kattari shimashita.	In Kyoto we looked at famous temples and bought souvenirs, among other things.
+S		旅館の晩ご飯はとても美味しかったです。	りょかん の ばんごはん は とても おいしかった です。	Ryokan no bangohan wa totemo oishikatta desu.	The dinner at the Japanese inn was very delicious.
+S		また行きたいと思います。	また いきたい と おもいます。	Mata ikitai to omoimasu.	I think I want to go again.
+Q	Who did the writer travel with?	Family	Friends	Colleagues	Alone	家族と (かぞくと) means with family.
+Q	How did they get to Kyoto?	By bullet train	By plane	By car	By bus	新幹線 is the bullet train.
+Q	Where was the delicious dinner?	At a Japanese inn	At a school	At home	At a station	旅館の晩ご飯: 旅館 is a Japanese inn.
+P	r4-sick	N4	Feeling Sick	🤒	A short diary entry about a cold.
+S		昨日の夜から、頭が痛くて、熱もありました。	きのう の よる から、 あたま が いたくて、 ねつ も ありました。	Kinou no yoru kara, atama ga itakute, netsu mo arimashita.	From last night I had a headache and a fever as well.
+S		今朝、病院へ行きました。	けさ、 びょういん へ いきました。	Kesa, byouin e ikimashita.	This morning I went to the hospital.
+S		医者は「風邪ですね」と言いました。	いしゃ は 「かぜ です ね」 と いいました。	Isha wa kaze desu ne to iimashita.	The doctor said, "It's a cold."
+S		薬をもらって、家に帰りました。	くすり を もらって、 いえ に かえりました。	Kusuri o moratte, ie ni kaerimashita.	I got some medicine and went home.
+S		今日は仕事を休んで、ゆっくり寝ます。	きょう は しごと を やすんで、 ゆっくり ねます。	Kyou wa shigoto o yasunde, yukkuri nemasu.	Today I will take the day off work and sleep.
+Q	What were the writer's symptoms?	A headache and a fever	A cough and a sore throat	A stomach ache	A broken leg	頭が痛くて、熱もありました。
+Q	What did the doctor say it was?	A cold	The flu	Nothing serious	A stomach problem	風邪 (かぜ) is a cold.
+Q	What will the writer do today?	Rest instead of working	Go to the office	Go shopping	Study	仕事を休んで、ゆっくり寝ます。
+P	r4-party	N4	An Invitation	📧	A short message to a friend.
+S		田中さん、お元気ですか。	たなか さん、 おげんき です か。	Tanaka san, ogenki desu ka.	Mr. Tanaka, how are you?
+S		来週の土曜日に、うちでパーティーをします。	らいしゅう の どようび に、 うち で パーティー を します。	Raishuu no doyoubi ni, uchi de paatii o shimasu.	Next Saturday I am having a party at my house.
+S		友達が五人来る予定です。	ともだち が ごにん くる よてい です。	Tomodachi ga gonin kuru yotei desu.	Five friends are planning to come.
+S		私は料理を作りますから、飲み物を持ってきてくれませんか。	わたし は りょうり を つくります から、 のみもの を もって きて くれません か。	Watashi wa ryouri o tsukurimasu kara, nomimono o motte kite kuremasen ka.	I will cook, so could you bring something to drink?
+S		返事を待っています。	へんじ を まって います。	Henji o matte imasu.	I look forward to your reply.
+Q	When is the party?	Next Saturday	This Sunday	Tomorrow	Next month	来週の土曜日 is next Saturday.
+Q	How many friends are coming?	Five	Three	Ten	Two	五人 (ごにん) is five people.
+Q	What does the writer ask Mr. Tanaka to bring?	Drinks	Food	Music	Flowers	飲み物 means drinks.

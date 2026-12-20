@@ -1,0 +1,56 @@
+Q	particle	これ ___ 私の 本です。 (This is my book.)	は	を	に	で	は marks the topic: "As for this, it is my book."
+Q	particle	私は 毎朝 パン ___ 食べます。 (I eat bread every morning.)	を	に	で	の	The thing that is eaten takes を.
+Q	particle	図書館 ___ 勉強します。 (I study at the library.)	で	に	を	が	で marks the place where an action happens.
+Q	particle	日曜日 ___ 友達に 会います。 (I meet a friend on Sunday.)	に	を	で	の	Days of the week and clock times take に.
+Q	particle	私は 犬 ___ 好きです。 (I like dogs.)	が	を	に	で	好き takes が for the thing that is liked.
+Q	particle	東京から 大阪 ___ 新幹線で 二時間半です。 (From Tokyo to Osaka it is two and a half hours.)	まで	に	を	が	から marks the start and まで marks the end.
+Q	particle	これは 田中さん ___ 傘です。 (This is Mr. Tanaka's umbrella.)	の	は	を	に	の links two nouns and shows possession.
+Q	particle	友達 ___ 映画を 見ました。 (I watched a movie with a friend.)	と	を	で	が	と means "with" a companion.
+Q	particle	あなたは 学生です。 私 ___ 学生です。 (You are a student. I am a student too.)	も	を	に	で	も means "also" and replaces は.
+Q	particle	机の 上に 猫 ___ います。 (There is a cat on the desk.)	が	を	で	へ	います marks the living thing that exists with が.
+Q	particle	電車 ___ 学校へ 行きます。 (I go to school by train.)	で	に	を	が	で marks the means of transport.
+Q	particle	弟 ___ 本を あげました。 (I gave a book to my younger brother.)	に	を	で	の	The receiver of a gift takes に.
+Q	question	これは 何 ___ 。 (What is this?)	ですか	です	ですよ	だ	Adding か at the end turns a sentence into a question.
+Q	question	___ 来ましたか。 (When did you come?)	いつ	どこ	だれ	いくら	いつ means "when".
+Q	question	駅は ___ ですか。 (Where is the station?)	どこ	いつ	だれ	なに	どこ asks about a place.
+Q	question	この かばんは ___ ですか。 (How much is this bag?)	いくら	どこ	だれ	いつ	いくら asks the price.
+Q	question	あの 人は ___ ですか。 (Who is that person?)	だれ	どこ	いつ	いくら	だれ asks about a person.
+Q	question	Which sentence asks "Do you like sushi?"	すしが 好きですか。	すしが 好きです。	か すしが 好きです。	すしが か 好きです。	か goes at the very end of the sentence.
+Q	question	何時に 起きますか。 ― ___ 起きます。 (I get up at seven.)	七時に	七人に	七円に	七階に	七時 is "seven o'clock", and times take に.
+Q	question	Which question word asks for a reason ("why")?	どうして	どこ	いつ	だれ	どうして means "why".
+Q	negative	私は 肉を 食べ ___ 。 (I don't eat meat.)	ません	ます	ました	ませんです	The polite negative of 食べます is 食べません.
+Q	negative	田中さんは 先生 ___ 。 (Mr. Tanaka is not a teacher.)	じゃありません	ありません	いません	ません	Nouns make the negative with じゃありません (or ではありません).
+Q	negative	この 本は 高 ___ です。 (This book is not expensive.)	くない	ない	じゃない	くなかった	An い-adjective replaces い with くない.
+Q	negative	今日は 暇 ___ です。 (I'm not free today.)	じゃない	くない	ない	ません	暇 is a な-adjective, so its negative is じゃない.
+Q	negative	きのうは 雨が 降り ___ でした。 (It did not rain yesterday.)	ません	ました	ない	ませんです	The polite past negative is ませんでした.
+Q	negative	ここに 猫は ___ 。 (There are no cats here.)	いません	ありません	ない	いる	Living things use います, so the negative is いません.
+Q	negative	Which is the casual negative of 飲みます?	飲まない	飲みない	飲むない	飲まません	Verbs ending in む change to ま + ない: 飲まない.
+Q	negative	Which means "I did not see it" (polite)?	見ませんでした	見ません	見ました	見ましたない	ませんでした is the polite past negative.
+Q	tense	昨日 映画を 見 ___ 。 (I watched a movie yesterday.)	ました	ます	ません	ましょう	Past polite verbs end in ました.
+Q	tense	毎日 七時に 起き ___ 。 (I get up at seven every day.)	ます	ました	ませんでした	ましょう	A regular habit uses the present form ます.
+Q	tense	去年の 夏は 暑 ___ 。 (Last summer was hot.)	かったです	いです	くないです	かったでした	The past of an い-adjective is かった, plus です to be polite.
+Q	tense	明日 友達に 会い ___ 。 (I will meet a friend tomorrow.)	ます	ました	ませんでした	たい	Japanese uses the present form for the future too.
+Q	tense	この 町は 昔 静か ___ 。 (This town was quiet long ago.)	でした	です	じゃありません	かったです	The past of a noun or な-adjective with です is でした.
+Q	tense	先週 日本へ 来 ___ 。 (I came to Japan last week.)	ました	ます	ません	ましょう	先週 (last week) means the past: 来ました.
+Q	tense	Which is the polite past of 食べます?	食べました	食べます	食べません	食べて	ました marks the polite past.
+Q	tense	先月は 忙し ___ 。 (I was busy last month.)	かったです	いです	くないです	かったでした	The past of 忙しい is 忙しかった; add です to be polite.
+Q	polite	Which is the polite form of 食べる?	食べます	食べる	食べた	食べない	Polite verbs end in ます.
+Q	polite	Which is the casual form of 行きます?	行く	行きます	行きません	行きました	The plain (casual) form is the dictionary form: 行く.
+Q	polite	先生、これは 何 ___ 。 (Teacher, what is this?)	ですか	なの	だ	だよ	Speaking to a teacher you use the polite ですか.
+Q	polite	Which is the casual way to say "thank you" to a friend?	ありがとう	ありがとうございました	ありがとうございます	どうもありがとうございます	Between friends you can drop ございます.
+Q	polite	Which is the casual past of 食べました?	食べた	食べる	食べない	食べました	Casual past verbs end in た: 食べた.
+Q	polite	Which is the polite negative of 食べない?	食べません	食べないます	食べた	食べませ	ない is casual; the polite negative is ません.
+Q	polite	Which is the casual form of です in "A is B"?	だ	です	でした	ます	だ is the plain form of です.
+Q	polite	Which sentence is polite?	私は 学生です。	俺は 学生だ。	私は 学生だよ。	ぼくは 学生なんだ。	です marks polite speech. だ, だよ and なんだ are casual.
+B	I eat sushi every day.	毎日 すしを 食べます。	まいにち すし を たべます。	Mainichi sushi o tabemasu.
+B	I go to school by train.	電車で 学校へ 行きます。	でんしゃ で がっこう へ いきます。	Densha de gakkou e ikimasu.
+B	My friend is a teacher.	友達は 先生です。	ともだち は せんせい です。	Tomodachi wa sensei desu.
+B	Where is the bathroom?	トイレは どこですか。	トイレ は どこ です か。	Toire wa doko desu ka.
+B	I watched a movie yesterday.	昨日 映画を 見ました。	きのう えいが を みました。	Kinou eiga o mimashita.
+B	This book is interesting.	この 本は おもしろいです。	この ほん は おもしろい です。	Kono hon wa omoshiroi desu.
+B	I want to drink water.	水を 飲みたいです。	みず を のみたい です。	Mizu o nomitai desu.
+B	Please write your name here.	ここに 名前を 書いてください。	ここ に なまえ を かいて ください。	Koko ni namae o kaite kudasai.
+B	There is a cat on the desk.	机の 上に 猫が います。	つくえ の うえ に ねこ が います。	Tsukue no ue ni neko ga imasu.
+B	Did you eat breakfast?	朝ご飯を 食べましたか。	あさごはん を たべました か。	Asagohan o tabemashita ka.
+B	I do not drink coffee.	コーヒーを 飲みません。	コーヒー を のみません。	Koohii o nomimasen.
+B	Let's go together.	一緒に 行きましょう。	いっしょ に いきましょう。	Issho ni ikimashou.

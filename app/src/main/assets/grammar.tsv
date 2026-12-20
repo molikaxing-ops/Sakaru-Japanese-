@@ -1,0 +1,255 @@
+L	N5	desu	A is B: です	A は B です
+E	Japanese sentences end with the verb or です. です is a polite "am / is / are" and does not change for I, you or they. は marks the topic and is pronounced "wa" here.
+X	私は学生です。	わたし は がくせい です。	Watashi wa gakusei desu.	I am a student.
+X	田中さんは先生です。	たなか さん は せんせい です。	Tanaka san wa sensei desu.	Mr. Tanaka is a teacher.
+X	これは本です。	これ は ほん です。	Kore wa hon desu.	This is a book.
+Q	Where does です go in a sentence?	At the end	At the beginning	Right after the topic	Before は	Japanese puts です (and verbs) at the end of the sentence.
+Q	私 ___ 学生です。	は	を	に	で	は marks the topic: "As for me, (I) am a student."
+L	N5	word-order	Basic word order	Topic + Object + Verb
+E	English says "I eat sushi". Japanese says "I sushi eat". The verb comes last. Small words called particles follow each noun and show its job, so subjects that are obvious are often left out.
+X	私は寿司を食べます。	わたし は すし を たべます。	Watashi wa sushi o tabemasu.	I eat sushi.
+X	母は本を読みます。	はは は ほん を よみます。	Haha wa hon o yomimasu.	My mother reads a book.
+X	お茶を飲みます。	おちゃ を のみます。	Ocha o nomimasu.	(I) drink tea.
+Q	Which order is normal in Japanese?	Subject - Object - Verb	Subject - Verb - Object	Verb - Subject - Object	Object - Verb - Subject	The verb comes at the end.
+Q	"I drink water." Which is correct?	水を飲みます。	飲みます水を。	水飲みますを。	を水飲みます。	The object + を comes first, then the verb.
+L	N5	particle-wa	Topic particle は	Topic は comment
+E	は introduces what you are talking about. It is written with the hiragana "ha" but read "wa" when it is a particle. Think "as for ...".
+X	今日は暑いです。	きょう は あつい です。	Kyou wa atsui desu.	Today is hot.
+X	兄は大学生です。	あに は だいがくせい です。	Ani wa daigakusei desu.	My older brother is a university student.
+X	肉は食べません。	にく は たべません。	Niku wa tabemasen.	As for meat, I don't eat it.
+Q	How is the particle は pronounced?	wa	ha	ba	o	As a particle it is always read "wa".
+Q	今日 ___ いい天気です。	は	を	で	の	"As for today": は marks the topic.
+L	N5	particle-ga	Subject particle が	Noun が ...
+E	が marks the subject, especially new information or the answer to "who?" or "what?". It is also used with 好き, 嫌い, 分かる, あります and います.
+X	誰が来ますか。	だれ が きます か。	Dare ga kimasu ka.	Who is coming?
+X	猫が好きです。	ねこ が すき です。	Neko ga suki desu.	I like cats.
+X	雨が降っています。	あめ が ふって います。	Ame ga futte imasu.	It is raining.
+Q	音楽 ___ 好きです。	が	を	で	に	好き takes が for the thing that is liked.
+Q	誰 ___ 来ましたか。	が	は	を	の	Question words as the subject take が, never は.
+L	N5	particle-wo	Object particle を	Noun を verb
+E	を marks the direct object, the thing the action is done to. It is pronounced "o".
+X	パンを食べます。	パン を たべます。	Pan o tabemasu.	I eat bread.
+X	映画を見ました。	えいが を みました。	Eiga o mimashita.	I watched a movie.
+X	手紙を書きます。	てがみ を かきます。	Tegami o kakimasu.	I write a letter.
+Q	本 ___ 読みます。	を	に	の	が	The book is what gets read, so it takes を.
+Q	How is を pronounced?	o	wo-ha	wa	e	The particle を sounds like "o".
+L	N5	particle-ni	Particle に: time and destination	Time / Place に verb
+E	に marks a point in time, a destination, and the place where something or someone exists. Words like 今日 and 毎日 do not take に.
+X	七時に起きます。	しちじ に おきます。	Shichiji ni okimasu.	I get up at seven.
+X	日本に行きます。	にほん に いきます。	Nihon ni ikimasu.	I go to Japan.
+X	部屋に猫がいます。	へや に ねこ が います。	Heya ni neko ga imasu.	There is a cat in the room.
+Q	九時 ___ 寝ます。	に	を	で	の	Clock times take に.
+Q	Which word normally does NOT take に?	毎日	三時	日曜日	七月	Relative time words such as 毎日 are used alone.
+L	N5	particle-de	Particle で: place of action and means	Place / Tool で verb
+E	で marks where an action happens and what you do it with: a tool, language or vehicle.
+X	図書館で勉強します。	としょかん で べんきょう します。	Toshokan de benkyou shimasu.	I study at the library.
+X	バスで学校へ行きます。	バス で がっこう へ いきます。	Basu de gakkou e ikimasu.	I go to school by bus.
+X	日本語で話してください。	にほんご で はなして ください。	Nihongo de hanashite kudasai.	Please speak in Japanese.
+Q	レストラン ___ 食べます。	で	に	を	が	An action (eating) happens there, so use で.
+Q	電車 ___ 行きます。	で	を	の	が	Means of transport take で.
+L	N5	particle-no	Particle の: possession	Noun の noun
+E	の connects two nouns. The first one describes or owns the second, like 's or "of".
+X	これは私の本です。	これ は わたし の ほん です。	Kore wa watashi no hon desu.	This is my book.
+X	日本語の先生です。	にほんご の せんせい です。	Nihongo no sensei desu.	(She) is a Japanese-language teacher.
+X	友達の家に行きます。	ともだち の いえ に いきます。	Tomodachi no ie ni ikimasu.	I go to my friend's house.
+Q	私 ___ かばんです。	の	は	を	に	の shows that the bag belongs to me.
+Q	What does 日本の車 mean?	a Japanese car	Japan by car	the car goes to Japan	a car and Japan	The first noun describes the second.
+L	N5	particle-mo-to	も, と, から, まで	Noun も / と / から / まで
+E	も means "also" and replaces は, が or を. と means "and" between nouns, or "with" a person. から means "from" and まで means "until / to".
+X	私も学生です。	わたし も がくせい です。	Watashi mo gakusei desu.	I am also a student.
+X	パンと卵を食べます。	パン と たまご を たべます。	Pan to tamago o tabemasu.	I eat bread and eggs.
+X	九時から五時まで働きます。	くじ から ごじ まで はたらきます。	Kuji kara goji made hatarakimasu.	I work from nine to five.
+Q	私 ___ 行きます。(I will go too.)	も	と	の	を	も means "too".
+Q	東京 ___ 京都まで。	から	と	も	を	から marks the starting point.
+L	N5	questions	Questions with か	Statement + か
+E	Add か to the end of a polite sentence to make a question. The word order does not change. Question words (何, 誰, どこ, いつ, いくら) stay where the answer would be.
+X	学生ですか。	がくせい です か。	Gakusei desu ka.	Are you a student?
+X	これは何ですか。	これ は なん です か。	Kore wa nan desu ka.	What is this?
+X	トイレはどこですか。	トイレ は どこ です か。	Toire wa doko desu ka.	Where is the toilet?
+Q	How do you turn です into a question?	Add か	Add ね	Move です to the front	Add の before です	か is the question marker.
+Q	"Where is the station?"	駅はどこですか。	どこは駅ですか。	駅ですかどこは。	どこですか駅を。	The question word sits where the answer would go.
+L	N5	masu	Polite verbs: ます	verb stem + ます
+E	The ます form is the polite present and future. Ru-verbs drop る: 食べる → 食べます. U-verbs change the last sound to the i-row: 飲む → 飲みます. Irregular: する → します, 来る → 来ます (きます).
+X	毎朝コーヒーを飲みます。	まいあさ コーヒー を のみます。	Maiasa koohii o nomimasu.	I drink coffee every morning.
+X	明日、映画を見ます。	あした、 えいが を みます。	Ashita, eiga o mimasu.	I will watch a movie tomorrow.
+X	週末に勉強します。	しゅうまつ に べんきょう します。	Shuumatsu ni benkyou shimasu.	I study on weekends.
+Q	What is the ます form of 飲む?	飲みます	飲むます	飲ます	飲めます	む becomes み before ます.
+Q	What is the ます form of 食べる?	食べます	食べります	食びます	食べるます	食べる is a ru-verb: drop る and add ます.
+Q	What is the ます form of 来る?	きます	くります	こます	くます	来る is irregular.
+L	N5	negative	Negative: ません and じゃありません	verb stem + ません / noun + じゃありません
+E	Change ます to ません to say "do not". For nouns and な-adjectives change です to じゃありません (more formal: ではありません).
+X	お酒は飲みません。	おさけ は のみません。	Osake wa nomimasen.	I don't drink alcohol.
+X	私は先生じゃありません。	わたし は せんせい じゃありません。	Watashi wa sensei jaarimasen.	I am not a teacher.
+X	テレビは見ません。	テレビ は みません。	Terebi wa mimasen.	I don't watch TV.
+Q	Negative of 行きます?	行きません	行きますない	行くません	行かます	Replace ます with ません.
+Q	"It is not a book."	本じゃありません。	本ません。	本くないです。	本ないます。	Nouns are negated with じゃありません.
+L	N5	past	Past tense: ました and でした	ます → ました / です → でした
+E	For polite past, ます becomes ました and ません becomes ませんでした. For nouns, です becomes でした.
+X	昨日、寿司を食べました。	きのう、 すし を たべました。	Kinou, sushi o tabemashita.	I ate sushi yesterday.
+X	朝ご飯は食べませんでした。	あさごはん は たべません でした。	Asagohan wa tabemasen deshita.	I didn't eat breakfast.
+X	昨日は休みでした。	きのう は やすみ でした。	Kinou wa yasumi deshita.	Yesterday was a day off.
+Q	Past of 見ます?	見ました	見ますでした	見たます	見でした	Change ます to ました.
+Q	"I did not go."	行きませんでした。	行きましたません。	行かないでした。	行きません。	Polite past negative is ませんでした.
+L	N5	i-adj	い-adjectives	adj + noun / adj-くないです
+E	い-adjectives end in い and can sit directly before a noun. Negative: drop い and add くないです. Past: drop い and add かったです. いい (good) is irregular: よくないです, よかったです.
+X	これは高い本です。	これ は たかい ほん です。	Kore wa takai hon desu.	This is an expensive book.
+X	今日は寒くないです。	きょう は さむくない です。	Kyou wa samukunai desu.	Today is not cold.
+X	旅行は楽しかったです。	りょこう は たのしかった です。	Ryokou wa tanoshikatta desu.	The trip was fun.
+Q	Negative of 高いです?	高くないです	高いじゃありません	高くありないです	高いないです	Drop い, add くないです.
+Q	Past of いいです?	よかったです	いかったです	いいでした	よいでした	いい uses the stem よ.
+L	N5	na-adj	な-adjectives	adj な noun
+E	な-adjectives (静か, 元気, きれい, 好き) behave like nouns. Put な before a noun. Negative: じゃありません. Past: でした.
+X	ここは静かな町です。	ここ は しずか な まち です。	Koko wa shizuka na machi desu.	This is a quiet town.
+X	彼は親切な人です。	かれ は しんせつ な ひと です。	Kare wa shinsetsu na hito desu.	He is a kind person.
+X	部屋はきれいじゃありません。	へや は きれい じゃありません。	Heya wa kirei jaarimasen.	The room is not clean.
+Q	"a quiet room"	静かな部屋	静か部屋	静かい部屋	静かの部屋	な-adjectives need な before a noun.
+Q	Which is a な-adjective?	元気	高い	寒い	楽しい	元気 takes な: 元気な人.
+L	N5	arimasu	There is: あります and います	Place に noun が あります / います
+E	Use います for people and animals, and あります for objects, plants and events.
+X	机の上に本があります。	つくえ の うえ に ほん が あります。	Tsukue no ue ni hon ga arimasu.	There is a book on the desk.
+X	公園に犬がいます。	こうえん に いぬ が います。	Kouen ni inu ga imasu.	There is a dog in the park.
+X	明日テストがあります。	あした テスト が あります。	Ashita tesuto ga arimasu.	There is a test tomorrow.
+Q	猫が ___ 。	います	あります	です	します	Living, moving things take います.
+Q	椅子が ___ 。	あります	います	きます	いきます	Objects take あります.
+L	N5	te-kudasai	Requests: てください	verb て-form + ください
+E	The て-form links verbs to other expressions. Ru-verbs: drop る, add て. U-verbs: う/つ/る → って, む/ぶ/ぬ → んで, く → いて, ぐ → いで, す → して. Irregular: して, 来て, 行って.
+X	ちょっと待ってください。	ちょっと まって ください。	Chotto matte kudasai.	Please wait a moment.
+X	名前を書いてください。	なまえ を かいて ください。	Namae o kaite kudasai.	Please write your name.
+X	この本を読んでください。	この ほん を よんで ください。	Kono hon o yonde kudasai.	Please read this book.
+Q	て-form of 読む?	読んで	読みて	読って	読いて	む verbs become んで.
+Q	て-form of 行く?	行って	行いて	行きて	行んで	行く is the exception among く verbs.
+L	N5	te-imasu	Ongoing actions: ています	verb て-form + います
+E	ています describes an action in progress, or a continuing state such as where someone lives.
+X	今、勉強しています。	いま、 べんきょう して います。	Ima, benkyou shite imasu.	I am studying now.
+X	母は料理を作っています。	はは は りょうり を つくって います。	Haha wa ryouri o tsukutte imasu.	My mother is cooking.
+X	大阪に住んでいます。	おおさか に すんで います。	Oosaka ni sunde imasu.	I live in Osaka.
+Q	"I am eating."	食べています。	食べます。	食べました。	食べてください。	て-form + います shows an action in progress.
+Q	本を読んで ___ 。(am reading)	います	あります	ください	でした	ています is the ongoing form.
+L	N5	tai	Wanting to do: たいです	verb stem + たいです
+E	Replace ます with たいです to say what you want to do. It conjugates like an い-adjective: たくないです.
+X	日本に行きたいです。	にほん に いきたい です。	Nihon ni ikitai desu.	I want to go to Japan.
+X	水が飲みたいです。	みず が のみたい です。	Mizu ga nomitai desu.	I want to drink water.
+X	今日は何もしたくないです。	きょう は なにも したくない です。	Kyou wa nanimo shitakunai desu.	I don't want to do anything today.
+Q	"I want to see."	見たいです	見るたいです	見ますたいです	見てたいです	Attach たい to the stem.
+Q	Negative of 行きたいです?	行きたくないです	行きたいません	行きませんたい	行かたいです	たい behaves like an い-adjective.
+L	N5	invite	Invitations: ませんか and ましょう	stem + ませんか / ましょう
+E	ませんか politely invites ("won't you ...?"). ましょう suggests doing something together ("let's").
+X	一緒に映画を見ませんか。	いっしょ に えいが を みません か。	Issho ni eiga o mimasen ka.	Would you like to watch a movie together?
+X	少し休みましょう。	すこし やすみましょう。	Sukoshi yasumimashou.	Let's take a short break.
+X	また会いましょう。	また あいましょう。	Mata aimashou.	Let's meet again.
+Q	"Let's go."	行きましょう。	行きました。	行きません。	行ってください。	ましょう means "let's".
+Q	A polite invitation is...	食べませんか。	食べませんでした。	食べています。	食べたくないです。	The negative question works as an invitation.
+L	N5	kara	Giving reasons: から	reason から、result
+E	Put から after a sentence to say "because". The reason comes first.
+X	暑いですから、水を飲みます。	あつい です から、 みず を のみます。	Atsui desu kara, mizu o nomimasu.	It's hot, so I'll drink water.
+X	忙しいから、行きません。	いそがしい から、 いきません。	Isogashii kara, ikimasen.	I'm busy, so I won't go.
+X	日本が好きですから、勉強しています。	にほん が すき です から、 べんきょう して います。	Nihon ga suki desu kara, benkyou shite imasu.	I study because I like Japan.
+Q	Which part comes first with から?	The reason	The result	The question	The object	"X から Y" means "Because X, Y".
+Q	雨です ___ 、行きません。	から	まで	でも	より	から gives the reason.
+L	N5	casual	Polite and casual speech	です/ます ↔ plain form
+E	Use polite forms with strangers, teachers and at work. Friends and family use plain forms: the dictionary form of verbs (行く), negative ない (行かない), past た (行った). Questions often just use rising intonation instead of か. After nouns, です becomes だ or is dropped.
+X	今日、行く？	きょう、 いく？	Kyou, iku?	Are you going today?
+X	ううん、行かない。	ううん、 いかない。	Uun, ikanai.	No, I'm not going.
+X	昨日、何を食べた？	きのう、 なに を たべた？	Kinou, nani o tabeta?	What did you eat yesterday?
+Q	Casual form of 食べます?	食べる	食べた	食べて	食べない	The plain non-past is the dictionary form.
+Q	Casual form of 行きません?	行かない	行きない	行くない	行かなかった	Plain negative of 行く is 行かない.
+Q	Who would you usually use plain forms with?	A close friend	A new boss	A shop customer	A teacher you just met	Plain speech signals closeness.
+L	N4	potential	Potential: can do	ru-verb + られる / u-verb e-row + る
+E	The potential form says what someone can do. 食べる → 食べられる, 読む → 読める, する → できる, 来る → 来られる. The object often takes が.
+X	日本語が少し話せます。	にほんご が すこし はなせます。	Nihongo ga sukoshi hanasemasu.	I can speak a little Japanese.
+X	漢字が読めますか。	かんじ が よめます か。	Kanji ga yomemasu ka.	Can you read kanji?
+X	納豆は食べられません。	なっとう は たべられません。	Nattou wa taberaremasen.	I can't eat natto.
+Q	Potential of 読む?	読める	読られる	読むれる	読みれる	Change む to め and add る.
+Q	Potential of する?	できる	しられる	すれる	される	できる is the potential of する.
+L	N4	nakereba	Obligation: なければなりません	ない-stem + なければなりません
+E	To say "must", take the ない form, change ない to なければ and add なりません.
+X	宿題をしなければなりません。	しゅくだい を しなければ なりません。	Shukudai o shinakereba narimasen.	I must do my homework.
+X	薬を飲まなければなりません。	くすり を のまなければ なりません。	Kusuri o nomanakereba narimasen.	I have to take medicine.
+X	早く起きなければなりません。	はやく おきなければ なりません。	Hayaku okinakereba narimasen.	I must get up early.
+Q	"I must go."	行かなければなりません。	行ってはいけません。	行かなくてもいいです。	行きたいです。	なければなりません expresses obligation.
+Q	飲む → must drink	飲まなければなりません	飲みなければなりません	飲むなければなりません	飲めなければなりません	Use the ない stem 飲ま.
+L	N4	temo-ii	Permission: てもいい / てはいけない	て-form + もいいです / はいけません
+E	てもいいですか asks permission. てはいけません states that something is not allowed.
+X	写真を撮ってもいいですか。	しゃしん を とって も いい です か。	Shashin o totte mo ii desu ka.	May I take a photo?
+X	ここに座ってもいいです。	ここ に すわって も いい です。	Koko ni suwatte mo ii desu.	You may sit here.
+X	ここで泳いではいけません。	ここ で およいで は いけません。	Koko de oyoide wa ikemasen.	You must not swim here.
+Q	"May I open the window?"	窓を開けてもいいですか。	窓を開けてはいけません。	窓を開けてください。	窓を開けたいです。	てもいいですか asks permission.
+Q	てはいけません means...	must not	may	want to	have to	It expresses prohibition.
+L	N4	koto-ga-aru	Experience: たことがある	past plain + ことがあります
+E	Use the た form plus ことがあります for "have done before".
+X	京都に行ったことがあります。	きょうと に いった こと が あります。	Kyouto ni itta koto ga arimasu.	I have been to Kyoto.
+X	寿司を作ったことがありません。	すし を つくった こと が ありません。	Sushi o tsukutta koto ga arimasen.	I have never made sushi.
+X	富士山を見たことがありますか。	ふじさん を みた こと が あります か。	Fujisan o mita koto ga arimasu ka.	Have you ever seen Mt. Fuji?
+Q	"I have eaten it."	食べたことがあります。	食べることがあります。	食べています。	食べなければなりません。	Past form + ことがある shows experience.
+Q	Which form precedes ことがある here?	た form	て form	ます form	ない form	Experience uses the plain past.
+L	N4	to-omou	Opinions: と思います	plain sentence + と思います
+E	Add と思います after a plain-form sentence for "I think". Nouns and な-adjectives keep だ.
+X	明日は雨だと思います。	あした は あめ だ と おもいます。	Ashita wa ame da to omoimasu.	I think it will rain tomorrow.
+X	この本は面白いと思います。	この ほん は おもしろい と おもいます。	Kono hon wa omoshiroi to omoimasu.	I think this book is interesting.
+X	彼は来ないと思います。	かれ は こない と おもいます。	Kare wa konai to omoimasu.	I don't think he will come.
+Q	"I think he is a student."	彼は学生だと思います。	彼は学生ですと思います。	彼は学生と思いますだ。	彼は学生な思います。	Use plain だ before と思います.
+Q	Which particle quotes the thought?	と	を	に	で	と marks quoted speech and thought.
+L	N4	tara	Conditions: たら	past plain + ら
+E	たら means "if" or "when". Make it from the past form: 行った → 行ったら, 安かった → 安かったら.
+X	雨が降ったら、行きません。	あめ が ふったら、 いきません。	Ame ga futtara, ikimasen.	If it rains, I won't go.
+X	家に着いたら、電話します。	いえ に ついたら、 でんわ します。	Ie ni tsuitara, denwa shimasu.	I'll call when I get home.
+X	安かったら、買います。	やすかったら、 かいます。	Yasukattara, kaimasu.	If it's cheap, I'll buy it.
+Q	"If I have time"	時間があったら	時間があると思う	時間があってもいい	時間があるから	たら attaches to the past form あった.
+Q	たら form of 行く?	行ったら	行くたら	行きたら	行いたら	The past of 行く is 行った.
+L	N4	giving	Giving and receiving: あげる, もらう, くれる	A は B に N を あげる
+E	あげる: I or someone gives to another person. くれる: someone gives to me or my side. もらう: the receiver is the subject.
+X	私は友達に花をあげました。	わたし は ともだち に はな を あげました。	Watashi wa tomodachi ni hana o agemashita.	I gave my friend flowers.
+X	母が傘をくれました。	はは が かさ を くれました。	Haha ga kasa o kuremashita.	My mother gave me an umbrella.
+X	先生に辞書をもらいました。	せんせい に じしょ を もらいました。	Sensei ni jisho o moraimashita.	I received a dictionary from my teacher.
+Q	友達が私にプレゼントを ___ 。	くれました	あげました	もらいました	やりました	Giving to me uses くれる.
+Q	私は兄に本を ___ 。(received)	もらいました	くれました	あげました	いました	もらう puts the receiver as subject.
+L	N3	you-ni-naru	Change in ability: ようになる	verb (dictionary) + ようになる
+E	ようになる describes a gradual change: something becomes possible or becomes a habit.
+X	漢字が読めるようになりました。	かんじ が よめる よう に なりました。	Kanji ga yomeru you ni narimashita.	I have become able to read kanji.
+X	朝早く起きるようになりました。	あさ はやく おきる よう に なりました。	Asa hayaku okiru you ni narimashita.	I've started getting up early.
+Q	ようになる expresses...	a gradual change	a command	a past experience	a reason	It shows a change over time.
+L	N3	bakari	Just did: たばかり	past plain + ばかり
+E	たばかり says an action happened only a short while ago, from the speaker's point of view.
+X	今、起きたばかりです。	いま、 おきた ばかり です。	Ima, okita bakari desu.	I just got up.
+X	日本に来たばかりです。	にほん に きた ばかり です。	Nihon ni kita bakari desu.	I've only just arrived in Japan.
+Q	"I just ate."	食べたばかりです。	食べるばかりです。	食べたことがあります。	食べています。	Use the past form + ばかり.
+L	N3	tame-ni	Purpose: ために	verb (dictionary) / noun の + ために
+E	ために states a purpose or "for the sake of".
+X	日本で働くために勉強しています。	にほん で はたらく ために べんきょう して います。	Nihon de hataraku tameni benkyou shite imasu.	I study in order to work in Japan.
+X	家族のために料理します。	かぞく の ために りょうり します。	Kazoku no tameni ryouri shimasu.	I cook for my family.
+Q	健康 ___ ために走ります。	の	な	を	に	Nouns connect to ために with の.
+L	N3	rashii	Hearsay and seeming: らしい	plain form + らしい
+E	らしい reports what you have heard or what seems to be true from outside information.
+X	明日は雪らしいです。	あした は ゆき らしい です。	Ashita wa yuki rashii desu.	I hear it will snow tomorrow.
+X	あの店はおいしいらしいです。	あの みせ は おいしい らしい です。	Ano mise wa oishii rashii desu.	That shop is apparently good.
+Q	らしい suggests the information is...	from hearsay or outside clues	your firm decision	a command	impossible	It passes on indirect information.
+L	N2	wake-niwa	Cannot very well: わけにはいかない	verb (dictionary) + わけにはいかない
+E	Used when social or moral reasons stop you from doing something, even though you physically could.
+X	明日は試験だから、休むわけにはいかない。	あした は しけん だ から、 やすむ わけ に は いかない。	Ashita wa shiken da kara, yasumu wake ni wa ikanai.	I have an exam tomorrow, so I can't just stay home.
+X	約束を破るわけにはいきません。	やくそく を やぶる わけ に は いきません。	Yakusoku o yaburu wake ni wa ikimasen.	I can't very well break my promise.
+Q	The barrier in わけにはいかない is mainly...	social or moral	physical ability	lack of money	grammar	It is about what would be unacceptable.
+L	N2	ni-chigainai	Strong conviction: に違いない	plain form + に違いない
+E	に違いない means "must be" or "no doubt". It is common in writing. Nouns and な-adjectives drop だ.
+X	彼は疲れているに違いない。	かれ は つかれて いる に ちがいない。	Kare wa tsukarete iru ni chigainai.	He must be tired.
+X	あれは本物に違いない。	あれ は ほんもの に ちがいない。	Are wa honmono ni chigainai.	That must be the real thing.
+Q	に違いない means...	surely / must be	might not be	is said to be	wants to be	It shows strong conviction.
+L	N2	uede	After first doing: たうえで	past plain + うえで
+E	たうえで means doing something only after completing a necessary step.
+X	よく考えたうえで、決めます。	よく かんがえた うえで、 きめます。	Yoku kangaeta uede, kimemasu.	I'll decide after thinking it over.
+X	説明を読んだうえで、サインしてください。	せつめい を よんだ うえで、 サイン して ください。	Setsumei o yonda uede, sain shite kudasai.	Please sign after reading the explanation.
+Q	たうえで stresses that the first action is...	a needed step before the next	accidental	forbidden	happening at the same time	The second action builds on the first.
+L	N1	wo-kikkake	Turning point: をきっかけに	noun + をきっかけに
+E	をきっかけに says that an event triggered a change.
+X	旅行をきっかけに、日本語を始めました。	りょこう を きっかけ に、 にほんご を はじめました。	Ryokou o kikkake ni, nihongo o hajimemashita.	A trip led me to start Japanese.
+X	病気をきっかけに、たばこをやめた。	びょうき を きっかけ に、 たばこ を やめた。	Byouki o kikkake ni, tabako o yameta.	An illness prompted me to quit smoking.
+Q	きっかけ means...	trigger / opportunity	result	obligation	comparison	It marks what set something off.
+L	N1	yamanai	Heartfelt wish: てやまない	て-form + やまない
+E	A formal, written expression for a strong, continuing feeling such as hope or respect.
+X	皆様のご健康を願ってやみません。	みなさま の ごけんこう を ねがって やみません。	Minasama no gokenkou o negatte yamimasen.	I sincerely wish you all good health.
+X	一日も早い回復を祈ってやまない。	いちにち も はやい かいふく を いのって やまない。	Ichinichi mo hayai kaifuku o inotte yamanai.	I earnestly pray for a swift recovery.
+Q	てやまない is typical of...	formal speeches and writing	chat with children	shop orders	text slang	It is formal and literary.
+L	N1	zu-niwa	Cannot help but: ずにはいられない	ない-stem + ずにはいられない
+E	You cannot stop yourself from doing or feeling something. する becomes せずにはいられない.
+X	その話を聞いて、泣かずにはいられなかった。	その はなし を きいて、 なかず に は いられなかった。	Sono hanashi o kiite, nakazu ni wa irarenakatta.	Hearing the story, I couldn't help crying.
+X	心配せずにはいられない。	しんぱい せず に は いられない。	Shinpai sezu ni wa irarenai.	I can't help worrying.
+Q	する + ずにはいられない becomes...	せずにはいられない	しずにはいられない	するずにはいられない	さずにはいられない	する changes to せ before ず.

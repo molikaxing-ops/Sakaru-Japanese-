@@ -1,0 +1,287 @@
+L	N5	kosoado	Pointing words: これ, それ, あれ, どれ	これ / それ / あれ / どれ, この / その / あの / どの + noun
+E	これ means "this" (near me), それ means "that" (near you), あれ means "that over there" (far from both of us) and どれ means "which one". They stand alone. Before a noun use この, その, あの, どの instead: この本 (this book). For places use ここ (here), そこ (there), あそこ (over there) and どこ (where). The set こ・そ・あ・ど is used for many other words too.
+X	これは私の傘です。	これ は わたし の かさ です。	Kore wa watashi no kasa desu.	This is my umbrella.
+X	その本はだれのですか。	その ほん は だれ の です か。	Sono hon wa dare no desu ka.	Whose book is that?
+X	あのビルは病院です。	あの ビル は びょういん です。	Ano biru wa byouin desu.	That building over there is a hospital.
+X	トイレはどこですか。	トイレ は どこ です か。	Toire wa doko desu ka.	Where is the toilet?
+Q	Which word means "that over there" (far from both people)?	あれ	これ	それ	どれ	あれ points to something far from both the speaker and the listener.
+Q	___ 本は私のです。(this book)	この	これ	ここ	どこ	Before a noun use この, not これ.
+Q	Ask "Where is the station?"	駅はどこですか。	駅はどれですか。	駅はこれですか。	駅はいつですか。	どこ asks about a place.
+L	N5	numbers	Numbers and counting things	number + counter (一つ, 二人, 三枚)
+E	Numbers: 一 いち, 二 に, 三 さん, 四 し/よん, 五 ご, 六 ろく, 七 しち/なな, 八 はち, 九 きゅう/く, 十 じゅう, 百 ひゃく, 千 せん, 万 まん. Things are counted with a number plus a counter. General things up to ten use the native numbers: 一つ ひとつ, 二つ ふたつ, 三つ みっつ, 四つ よっつ, 五つ いつつ. People: 一人 ひとり, 二人 ふたり, then 三人 さんにん. Flat things (paper, stamps): 〜枚 まい. Long things (pens, bottles): 〜本 ほん, which changes sound: 一本 いっぽん, 二本 にほん, 三本 さんぼん. Money: 〜円 えん. The counted amount normally goes right before the verb: りんごを三つ買いました。
+X	りんごを三つください。	りんご を みっつ ください。	Ringo o mittsu kudasai.	Three apples, please.
+X	教室に学生が五人います。	きょうしつ に がくせい が ごにん います。	Kyoushitsu ni gakusei ga gonin imasu.	There are five students in the classroom.
+X	このペンは百二十円です。	この ペン は ひゃく にじゅう えん です。	Kono pen wa hyaku nijuu en desu.	This pen costs 120 yen.
+X	切手を二枚買いました。	きって を にまい かいました。	Kitte o nimai kaimashita.	I bought two stamps.
+Q	How do you say "two people"?	ふたり	ににん	ふたにん	ににんり	一人 ひとり and 二人 ふたり are irregular. From three people it is さんにん.
+Q	Which counter is used for flat things such as paper and stamps?	枚	本	人	個	枚 (まい) counts flat things.
+Q	How do you write "120 yen"?	百二十円	百十二円	十二円	千二十円	百 is 100 and 二十 is 20, so 百二十 is 120. 百十二 would be 112.
+L	N5	time-date	Time, days and dates	〜時〜分 / 〜月〜日 / time + に
+E	Hours use 〜時 (じ): 一時 いちじ, 四時 よじ, 七時 しちじ, 九時 くじ. Minutes use 〜分 (ふん/ぷん): 五分 ごふん, 十分 じゅっぷん; 半 はん means "half past". Months are number + 月: 一月 いちがつ, 四月 しがつ, 七月 しちがつ, 九月 くがつ. Days of the month are irregular for 1 to 10: 一日 ついたち, 二日 ふつか, 三日 みっか, 四日 よっか, 五日 いつか, 六日 むいか, 七日 なのか, 八日 ようか, 九日 ここのか, 十日 とおか; 二十日 is はつか. Weekdays end in 曜日 ようび: 月曜日 げつようび, 日曜日 にちようび. A specific time or date takes に: 七時に起きます。 But relative words such as 今日, 明日, 昨日, 毎日, 今 take no に.
+X	毎朝七時に起きます。	まいあさ しちじ に おきます。	Maiasa shichiji ni okimasu.	I get up at seven every morning.
+X	今、三時半です。	いま、 さんじ はん です。	Ima, sanji han desu.	It is half past three now.
+X	誕生日は五月五日です。	たんじょうび は ごがつ いつか です。	Tanjoubi wa gogatsu itsuka desu.	My birthday is May 5th.
+X	日曜日に友達に会います。	にちようび に ともだち に あいます。	Nichiyoubi ni tomodachi ni aimasu.	I will meet a friend on Sunday.
+Q	Which is correct for "at eight o'clock"?	八時に	八時を	八時と	八時で	A specific clock time takes に.
+Q	Do you need に in 明日___行きます (I'll go tomorrow)?	No particle is needed	に	を	で	Relative time words like 今日, 明日 and 毎日 take no に.
+Q	How do you read 四月一日 (April 1st)?	しがつ ついたち	しがつ いちにち	よんがつ ついたち	しがつ ひとひ	April is しがつ, and the first of the month is ついたち.
+L	N5	hikaku	Comparing: より and いちばん	A は B より adj / A と B と どちらが adj / N の中で いちばん adj
+E	To say that A is more than B use A は B より adjective です. B is the standard of comparison and takes より. To ask which of two, use どちらが: コーヒーと紅茶とどちらが好きですか。 For "the most" use いちばん, and say the group with の中で ("among"): 果物の中でりんごがいちばん好きです。 For three or more things use なに (things), だれ (people), どこ (places) instead of どちら.
+X	東京は大阪より大きいです。	とうきょう は おおさか より おおきい です。	Toukyou wa oosaka yori ookii desu.	Tokyo is bigger than Osaka.
+X	コーヒーと紅茶とどちらが好きですか。	コーヒー と こうちゃ と どちら が すき です か。	Koohii to koucha to dochira ga suki desu ka.	Which do you like better, coffee or tea?
+X	果物の中でりんごがいちばん好きです。	くだもの の なか で りんご が いちばん すき です。	Kudamono no naka de ringo ga ichiban suki desu.	Of all fruits, I like apples best.
+X	夏は冬より暑いです。	なつ は ふゆ より あつい です。	Natsu wa fuyu yori atsui desu.	Summer is hotter than winter.
+Q	"Tokyo is bigger than Osaka."	東京は大阪より大きいです。	東京より大阪は大きいです。	東京は大阪を大きいです。	東京は大阪に大きいです。	より marks the thing being compared against. 東京より大阪は大きいです would say Osaka is bigger.
+Q	Which word means "the most"?	いちばん	もっと	すこし	とても	いちばん means "number one", the most. もっと means "more".
+Q	コーヒーと紅茶と___が好きですか。(which of the two)	どちら	どれ	だれ	どこ	どちら is used to choose between two things.
+L	N5	suki	Likes, skills and wants: が	N が すきです / じょうずです / わかります / ほしいです
+E	Words for liking, disliking, skill, understanding and wanting mark the thing with が, not を: 猫が好きです, 歌が上手です, 日本語がわかります, かばんがほしいです。 The person who feels it is the topic (は): 私は猫が好きです。 Useful words: 好き (like), きらい (dislike), 上手 (good at), 下手 (bad at), わかる (understand), ほしい (want a thing).
+X	私は猫が好きです。	わたし は ねこ が すき です。	Watashi wa neko ga suki desu.	I like cats.
+X	田中さんは歌が上手です。	たなか さん は うた が じょうず です。	Tanaka san wa uta ga jouzu desu.	Mr. Tanaka is good at singing.
+X	私は日本語が少しわかります。	わたし は にほんご が すこし わかります。	Watashi wa nihongo ga sukoshi wakarimasu.	I understand a little Japanese.
+X	新しいかばんがほしいです。	あたらしい かばん が ほしい です。	Atarashii kaban ga hoshii desu.	I want a new bag.
+Q	"I like sushi."	寿司が好きです。	寿司を好きです。	寿司に好きです。	寿司で好きです。	好き takes が for the thing that is liked.
+Q	"He is bad at cooking."	彼は料理が下手です。	彼は料理を下手です。	彼は料理に下手です。	彼は料理で下手です。	Skill words such as 上手 and 下手 also take が.
+Q	ほしい marks the wanted thing with which particle?	が	を	に	で	ほしい behaves like 好き: the thing wanted takes が.
+L	N5	ne-yo	Sentence endings: ね and よ	sentence + ね / よ / よね
+E	ね asks for agreement or confirms what both people can see: いい天気ですね。 よ gives the listener information they may not have, or stresses your opinion: あの店は安いですよ。 よね checks something you think is true: 明日は休みですよね。 Both are friendly and very common in speech. Do not add them to formal writing.
+X	今日は暑いですね。	きょう は あつい です ね。	Kyou wa atsui desu ne.	It's hot today, isn't it?
+X	あの店は安いですよ。	あの みせ は やすい です よ。	Ano mise wa yasui desu yo.	That shop is cheap, you know.
+X	明日は休みですよね。	あした は やすみ です よ ね。	Ashita wa yasumi desu yo ne.	Tomorrow is a day off, right?
+Q	You share an opinion and expect agreement: "Nice weather, isn't it?"	いい天気ですね。	いい天気ですよ。	いい天気ですか。	いい天気でした。	ね invites the listener to agree.
+Q	You tell a friend something they may not know: "The train is coming!"	電車が来ますよ。	電車が来ますね。	電車が来ますか。	電車が来ません。	よ gives new information.
+Q	Which ending checks "…, right?"	ですよね	ですか	ですが	ですから	よね confirms something you believe is true.
+L	N5	mou-mada	Already and not yet: もう and まだ	もう + past / まだ + negative
+E	もう with a past verb means "already": もう食べました。 To ask, もう〜ましたか。 A negative answer is いいえ、まだです ("No, not yet"). まだ with a negative verb means "not yet": まだ食べていません。 まだ with 〜ています means "still": まだ寝ています。
+X	もう宿題をしましたか。	もう しゅくだい を しました か。	Mou shukudai o shimashita ka.	Have you done your homework already?
+X	いいえ、まだです。	いいえ、 まだ です。	Iie, mada desu.	No, not yet.
+X	まだ昼ごはんを食べていません。	まだ ひるごはん を たべて いません。	Mada hirugohan o tabete imasen.	I haven't eaten lunch yet.
+X	田中さんはまだ寝ています。	たなか さん は まだ ねて います。	Tanaka san wa mada nete imasu.	Mr. Tanaka is still sleeping.
+Q	How do you say "No, not yet"?	いいえ、まだです。	いいえ、もうです。	いいえ、またです。	はい、まだです。	まだです means "not yet".
+Q	もう〜ましたか asks...	whether something is already done	whether something will happen	whether you want something	how often something happens	It asks "Have you already...?"
+Q	"I haven't read the book yet."	まだ本を読んでいません。	もう本を読んでいません。	まだ本を読みました。	もう本を読みます。	まだ + negative means "not yet".
+L	N5	kara-mae	Order of actions: てから and まえに	V て-form + から / V dictionary form + まえに
+E	て-form + から means "after doing": ご飯を食べてから、歯をみがきます。 Before an action use the dictionary form plus まえに: 寝るまえに、本を読みます。 With a noun use の: 食事のまえに。 In まえに the verb stays in the dictionary form even when the whole sentence is in the past: 寝るまえに、本を読みました。
+X	ご飯を食べてから、歯をみがきます。	ごはん を たべて から、 は を みがきます。	Gohan o tabete kara, wa o migakimasu.	After eating, I brush my teeth.
+X	寝るまえに、本を読みます。	ねる まえ に、 ほん を よみます。	Neru mae ni, hon o yomimasu.	Before sleeping, I read a book.
+X	食事のまえに手を洗いました。	しょくじ の まえ に て を あらいました。	Shokuji no mae ni te o araimashita.	I washed my hands before the meal.
+X	宿題をしてから、遊びに行きました。	しゅくだい を して から、 あそび に いきました。	Shukudai o shite kara, asobi ni ikimashita.	After doing my homework, I went out to play.
+Q	"Before going to bed"	寝るまえに	寝たまえに	寝てまえに	寝まえに	まえに follows the dictionary form.
+Q	"I'll go after I eat."	食べてから行きます。	食べるまえに行きます。	食べたから行きます。	食べてまで行きます。	て-form + から means "after". 食べるまえに means "before eating".
+Q	Which means "before the meal"?	食事のまえに	食事のあとで	食事をまえに	食事でまえに	With a noun, use の + まえに.
+L	N4	n-desu	Explaining: んです	plain form + んです (noun / な-adj + なんです)
+E	んです (written のです) adds the feeling of explanation or reason. Use it to ask for or give an explanation: どうしたんですか。 (What's the matter?) 頭が痛いんです。 (It's that I have a headache.) It follows the plain form. A noun or な-adjective takes な before it: 休みなんです。 Without んです a sentence only states a fact; with it you are explaining a situation.
+X	どうしたんですか。	どうした ん です か。	Doushita n desu ka.	What's the matter?
+X	頭が痛いんです。	あたま が いたい ん です。	Atama ga itai n desu.	I have a headache.
+X	今日は休みなんです。	きょう は やすみ な ん です。	Kyou wa yasumi na n desu.	Today is my day off.
+X	遅れてすみません。道が込んでいたんです。	おくれて すみません。 みち が こんで いた ん です。	Okurete sumimasen. Michi ga konde ita n desu.	Sorry I'm late. The road was crowded.
+Q	A friend looks upset. Ask what is wrong, expecting an explanation.	どうしたんですか。	どうしますか。	どうでしたか。	どうですか。	んです invites an explanation.
+Q	今日は休み___んです。	な	だ	の	で	A noun takes な before んです.
+Q	んです mostly adds the feeling of...	explanation or reason	a command	a negative	politeness rank	It frames the sentence as an explanation.
+L	N4	te-shimau	Completion and regret: てしまう	V て-form + しまう
+E	て-form + しまう has two main meanings. It can show that something was finished completely: 宿題を全部やってしまいました。 Or it shows regret or an accident: 財布を忘れてしまいました。 In casual speech てしまう becomes ちゃう and でしまう becomes じゃう: 食べちゃった = 食べてしまった.
+X	財布を忘れてしまいました。	さいふ を わすれて しまいました。	Saifu o wasurete shimaimashita.	I'm afraid I forgot my wallet.
+X	本を一日で読んでしまいました。	ほん を いちにち で よんで しまいました。	Hon o ichinichi de yonde shimaimashita.	I finished reading the book in one day.
+X	電車に乗り遅れてしまった。	でんしゃ に のりおくれて しまった。	Densha ni noriokurete shimatta.	I missed the train, unfortunately.
+Q	"I'm afraid I broke the cup."	コップを割ってしまいました。	コップを割っておきました。	コップを割ってみました。	コップを割ってあげました。	てしまう expresses regret about an accident.
+Q	What nuance does てしまう often carry?	completion, often with regret	a future plan	a request	permission	It shows that something is finished or happened unfortunately.
+Q	The casual 食べちゃった is short for...	食べてしまった	食べておいた	食べてみた	食べてあげた	ちゃう is the casual form of てしまう.
+L	N4	te-oku-miru	Preparing and trying: ておく and てみる	V て-form + おく / みる
+E	て-form + おく means doing something in advance or leaving it in that state: ホテルを予約しておきます。 て-form + みる means "try doing and see": この料理を食べてみてください。 Both take the て-form and then conjugate like normal verbs.
+X	旅行の前にホテルを予約しておきます。	りょこう の まえ に ホテル を よやく して おきます。	Ryokou no mae ni hoteru o yoyaku shite okimasu.	I'll book the hotel before the trip.
+X	この料理を食べてみてください。	この りょうり を たべて みて ください。	Kono ryouri o tabete mite kudasai.	Please try this dish.
+X	窓を開けておきました。	まど を あけて おきました。	Mado o akete okimashita.	I left the window open.
+X	新しい靴をはいてみます。	あたらしい くつ を はいて みます。	Atarashii kutsu o haite mimasu.	I'll try on the new shoes.
+Q	"Please try it." (try eating)	食べてみてください。	食べておいてください。	食べてしまってください。	食べてあげてください。	てみる means "try and see".
+Q	"I'll make dinner in advance."	夕飯を作っておきます。	夕飯を作ってみます。	夕飯を作ってしまいます。	夕飯を作っています。	ておく means doing something beforehand.
+Q	てみる means...	try doing	finish doing	do in advance	be doing	It is for trying something to see what happens.
+L	N4	nai-de	Don't and don't have to: ないでください, なくてもいい	V ない-form + でください / なくてもいいです
+E	ないでください means "please don't": ここで写真を撮らないでください。 なくてもいいです means "you don't have to": 明日は来なくてもいいです。 This is the opposite of なければなりません (must). V ない + で can also mean "without doing": 傘を持たないで出かけました。
+X	ここで写真を撮らないでください。	ここ で しゃしん を とらないで ください。	Koko de shashin o toranaide kudasai.	Please don't take photos here.
+X	明日は来なくてもいいです。	あした は こなくて も いい です。	Ashita wa konakute mo ii desu.	You don't have to come tomorrow.
+X	傘を持たないで出かけました。	かさ を もたないで でかけました。	Kasa o motanaide dekakemashita.	I went out without an umbrella.
+Q	"Please don't be late."	遅れないでください。	遅れなくてください。	遅れてはください。	遅れませんでください。	Use the ない form plus でください.
+Q	"You don't have to hurry."	急がなくてもいいです。	急がなければなりません。	急いではいけません。	急ぎたくないです。	なくてもいい means it is not necessary.
+Q	Make "please don't drink".	飲まないでください。	飲みないでください。	飲むないでください。	飲んないでください。	The ない stem of 飲む is 飲ま.
+L	N4	nagara	Two actions at once: ながら	V stem + ながら
+E	Add ながら to the ます-stem of a verb for "while doing". The same person does both actions, and the verb at the end of the sentence is the main action: 音楽を聞きながら勉強します。 (the main action is studying).
+X	音楽を聞きながら勉強します。	おんがく を ききながら べんきょう します。	Ongaku o kikinagara benkyou shimasu.	I study while listening to music.
+X	歩きながら話しましょう。	あるきながら はなしましょう。	Arukinagara hanashimashou.	Let's talk while walking.
+X	テレビを見ながらご飯を食べないでください。	テレビ を みながら ごはん を たべないで ください。	Terebi o minagara gohan o tabenaide kudasai.	Please don't eat while watching TV.
+Q	"Eat while reading."	本を読みながら食べます。	本を読んでから食べます。	本を読むまえに食べます。	本を読んだら食べます。	ながら means two simultaneous actions.
+Q	In 歩きながら電話をかけた, which is the main action?	making the phone call	walking	both equally	neither	The verb at the end is the main action.
+Q	ながら attaches to the ___ of a verb.	ます-stem	て-form	ない-form	dictionary form	Use the stem, for example 聞き + ながら.
+L	N4	sugiru	Too much: すぎる	V stem / い-adj (without い) / な-adj + すぎる
+E	すぎる means "too much" or "overdoing". With verbs use the ます-stem: 食べすぎる. With い-adjectives drop い: 高い → 高すぎる. With な-adjectives add it directly: 静か → 静かすぎる. いい becomes よすぎる. すぎる conjugates like a ru-verb.
+X	昨日、食べすぎました。	きのう、 たべすぎました。	Kinou, tabesugimashita.	I ate too much yesterday.
+X	このかばんは高すぎます。	この かばん は たかすぎます。	Kono kaban wa takasugimasu.	This bag is too expensive.
+X	この部屋は静かすぎます。	この へや は しずかすぎます。	Kono heya wa shizukasugimasu.	This room is too quiet.
+X	ゲームをしすぎないでください。	ゲーム を しすぎないで ください。	Geemu o shisuginaide kudasai.	Please don't play games too much.
+Q	"too hot"	暑すぎる	暑いすぎる	暑くすぎる	暑さすぎる	Drop the final い of an い-adjective.
+Q	"too quiet" (静か is a な-adjective)	静かすぎます	静かなすぎます	静かくすぎます	静かだすぎます	な-adjectives take すぎる directly.
+Q	飲みすぎました means...	I drank too much.	I drank a little.	I want to drink.	I tried drinking.	すぎる means too much.
+L	N4	yasui-nikui	Easy and hard to do: やすい, にくい	V stem + やすい / にくい
+E	ます-stem + やすい means "easy to do" and ます-stem + にくい means "hard to do". They describe a feature of the thing, not the person's ability. Both are い-adjectives: 書きやすかった (it was easy to write), 書きにくくない (it is not hard to write).
+X	この靴は歩きやすいです。	この くつ は あるきやすい です。	Kono kutsu wa arukiyasui desu.	These shoes are easy to walk in.
+X	この漢字は書きにくいです。	この かんじ は かきにくい です。	Kono kanji wa kakinikui desu.	This kanji is hard to write.
+X	田中さんの説明は分かりやすいです。	たなか さん の せつめい は わかりやすい です。	Tanaka san no setsumei wa wakariyasui desu.	Mr. Tanaka's explanation is easy to understand.
+Q	"easy to read"	読みやすい	読むやすい	読んでやすい	読みるやすい	Attach やすい to the ます-stem.
+Q	"hard to eat"	食べにくい	食べるにくい	食べたにくい	食べてにくい	Use the stem 食べ with にくい.
+Q	やすい and にくい conjugate like...	い-adjectives	な-adjectives	nouns	ru-verbs	They end in い, so 書きやすかった is the past.
+L	N4	tari	Listing actions: たり〜たりする	V past plain + り〜たりする
+E	Use the plain past form plus り for each example action and finish with する. It lists some actions as examples, not all of them: 休みの日は本を読んだり映画を見たりします。 It can also describe actions that alternate: 雨が降ったりやんだりしています。 The final する carries the tense.
+X	休みの日は、本を読んだり映画を見たりします。	やすみ の ひ は、 ほん を よんだり えいが を みたり します。	Yasumi no hi wa, hon o yondari eiga o mitari shimasu.	On days off I do things like reading books and watching films.
+X	昨日は雨が降ったりやんだりしました。	きのう は あめ が ふったり やんだり しました。	Kinou wa ame ga futtari yandari shimashita.	Yesterday it rained on and off.
+X	週末は友達と遊んだり、買い物に行ったりします。	しゅうまつ は ともだち と あそんだり、 かいもの に いったり します。	Shuumatsu wa tomodachi to asondari, kaimono ni ittari shimasu.	On weekends I play with friends, go shopping, and so on.
+Q	"go back and forth"	行ったり来たりする	行くり来るりする	行ってり来てりする	行きたり来たりする	Use the past plain form plus り.
+Q	What goes at the end of a たり sentence?	する	です	ます only	ある	The final する shows the tense.
+Q	たり is formed from...	the た form + り	the て form + り	the dictionary form + り	the ない form + り	It attaches to the plain past (た) form.
+L	N4	koto-ga-dekiru	Ability: ことができる	V dictionary form + ことができる / N ができる
+E	The dictionary form plus ことができる means "can do". It is a bit more formal than the potential form (話せる). For a noun use が + できる: ギターができる means "can play the guitar". The negative is ことができません. It is common in signs and announcements: ここで切符を買うことができます。
+X	私は泳ぐことができます。	わたし は およぐ こと が できます。	Watashi wa oyogu koto ga dekimasu.	I can swim.
+X	ここで切符を買うことができます。	ここ で きっぷ を かう こと が できます。	Koko de kippu o kau koto ga dekimasu.	You can buy tickets here.
+X	日本語の新聞を読むことができません。	にほんご の しんぶん を よむ こと が できません。	Nihongo no shinbun o yomu koto ga dekimasen.	I cannot read Japanese newspapers.
+X	ギターができますか。	ギター が できます か。	Gitaa ga dekimasu ka.	Can you play the guitar?
+Q	"I can speak English."	英語を話すことができます。	英語を話したことができます。	英語を話しことができます。	英語を話すことがあります。	Use the dictionary form before ことができる.
+Q	ことができる is made from the ___ of a verb.	dictionary form	て-form	ない-form	ます-stem	Say 話す + ことができる.
+Q	"I can't drive."	運転することができません。	運転することがありません。	運転したことができません。	運転するのがありません。	ことができません is the negative of ability.
+L	N4	tsumori	Intentions: つもり	V dictionary / ない form + つもりです
+E	The dictionary form plus つもりです says what you intend to do: 来年、日本へ留学するつもりです。 For a negative intention use the ない form: 行かないつもりです。 つもりでした says "I had intended to" and often means the plan did not happen. It is stronger than 〜と思っています, which is only a thought.
+X	来年、日本へ留学するつもりです。	らいねん、 にほん へ りゅうがく する つもり です。	Rainen, nihon e ryuugaku suru tsumori desu.	I intend to study in Japan next year.
+X	今日は何も食べないつもりです。	きょう は なにも たべない つもり です。	Kyou wa nanimo tabenai tsumori desu.	I plan not to eat anything today.
+X	行くつもりでしたが、病気になりました。	いく つもり でした が、 びょうき に なりました。	Iku tsumori deshita ga, byouki ni narimashita.	I intended to go, but I got sick.
+Q	"I'm planning to buy a car."	車を買うつもりです。	車を買いつもりです。	車を買ってつもりです。	車を買えつもりです。	Use the dictionary form before つもり.
+Q	"I don't plan to go."	行かないつもりです。	行くないつもりです。	行きないつもりです。	行ったないつもりです。	The ない form works before つもり.
+Q	行くつもりでした suggests that...	the plan did not happen or changed	the plan is certain	it is a habit	it is a request	つもりでした is the past "I had intended to".
+L	N4	volitional	Let's and I'll: the volitional form	V volitional + / と思っています
+E	The volitional form is the plain version of ましょう. Ru-verbs: 食べる → 食べよう. U-verbs: change the last sound to the お-row and add う: 行く → 行こう, 飲む → 飲もう, 話す → 話そう, 買う → 買おう. する → しよう, 来る → 来よう. It means "let's" (invitation) or "I'll". With と思っています it means "I am thinking of doing": 行こうと思っています。
+X	一緒に帰ろう。	いっしょ に かえろう。	Issho ni kaerou.	Let's go home together.
+X	夏休みに北海道へ行こうと思っています。	なつやすみ に ほっかいどう へ いこう と おもって います。	Natsuyasumi ni hokkaidou e ikou to omotte imasu.	I'm thinking of going to Hokkaido in the summer holidays.
+X	そろそろ食べよう。	そろそろ たべよう。	Sorosoro tabeyou.	Let's eat soon.
+X	週末は部屋を掃除しようと思います。	しゅうまつ は へや を そうじ しよう と おもいます。	Shuumatsu wa heya o souji shiyou to omoimasu.	I'm thinking of cleaning my room this weekend.
+Q	Volitional form of 飲む	飲もう	飲もる	飲みよう	飲もうる	U-verbs change the last sound to the お-row and add う.
+Q	Volitional form of 食べる	食べよう	食べろう	食べおう	食べるう	Ru-verbs drop る and add よう.
+Q	"I'm thinking of starting to run."	走り始めようと思います。	走り始めたと思います。	走り始めてと思います。	走り始めるようと思います。	Volitional + と思います expresses a plan you are considering.
+L	N4	passive	Passive: られる	V (u-verb) a-stem + れる / (ru-verb) stem + られる
+E	The passive says that something was done to someone. U-verbs: change the last sound to the あ-row and add れる: 書く → 書かれる, 読む → 読まれる. Ru-verbs: drop る and add られる: 食べる → 食べられる. する → される, 来る → 来られる. The person who does the action is marked with に: 先生にほめられました。 Passives can also show that you were affected badly: 雨に降られました。 Things can be subjects too: この本は多くの人に読まれています。
+X	先生にほめられました。	せんせい に ほめられました。	Sensei ni homeraremashita.	I was praised by my teacher.
+X	雨に降られて、服がぬれました。	あめ に ふられて、 ふく が ぬれました。	Ame ni furarete, fuku ga nuremashita.	I was caught in the rain and my clothes got wet.
+X	この本は多くの人に読まれています。	この ほん は おおく の ひと に よまれて います。	Kono hon wa ooku no hito ni yomarete imasu.	This book is read by many people.
+X	ここでは日本語が話されています。	ここ では にほんご が はなされて います。	Koko dewa nihongo ga hanasarete imasu.	Japanese is spoken here.
+Q	Passive of 書く	書かれる	書けれる	書きられる	書くられる	U-verbs change く to か and add れる.
+Q	Passive of 見る	見られる	見かれる	見される	見らせる	Ru-verbs add られる to the stem.
+Q	Which particle marks the person who does the action in a passive sentence?	に	を	が	で	In 先生にほめられた the teacher is marked with に.
+L	N4	causative	Making and letting: させる	V (u-verb) a-stem + せる / (ru-verb) stem + させる
+E	The causative means "make someone do" or "let someone do". U-verbs: a-row + せる: 行く → 行かせる, 読む → 読ませる. Ru-verbs: stem + させる: 食べる → 食べさせる. する → させる, 来る → 来させる. The person made to act is usually marked with に: 母は子どもに野菜を食べさせます。 〜させてください means "please let me": 私に説明させてください。
+X	母は子どもに野菜を食べさせます。	はは は こども に やさい を たべさせます。	Haha wa kodomo ni yasai o tabesasemasu.	Mother makes her child eat vegetables.
+X	先生は学生に本を読ませました。	せんせい は がくせい に ほん を よませました。	Sensei wa gakusei ni hon o yomasemashita.	The teacher had the students read the book.
+X	私に説明させてください。	わたし に せつめい させて ください。	Watashi ni setsumei sasete kudasai.	Please let me explain.
+Q	Causative of 行く	行かせる	行かれる	行きさせる	行けせる	U-verbs: change く to か and add せる.
+Q	"Please let me go."	行かせてください。	行かれてください。	行かせないでください。	行かなくてください。	〜させてください asks for permission to do something.
+Q	Causative of する	させる	しさせる	される	できる	する becomes させる.
+L	N4	ba	Conditions: ば	V / い-adj ば-form + ...
+E	The ば form means "if". Ru-verbs: change る to れば (食べる → 食べれば). U-verbs: change the last sound to the え-row and add ば (行く → 行けば, 読む → 読めば). い-adjectives: change い to ければ (安い → 安ければ). する → すれば, 来る → 来れば. It is good for general conditions and advice. It is not used for requests in the second half.
+X	安ければ、買います。	やすければ、 かいます。	Yasukereba, kaimasu.	If it's cheap, I'll buy it.
+X	急げば、間に合います。	いそげば、 まにあいます。	Isogeba, maniaimasu.	If you hurry, you'll make it.
+X	勉強すれば、合格できます。	べんきょう すれば、 ごうかく できます。	Benkyou sureba, goukaku dekimasu.	If you study, you can pass.
+X	この道をまっすぐ行けば、駅があります。	この みち を まっすぐ いけば、 えき が あります。	Kono michi o massugu ikeba, eki ga arimasu.	If you go straight along this road, there is a station.
+Q	ば form of 読む	読めば	読みば	読んば	読むば	U-verbs change the last sound to the え-row.
+Q	ば form of 高い	高ければ	高いば	高くば	高かれば	い-adjectives replace い with ければ.
+Q	ば form of 食べる	食べれば	食べるば	食べらば	食べければ	Ru-verbs change る to れば.
+L	N4	to-cond	Natural results: と	plain present + と
+E	The plain present plus と means "if / whenever / when" and shows a natural or automatic result: 春になると、桜が咲きます。 It also describes habits, directions and discoveries: 右に曲がると、銀行があります。 The second half cannot be a request, an invitation or a wish.
+X	春になると、桜が咲きます。	はる に なる と、 さくら が さきます。	Haru ni naru to, sakura ga sakimasu.	When spring comes, the cherry blossoms bloom.
+X	このボタンを押すと、ドアが開きます。	この ボタン を おす と、 ドア が あきます。	Kono botan o osu to, doa ga akimasu.	If you press this button, the door opens.
+X	家を出ると、雨が降っていました。	いえ を でる と、 あめ が ふって いました。	Ie o deru to, ame ga futte imashita.	When I left the house, it was raining.
+X	右に曲がると、銀行があります。	みぎ に まがる と、 ぎんこう が あります。	Migi ni magaru to, ginkou ga arimasu.	If you turn right, there is a bank.
+Q	Which sentence uses と naturally?	春になると、花が咲きます。	春になると、花を見に行きましょう。	春になると、花を見てください。	春になると、花を見たいです。	と is for natural results, not for invitations, requests or wishes.
+Q	と is used when...	a result follows naturally or automatically	you make a polite request	you state a wish	you invite someone	と shows an automatic result.
+Q	"If you press this, the light turns on."	これを押すと、電気がつきます。	これを押すと、電気をつけてください。	これを押すと、電気をつけましょう。	これを押すと、電気をつけたいです。	The result is automatic, so と fits.
+L	N4	nara	Advice and topics: なら	plain form / noun + なら
+E	なら means "if that is the case" or "if you're talking about". It picks up a topic the listener has raised or a plan they have: 京都へ行くなら、秋がいいですよ。 With a noun or な-adjective, no だ is needed: 休みなら、出かけませんか。 It is often followed by advice, suggestions or recommendations.
+X	京都へ行くなら、秋がいいですよ。	きょうと へ いく なら、 あき が いい です よ。	Kyouto e iku nara, aki ga ii desu yo.	If you're going to Kyoto, autumn is good.
+X	安いのがほしいなら、あの店に行ってください。	やすい の が ほしい なら、 あの みせ に いって ください。	Yasui no ga hoshii nara, ano mise ni itte kudasai.	If you want a cheap one, go to that shop.
+X	休みなら、一緒に出かけませんか。	やすみ なら、 いっしょ に でかけません か。	Yasumi nara, issho ni dekakemasen ka.	If you are off work, shall we go out together?
+X	日本語を勉強するなら、この本がおすすめです。	にほんご を べんきょう する なら、 この ほん が おすすめ です。	Nihongo o benkyou suru nara, kono hon ga osusume desu.	If you're going to study Japanese, I recommend this book.
+Q	You give advice about the listener's plan: "If you're going to Osaka, ..."	大阪へ行くなら	大阪へ行ったから	大阪へ行くから	大阪へ行くと	なら picks up the listener's plan.
+Q	なら usually follows...	a topic or plan the listener has raised	a result that happens automatically	a past event	a request	なら reacts to what has been said.
+Q	"After you finish, call me."	終わったら、電話してください。	終わるなら、電話してください。	終わると、電話してください。	終われなら、電話してください。	The first action happens before the second, so たら is used, not なら.
+L	N4	sou-appearance	How it looks: そうです	V stem / い-adj stem / な-adj + そうです
+E	そうです after a stem says how something looks: おいしそう (looks delicious), 高そう (looks expensive), 元気そう (looks well). With verbs it means "looks about to": 雨が降りそうです。 Irregular: いい → よさそう, ない → なさそう. This is based on what you see, not on what you heard.
+X	このケーキはおいしそうです。	この ケーキ は おいしそう です。	Kono keeki wa oishisou desu.	This cake looks delicious.
+X	今にも雨が降りそうです。	いま にも あめ が ふりそう です。	Ima nimo ame ga furisou desu.	It looks like it is about to rain.
+X	田中さんは元気そうです。	たなか さん は げんき そう です。	Tanaka san wa genki sou desu.	Mr. Tanaka looks well.
+X	このかばんは高そうですね。	この かばん は たかそう です ね。	Kono kaban wa takasou desu ne.	This bag looks expensive.
+Q	"looks interesting"	面白そう	面白いそう	面白くそう	面白だそう	Drop the い of an い-adjective before そう.
+Q	"looks good" (いい)	よさそう	いいそう	いくそう	よくそう	いい becomes よさそう.
+Q	Which means "It looks like it's going to fall"?	落ちそうです	落ちるそうです	落ちたそうです	落ちないです	The ます-stem plus そうです means it looks about to happen. 落ちるそうです means "I heard it falls".
+L	N4	sou-hearsay	Things you heard: そうです	plain form + そうです
+E	The plain form plus そうです passes on something you heard: 明日は雪が降るそうです。 The source is often marked with によると (according to): 天気予報によると。 Do not confuse it with the "looks like" そうです, which attaches to a stem: 雨が降りそうです。 (it looks like rain).
+X	天気予報によると、明日は雪が降るそうです。	てんき よほう に よる と、 あした は ゆき が ふる そう です。	Tenki yohou ni yoru to, ashita wa yuki ga furu sou desu.	According to the weather forecast, it will snow tomorrow.
+X	田中さんは来月結婚するそうです。	たなか さん は らいげつ けっこん する そう です。	Tanaka san wa raigetsu kekkon suru sou desu.	I heard Mr. Tanaka is getting married next month.
+X	あの店はおいしいそうです。	あの みせ は おいしい そう です。	Ano mise wa oishii sou desu.	I heard that shop is delicious.
+X	この映画は面白くなかったそうです。	この えいが は おもしろくなかった そう です。	Kono eiga wa omoshirokunakatta sou desu.	I heard this film wasn't interesting.
+Q	"I heard he is sick."	彼は病気だそうです。	彼は病気そうです。	彼は病気らしそうです。	彼は病気がそうです。	だ + そうです passes on information. 病気そうです would mean "he looks sick".
+Q	The word before the hearsay そうです is in ___ form.	plain	ます-stem	て	volitional	Hearsay そうです follows the plain form.
+Q	How do you say "according to the news"?	ニュースによると	ニュースにたいして	ニュースにあって	ニュースにして	によると marks the source of information.
+L	N4	node-noni	Because and although: ので, のに	plain form + ので / のに
+E	ので gives a reason and is softer than から: 雨が降っているので、家にいます。 のに means "although / even though" and often carries surprise or regret: 勉強したのに、テストが難しかったです。 Both follow the plain form. A noun or な-adjective takes な before them: 暇なので、春なのに.
+X	雨が降っているので、家にいます。	あめ が ふって いる ので、 いえ に います。	Ame ga futte iru node, ie ni imasu.	Because it's raining, I'm staying home.
+X	暇なので、散歩に行きます。	ひま な ので、 さんぽ に いきます。	Hima na node, sanpo ni ikimasu.	I'm free, so I'll go for a walk.
+X	勉強したのに、テストが難しかったです。	べんきょう した のに、 テスト が むずかしかった です。	Benkyou shita noni, tesuto ga muzukashikatta desu.	Even though I studied, the test was difficult.
+X	春なのに、まだ寒いです。	はる な のに、 まだ さむい です。	Haru na noni, mada samui desu.	Even though it's spring, it is still cold.
+Q	"Because I'm tired, I'll sleep early."	疲れたので、早く寝ます。	疲れたのに、早く寝ます。	疲れても、早く寝ます。	疲れながら、早く寝ます。	ので gives the reason.
+Q	静か___、勉強しやすいです。(because it is quiet)	なので	だので	ので	のに	な-adjectives take な before ので.
+Q	Which expresses surprise at an unexpected result?	のに	ので	ために	ながら	のに means "although" and often shows surprise or regret.
+L	N4	hazu-kamo	Probability: はず, かもしれない, でしょう	plain form + はず / かもしれない / でしょう
+E	Three ways to guess: かもしれません (it might, a possibility), でしょう (probably), はずです (should be, a strong expectation based on reasons). They follow the plain form. Nouns and な-adjectives do not take だ before かもしれない and でしょう: うそかもしれません。 Before はず a noun or な-adjective takes の / な: 彼は学生のはずです。 With a rising tone でしょう asks for agreement ("right?").
+X	彼はもう家に着いたはずです。	かれ は もう いえ に ついた はず です。	Kare wa mou ie ni tsuita hazu desu.	He should have arrived home by now.
+X	明日は雨が降るかもしれません。	あした は あめ が ふる かも しれません。	Ashita wa ame ga furu kamo shiremasen.	It might rain tomorrow.
+X	田中さんは来ないでしょう。	たなか さん は こない でしょう。	Tanaka san wa konai deshou.	Mr. Tanaka probably won't come.
+X	この問題は難しいかもしれません。	この もんだい は むずかしい かも しれません。	Kono mondai wa muzukashii kamo shiremasen.	This problem might be difficult.
+Q	"It might be a lie."	うそかもしれません。	うそだかもしれません。	うそでかもしれません。	うそなかもしれません。	A noun does not take だ before かもしれない.
+Q	Strong expectation: "He should be at home."	家にいるはずです。	家にいたいです。	家にいてもいいです。	家にいなければなりません。	はず expresses an expectation based on reasons.
+Q	A rising でしょう asks for...	agreement ("right?")	permission	a favour	a name	でしょう? seeks confirmation.
+L	N4	hou-ga-ii	Advice: たほうがいい	V た-form / ない-form + ほうがいい
+E	た-form + ほうがいい advises doing something ("you had better"): 薬を飲んだほうがいいですよ。 ない-form + ほうがいい advises not doing it: 夜遅くコーヒーを飲まないほうがいいです。 It is advice, not an order. The same ほう is used for comparison: 電車で行ったほうが早いです。
+X	薬を飲んだほうがいいですよ。	くすり を のんだ ほう が いい です よ。	Kusuri o nonda hou ga ii desu yo.	You had better take medicine.
+X	夜遅くコーヒーを飲まないほうがいいです。	よる おそく コーヒー を のまない ほう が いい です。	Yoru osoku koohii o nomanai hou ga ii desu.	You had better not drink coffee late at night.
+X	電車で行ったほうが早いですよ。	でんしゃ で いった ほう が はやい です よ。	Densha de itta hou ga hayai desu yo.	It's quicker to go by train.
+Q	"You should rest."	休んだほうがいいです。	休んでほうがいいです。	休みほうがいいです。	休めほうがいいです。	Use the た-form before ほうがいい.
+Q	"You had better not go."	行かないほうがいいです。	行くないほうがいいです。	行かなくほうがいいです。	行きないほうがいいです。	Use the ない form.
+Q	たほうがいい is mainly used to...	give advice	make a promise	ask permission	say thanks	It is a soft recommendation.
+L	N4	koto-ni-suru	Decisions: ことにする, ことになる	V dictionary / ない form + ことにする / ことになる
+E	ことにする means you decided something yourself: 来月から運動することにしました。 ことになる means it has been decided, by others or by circumstances: 来年、大阪で働くことになりました。 ことにしている shows a personal rule or habit: 毎朝ジョギングすることにしています。 The negative is ないことにする.
+X	来月から運動することにしました。	らいげつ から うんどう する こと に しました。	Raigetsu kara undou suru koto ni shimashita.	I decided to exercise from next month.
+X	来年、大阪で働くことになりました。	らいねん、 おおさか で はたらく こと に なりました。	Rainen, oosaka de hataraku koto ni narimashita.	It has been decided that I will work in Osaka next year.
+X	毎朝ジョギングすることにしています。	まいあさ ジョギング する こと に して います。	Maiasa jogingu suru koto ni shite imasu.	I make it a rule to jog every morning.
+X	お酒は飲まないことにしました。	おさけ は のまない こと に しました。	Osake wa nomanai koto ni shimashita.	I decided not to drink alcohol.
+Q	"It has been decided that I'll move (the company decided)."	引っ越すことになりました。	引っ越すことにしました。	引っ越したことになりました。	引っ越すことがありました。	ことになる is for decisions made by others or by circumstances.
+Q	"I decided to quit."	やめることにしました。	やめることになりました。	やめたことにしました。	やめることがありました。	ことにする is your own decision.
+Q	ことにしています expresses...	a personal rule or habit	a sudden surprise	a past experience	a request	It describes something you have decided to do regularly.
+L	N4	you-ni-suru	Making an effort: ようにする	V dictionary / ない form + ようにする
+E	ようにする means "try to do / make sure to do": 毎日野菜を食べるようにしています。 For not doing: 遅れないようにしてください。 It describes an effort or habit you keep up. Compare ことにする (a firm decision) and ようになる (a change that has happened, in N3).
+X	毎日野菜を食べるようにしています。	まいにち やさい を たべる よう に して います。	Mainichi yasai o taberu you ni shite imasu.	I try to eat vegetables every day.
+X	遅れないようにしてください。	おくれない よう に して ください。	Okurenai you ni shite kudasai.	Please try not to be late.
+X	夜は早く寝るようにします。	よる は はやく ねる よう に します。	Yoru wa hayaku neru you ni shimasu.	I will try to go to bed early at night.
+Q	"Please try not to forget."	忘れないようにしてください。	忘れないでようにしてください。	忘れなくようにしてください。	忘れたようにしてください。	Use the ない form plus ように.
+Q	ようにしています means...	I make an effort to / I make a habit of	I used to	I want to	I must	It shows a continuing effort.
+Q	Which is a firm personal decision?	運動することにしました。	運動するようにしました。	運動するそうです。	運動するはずです。	ことにする is a decision; ようにする is an effort.
+L	N4	te-ageru	Doing favours: てあげる, てくれる, てもらう	V て-form + あげる / くれる / もらう
+E	て-form + あげる: I do a favour for someone. て-form + くれる: someone does a favour for me. て-form + もらう: I receive a favour (the receiver is the subject). 私は友達に傘を貸してあげました。 友達が宿題を手伝ってくれました。 先生に作文を直してもらいました。 Do not use てあげる for a superior; it can sound as though you are doing them a kindness.
+X	私は友達に傘を貸してあげました。	わたし は ともだち に かさ を かして あげました。	Watashi wa tomodachi ni kasa o kashite agemashita.	I lent my friend an umbrella.
+X	友達が宿題を手伝ってくれました。	ともだち が しゅくだい を てつだって くれました。	Tomodachi ga shukudai o tetsudatte kuremashita.	My friend helped me with my homework.
+X	先生に作文を直してもらいました。	せんせい に さくぶん を なおして もらいました。	Sensei ni sakubun o naoshite moraimashita.	I had my teacher correct my essay.
+X	母が駅まで送ってくれました。	はは が えき まで おくって くれました。	Haha ga eki made okutte kuremashita.	My mother took me to the station.
+Q	"My friend carried my bag for me."	友達がかばんを持ってくれました。	友達がかばんを持ってあげました。	友達にかばんを持ってくれました。	友達はかばんを持ってもらいました。	くれる: someone does something for me.
+Q	"I had my sister teach me."	姉に教えてもらいました。	姉に教えてあげました。	姉が教えてもらいました。	姉に教えてくれました。	もらう marks the giver with に and the receiver is the subject.
+Q	Which verb is used when someone does a favour for me?	くれる	あげる	もらう	いる	くれる is for favours directed to the speaker.
+L	N4	keigo	Polite language: respectful and humble	お + stem + になる / お + stem + する, special verbs
+E	Japanese has respectful forms for other people's actions (尊敬語) and humble forms for your own (謙譲語). Respectful special verbs: いらっしゃる (be / go / come), おっしゃる (say), 召し上がる (eat, drink), ご覧になる (see), なさる (do), くださる (give to me). Humble special verbs: 参る (go / come), 申す (say), いただく (eat, receive), 拝見する (see), いたす (do), 伺う (visit, ask). Patterns: お + stem + になる (respectful), お + stem + する (humble). These are the basics you meet in shops, offices and announcements.
+X	先生はもうお帰りになりました。	せんせい は もう おかえり に なりました。	Sensei wa mou okaeri ni narimashita.	The teacher has already gone home.
+X	私が荷物をお持ちします。	わたし が にもつ を おもち します。	Watashi ga nimotsu o omochi shimasu.	I will carry your luggage.
+X	何を召し上がりますか。	なに を めしあがります か。	Nani o meshiagarimasu ka.	What will you have?
+X	田中と申します。	たなか と もうします。	Tanaka to moushimasu.	My name is Tanaka.
+Q	Respectful: "The teacher said..."	先生がおっしゃいました。	先生が申しました。	先生が言わせました。	先生が言いただきました。	おっしゃる is the respectful verb for 言う. 申す is humble.
+Q	Humble: "I will visit your house."	お宅に伺います。	お宅にいらっしゃいます。	お宅に召し上がります。	お宅にご覧になります。	伺う is humble for visiting.
+Q	Which verb is respectful for 食べる?	召し上がる	いただく	参る	申す	召し上がる is respectful. いただく is humble.

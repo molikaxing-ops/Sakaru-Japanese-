@@ -1,0 +1,111 @@
+P	l5-cafe	N5	At a Café	☕	A customer orders a drink. A is the clerk, B is the customer.
+S	A	いらっしゃいませ。ご注文は？	いらっしゃいませ。 ごちゅうもん は？	Irasshaimase. gochuumon wa?	Welcome. What would you like?
+S	B	コーヒーをお願いします。	コーヒー を おねがいします。	Koohii o onegaishimasu.	Coffee, please.
+S	A	砂糖はいりますか。	さとう は いります か。	Satou wa irimasu ka.	Would you like sugar?
+S	B	いいえ、いりません。ミルクをください。	いいえ、 いりません。 ミルク を ください。	Iie, irimasen. miruku o kudasai.	No, I don't need any. Milk, please.
+S	A	かしこまりました。三百五十円です。	かしこまりました。 さんびゃくごじゅうえん です。	Kashikomarimashita. sanbyakugojuuen desu.	Certainly. That is 350 yen.
+Q	What does the customer order?	Coffee	Tea	Orange juice	Milk only	The customer says コーヒーをお願いします。
+Q	What does the customer want instead of sugar?	Milk	Honey	Nothing	Lemon	ミルクをください means "milk, please".
+Q	How much is it?	350 yen	530 yen	300 yen	3,500 yen	三百五十円 is 350 yen.
+P	l5-directions	N5	Asking the Way	🧭	A is a traveller, B is a local.
+S	A	すみません、駅はどこですか。	すみません、 えき は どこ です か。	Sumimasen, eki wa doko desu ka.	Excuse me, where is the station?
+S	B	まっすぐ行って、二つ目の角を右に曲がってください。	まっすぐ いって、 ふたつめ の かど を みぎ に まがって ください。	Massugu itte, futatsume no kado o migi ni magatte kudasai.	Go straight, and turn right at the second corner.
+S	A	遠いですか。	とおい です か。	Tooi desu ka.	Is it far?
+S	B	いいえ、歩いて五分です。	いいえ、 あるいて ごふん です。	Iie, aruite gofun desu.	No, it is five minutes on foot.
+S	A	ありがとうございます。	ありがとうございます。	Arigatougozaimasu.	Thank you very much.
+Q	Where does the traveller want to go?	The station	The hospital	The school	The airport	駅はどこですか: 駅 is the station.
+Q	Which way should the traveller turn at the second corner?	Right	Left	Straight on	Back	右に曲がってください: 右 is right.
+Q	How long does it take on foot?	Five minutes	Fifteen minutes	One hour	Fifty minutes	歩いて五分です: 五分 is five minutes.
+P	l5-meet	N5	Setting a Time	⏰	Two friends arrange to meet.
+S	A	明日、何時に会いますか。	あした、 なんじ に あいます か。	Ashita, nanji ni aimasu ka.	What time shall we meet tomorrow?
+S	B	三時はどうですか。	さんじ は どう です か。	Sanji wa dou desu ka.	How about three o'clock?
+S	A	すみません、三時は仕事があります。	すみません、 さんじ は しごと が あります。	Sumimasen, sanji wa shigoto ga arimasu.	Sorry, I have work at three.
+S	B	じゃあ、四時にしましょう。	じゃあ、 よじ に しましょう。	Jaa, yoji ni shimashou.	Then let's make it four o'clock.
+S	A	はい、四時に駅の前で会いましょう。	はい、 よじ に えき の まえ で あいましょう。	Hai, yoji ni eki no mae de aimashou.	Yes, let's meet at four o'clock in front of the station.
+Q	What time did B suggest first?	Three o'clock	Four o'clock	Two o'clock	Five o'clock	三時はどうですか。
+Q	Why can't A meet at three?	A has work	A is sleeping	A is at school	A is sick	三時は仕事があります。
+Q	Where will they meet?	In front of the station	At school	At a café	At the park	駅の前で会いましょう。
+P	l5-shirt	N5	Buying a Shirt	👕	A is a customer, B is a shop clerk.
+S	A	この赤いシャツはいくらですか。	この あかい シャツ は いくら です か。	Kono akai shatsu wa ikura desu ka.	How much is this red shirt?
+S	B	三千円です。	さんぜんえん です。	Sanzen'en desu.	It is three thousand yen.
+S	A	ちょっと高いですね。もっと安いのはありますか。	ちょっと たかい です ね。 もっと やすい の は ありますか。	Chotto takai desu ne. motto yasui no wa arimasuka.	That's a little expensive. Do you have a cheaper one?
+S	B	はい、この青いシャツは二千円です。	はい、 この あおい シャツ は にせんえん です。	Hai, kono aoi shatsu wa nisen'en desu.	Yes, this blue shirt is two thousand yen.
+S	A	じゃあ、それをください。	じゃあ、 それ を ください。	Jaa, sore o kudasai.	Then I'll take that one.
+Q	What colour is the first shirt?	Red	Blue	White	Black	赤いシャツ: 赤い is red.
+Q	How much is the cheaper shirt?	2,000 yen	3,000 yen	200 yen	20,000 yen	二千円 is two thousand yen.
+Q	Which shirt does the customer buy?	The blue one	The red one	Both	Neither	それをください refers to the blue shirt.
+P	l5-hobby	N5	Hobbies	🎵	Two classmates talk about what they like.
+S	A	趣味は何ですか。	しゅみ は なん です か。	Shumi wa nan desu ka.	What is your hobby?
+S	B	音楽を聞くことです。	おんがく を きく こと です。	Ongaku o kiku koto desu.	It is listening to music.
+S	A	どんな音楽ですか。	どんな おんがく です か。	Donna ongaku desu ka.	What kind of music?
+S	B	ロックが好きです。	ロック が すき です。	Rokku ga suki desu.	I like rock.
+S	A	私は映画が好きです。	わたし は えいが が すき です。	Watashi wa eiga ga suki desu.	I like movies.
+Q	What is B's hobby?	Listening to music	Watching movies	Playing sports	Cooking	音楽を聞くこと: 聞く is to listen.
+Q	What kind of music does B like?	Rock	Jazz	Classical	Pop	ロックが好きです。
+Q	What does A like?	Movies	Music	Books	Games	映画が好きです: 映画 is movies.
+P	l5-phone	N5	A Phone Call	📱	Tanaka phones a friend (B) while travelling.
+S	A	もしもし、田中です。	もしもし、 たなか です。	Moshimoshi, tanaka desu.	Hello, this is Tanaka.
+S	B	あ、田中さん。今、どこにいますか。	あ、 たなか さん。 いま、 どこ に います か。	A, tanaka san. ima, doko ni imasu ka.	Oh, Mr. Tanaka. Where are you now?
+S	A	駅にいます。電車が遅れています。	えき に います。 でんしゃ が おくれて います。	Eki ni imasu. densha ga okurete imasu.	I am at the station. The train is late.
+S	B	大丈夫ですか。	だいじょうぶ です か。	Daijoubu desu ka.	Are you all right?
+S	A	はい。あと十分で着きます。	はい。 あと じゅっぷん で つきます。	Hai. ato juppun de tsukimasu.	Yes. I will arrive in ten more minutes.
+Q	Where is Mr. Tanaka?	At the station	At home	At the office	On the train	駅にいます。
+Q	What is the problem?	The train is late	He lost his ticket	He is ill	It is raining	電車が遅れています。
+Q	When will he arrive?	In ten minutes	In one hour	Tomorrow	In two minutes	あと十分で着きます。
+P	l4-hotel	N4	Hotel Check-in	🏨	A is a guest, B is the receptionist.
+S	A	予約している山田です。	よやく して いる やまだ です。	Yoyaku shite iru yamada desu.	I'm Yamada. I have a reservation.
+S	B	山田様ですね。お部屋は五階です。	やまだ さま です ね。 おへや は ごかい です。	Yamada sama desu ne. oheya wa gokai desu.	Mr. Yamada, yes. Your room is on the fifth floor.
+S	B	朝ご飯は七時から九時までです。	あさごはん は しちじ から くじ まで です。	Asagohan wa shichiji kara kuji made desu.	Breakfast is from seven to nine.
+S	A	何階で食べますか。	なんがい で たべます か。	Nangai de tabemasu ka.	Which floor do I eat on?
+S	B	一階のレストランです。	いっかい の レストラン です。	Ikkai no resutoran desu.	It is the restaurant on the first floor.
+Q	Which floor is the room on?	The fifth floor	The first floor	The ninth floor	The seventh floor	お部屋は五階です。
+Q	When is breakfast?	7:00 to 9:00	5:00 to 7:00	9:00 to 11:00	7:00 to 10:00	七時から九時までです。
+Q	Where is breakfast served?	In the first-floor restaurant	In the room	On the fifth floor	At a café nearby	一階のレストランです。
+P	l4-doctor	N4	At the Doctor	🩺	A is the doctor, B is the patient.
+S	A	どうしましたか。	どう しました か。	Dou shimashita ka.	What seems to be the matter?
+S	B	頭が痛くて、熱があります。	あたま が いたくて、 ねつ が あります。	Atama ga itakute, netsu ga arimasu.	I have a headache and a fever.
+S	A	風邪ですね。薬を出しますから、一日三回飲んでください。	かぜ です ね。 くすり を だします から、 いちにち さんかい のんで ください。	Kaze desu ne. kusuri o dashimasu kara, ichinichi sankai nonde kudasai.	It's a cold. I'll give you medicine, so please take it three times a day.
+S	B	仕事に行ってもいいですか。	しごと に いって も いい です か。	Shigoto ni itte mo ii desu ka.	May I go to work?
+S	A	今日は休んだほうがいいですよ。	きょう は やすんだ ほう が いい です よ。	Kyou wa yasunda hou ga ii desu yo.	You should rest today.
+Q	What are the patient's symptoms?	A headache and a fever	A cough	A stomach ache	A sore leg	頭が痛くて、熱があります。
+Q	How often should the medicine be taken?	Three times a day	Once a day	Twice a day	Once a week	一日三回 is three times a day.
+Q	What does the doctor advise?	Rest today	Go to work	Exercise	Eat out	休んだほうがいいです means "you should rest".
+P	l4-weekend	N4	Weekend Plans	🎬	Two colleagues talk about the weekend.
+S	A	週末、何をする予定ですか。	しゅうまつ、 なに を する よてい です か。	Shuumatsu, nani o suru yotei desu ka.	What are you planning to do this weekend?
+S	B	友達と映画を見に行くつもりです。	ともだち と えいが を み に いく つもり です。	Tomodachi to eiga o mi ni iku tsumori desu.	I intend to go and see a film with a friend.
+S	A	いいですね。何の映画ですか。	いい です ね。 なん の えいが です か。	Ii desu ne. nan no eiga desu ka.	Nice. What film?
+S	B	新しいアニメです。一緒に行きませんか。	あたらしい アニメ です。 いっしょ に いきません か。	Atarashii anime desu. issho ni ikimasen ka.	A new anime. Would you like to come along?
+S	A	行きたいですが、土曜日は仕事があります。日曜日はどうですか。	いきたい です が、 どようび は しごと が あります。 にちようび は どう です か。	Ikitai desu ga, doyoubi wa shigoto ga arimasu. nichiyoubi wa dou desu ka.	I'd like to, but I have work on Saturday. How about Sunday?
+S	B	日曜日なら大丈夫です。	にちようび なら だいじょうぶ です。	Nichiyoubi nara daijoubu desu.	If it's Sunday, that's fine.
+Q	What does B plan to do?	See a film with a friend	Go shopping	Stay home	Go hiking	映画を見に行くつもりです。
+Q	Why can't A go on Saturday?	A has work	A is travelling	A is ill	A has a party	土曜日は仕事があります。
+Q	Which day do they settle on?	Sunday	Saturday	Friday	Monday	日曜日なら大丈夫です。
+P	l4-ticket	N4	Buying a Ticket	🎫	A is a traveller, B is a station clerk.
+S	A	すみません、京都へ行きたいんですが。	すみません、 きょうと へ いきたい ん です が。	Sumimasen, kyouto e ikitai n desu ga.	Excuse me, I'd like to go to Kyoto.
+S	B	新幹線なら、東京駅で乗ってください。	しんかんせん なら、 とうきょうえき で のって ください。	Shinkansen nara, toukyoueki de notte kudasai.	If you take the bullet train, please board at Tokyo Station.
+S	A	何分かかりますか。	なんぷん かかります か。	Nanpun kakarimasu ka.	How many minutes does it take?
+S	B	二時間十五分ぐらいです。	にじかん じゅうごふん ぐらい です。	Nijikan juugofun gurai desu.	About two hours and fifteen minutes.
+S	A	切符はどこで買えますか。	きっぷ は どこ で かえます か。	Kippu wa doko de kaemasu ka.	Where can I buy a ticket?
+S	B	あそこの窓口で買えますよ。	あそこ の まどぐち で かえます よ。	Asoko no madoguchi de kaemasu yo.	You can buy one at the window over there.
+Q	Where should the traveller board the bullet train?	Tokyo Station	Kyoto Station	Osaka Station	Nagoya Station	東京駅で乗ってください。
+Q	How long does the trip take?	About 2 hours 15 minutes	About 15 minutes	About 5 hours	About 1 hour	二時間十五分ぐらいです。
+Q	Where can the traveller buy a ticket?	At the window over there	On the train	At a shop	Online only	あそこの窓口で買えます。
+P	l4-lost	N4	A Lost Wallet	👛	A is a customer, B is a station employee.
+S	A	すみません、財布を忘れてしまったんですが。	すみません、 さいふ を わすれて しまった ん です が。	Sumimasen, saifu o wasurete shimatta n desu ga.	Excuse me, I've left my wallet behind.
+S	B	どんな財布ですか。	どんな さいふ です か。	Donna saifu desu ka.	What kind of wallet is it?
+S	A	黒くて、小さい財布です。	くろくて、 ちいさい さいふ です。	Kurokute, chiisai saifu desu.	It is a small, black wallet.
+S	B	どこで忘れましたか。	どこ で わすれました か。	Doko de wasuremashita ka.	Where did you leave it?
+S	A	たぶん、電車の中です。	たぶん、 でんしゃ の なか です。	Tabun, densha no naka desu.	Probably on the train.
+S	B	調べますから、ここに名前と電話番号を書いてください。	しらべます から、 ここ に なまえ と でんわばんごう を かいて ください。	Shirabemasu kara, koko ni namae to denwabangou o kaite kudasai.	I'll check, so please write your name and phone number here.
+Q	What did the customer lose?	A wallet	A bag	A phone	An umbrella	財布 is a wallet.
+Q	What does it look like?	Small and black	Big and red	Small and white	Big and black	黒くて、小さい財布です。
+Q	What must the customer write down?	Name and phone number	Address and age	Name and address	Only the name	名前と電話番号 is name and phone number.
+P	l4-meeting	N4	A Meeting Tomorrow	💼	Two colleagues prepare for a meeting.
+S	A	田中さん、明日の会議は何時からですか。	たなか さん、 あした の かいぎ は なんじ から です か。	Tanaka san, ashita no kaigi wa nanji kara desu ka.	Mr. Tanaka, what time does tomorrow's meeting start?
+S	B	午後二時からですが、一時半に来てください。	ごご にじ から です が、 いちじはん に きて ください。	Gogo niji kara desu ga, ichijihan ni kite kudasai.	From two in the afternoon, but please come at half past one.
+S	A	分かりました。資料はどうしますか。	わかりました。 しりょう は どう します か。	Wakarimashita. shiryou wa dou shimasu ka.	Understood. What about the documents?
+S	B	私が準備しておきます。	わたし が じゅんび して おきます。	Watashi ga junbi shite okimasu.	I will prepare them in advance.
+S	A	ありがとうございます。よろしくお願いします。	ありがとうございます。 よろしく おねがいします。	Arigatougozaimasu. yoroshiku onegaishimasu.	Thank you. I'm counting on you.
+Q	What time does the meeting start?	2:00 p.m.	1:30 p.m.	3:00 p.m.	2:30 p.m.	午後二時からです。
+Q	What time should A arrive?	1:30 p.m.	2:00 p.m.	1:00 p.m.	2:30 p.m.	一時半に来てください。
+Q	Who will prepare the documents?	Mr. Tanaka	The person asking	Nobody	The boss	私が準備しておきます: Tanaka is the one speaking.

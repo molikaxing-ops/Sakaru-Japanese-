@@ -1,0 +1,344 @@
+S	b_intro	intro	beginner	Introducing yourself	🙋	You meet a new classmate on the first day of school. Your name is Maria.
+N	はじめまして。たなかです。	はじめまして。 たなか です。	Hajimemashite. Tanaka desu.	Nice to meet you. I'm Tanaka.
+O	はじめまして。マリアです。よろしくおねがいします。	はじめまして。 マリア です。 よろしく おねがいします。	Hajimemashite. Maria desu. Yoroshiku onegaishimasu.	Nice to meet you. I'm Maria. Please treat me well.	1	Correct! はじめまして + your name + よろしくおねがいします is the standard way to introduce yourself.
+O	さようなら。マリアです。	さようなら。 マリア です。	Sayounara. Maria desu.	Goodbye. I'm Maria.	0	さようなら means "goodbye". When you meet someone for the first time, say はじめまして.
+O	ありがとうございます。マリアです。	ありがとう ございます。 マリア です。	Arigatou gozaimasu. Maria desu.	Thank you. I'm Maria.	0	ありがとうございます means "thank you". It is not a greeting for a first meeting.
+N	マリアさんはがくせいですか。	マリア さん は がくせい です か。	Maria san wa gakusei desu ka.	Are you a student, Maria?
+O	はい、がくせいです。	はい、 がくせい です。	Hai, gakusei desu.	Yes, I'm a student.	1	はい is "yes", and です ends the sentence politely.
+O	いいえ、がくせいですか。	いいえ、 がくせい です か。	Iie, gakusei desu ka.	No, are you a student?	0	か at the end turns a sentence into a question. When you answer, end with です.
+O	いいえ、がくせいです。	いいえ、 がくせい です。	Iie, gakusei desu.	No, I'm a student.	0	いいえ means "no", which contradicts saying you are a student. Use はい for "yes".
+N	マリアさんはどこからきましたか。	マリア さん は どこ から きました か。	Maria san wa doko kara kimashita ka.	Where did you come from, Maria?
+O	スペインからきました。	スペイン から きました。	Supein kara kimashita.	I came from Spain.	1	〜から きました means "I came from ~".
+O	スペインへいきます。	スペイン へ いきます。	Supein e ikimasu.	I'm going to Spain.	0	へ いきます means "go to". The question asks where you came from, so use から きました.
+O	スペインにいます。	スペイン に います。	Supein ni imasu.	I am in Spain.	0	います tells where a person is now. To say where you are from, use から きました.
+N	これからよろしくおねがいします。	これから よろしく おねがいします。	Korekara yoroshiku onegaishimasu.	Please take care of me from now on.
+O	こちらこそ、よろしくおねがいします。	こちら こそ、 よろしく おねがいします。	Kochira koso, yoroshiku onegaishimasu.	Likewise, please take care of me too.	1	こちらこそ means "the same to you".
+O	どういたしまして。	どう いたしまして。	Dou itashimashite.	You're welcome.	0	どういたしまして is the answer to "thank you", not to a request like this.
+O	いただきます。	いただきます。	Itadakimasu.	Let's eat!	0	いただきます is said right before eating.
+S	a_intro	intro	advanced	Introducing yourself (business)	🙋	A first business meeting. Your name is Yamada. Choose the most suitable level of politeness.
+N	はじめまして。佐藤と申します。	はじめまして。 さとう と もうします。	Hajimemashite. Satou to moushimasu.	How do you do. My name is Sato.
+O	はじめまして。山田と申します。どうぞよろしくお願いいたします。	はじめまして。 やまだ と もうします。 どうぞ よろしく おねがい いたします。	Hajimemashite. Yamada to moushimasu. Douzo yoroshiku onegai itashimasu.	How do you do. My name is Yamada. I look forward to working with you.	1	Right. 申します is the humble way to say your own name, and お願いいたします is a formal request.
+O	はじめまして。山田です。よろしく。	はじめまして。 やまだ です。 よろしく。	Hajimemashite. Yamada desu. Yoroshiku.	Nice to meet you. I'm Yamada. Cheers.	0	Not the best choice. A bare よろしく is casual, and too short for a first business meeting.
+O	はじめまして。山田さんです。	はじめまして。 やまだ さん です。	Hajimemashite. Yamada san desu.	Nice to meet you. I'm Mr. Yamada.	0	Never add さん to your own name. さん is respectful and is only used for other people.
+N	お仕事は何をされていますか。	おしごと は なに を されて います か。	Oshigoto wa nani o sarete imasu ka.	What kind of work do you do?
+O	ソフトウェアの会社で働いております。	ソフトウェア の かいしゃ で はたらいて おります。	Sofutowea no kaisha de hataraite orimasu.	I work at a software company.	1	〜ております is the humble form of 〜ています, used for your own actions.
+O	ソフトウェアの会社で働いていらっしゃいます。	ソフトウェア の かいしゃ で はたらいて いらっしゃいます。	Sofutowea no kaisha de hataraite irasshaimasu.	(Honorific) works at a software company.	0	いらっしゃいます is honorific. It is for the other person's actions, never your own.
+O	ソフトウェアの会社で働くよ。	ソフトウェア の かいしゃ で はたらく よ。	Sofutowea no kaisha de hataraku yo.	I work at a software company, you know.	0	よ is a casual sentence ending. Avoid it with business contacts.
+N	名刺を交換していただけますか。	めいし を こうかん して いただけます か。	Meishi o koukan shite itadakemasu ka.	May we exchange business cards?
+O	はい、もちろんです。こちらが私の名刺です。	はい、 もちろん です。 こちら が わたし の めいし です。	Hai, mochiron desu. Kochira ga watashi no meishi desu.	Yes, of course. This is my business card.	1	Polite and clear. こちら is a polite word for "this".
+O	ええ、いいよ。はい、これ。	ええ、 いい よ。 はい、 これ。	Ee, ii yo. Hai, kore.	Yeah, sure. Here you go.	0	Too casual for a business setting.
+O	いいえ、名刺はありません。さようなら。	いいえ、 めいし は ありません。 さようなら。	Iie, meishi wa arimasen. Sayounara.	No, I have no card. Goodbye.	0	Ending the meeting like this is abrupt and rude.
+S	b_friends	friends	beginner	Meeting new friends	🤝	At a party in the afternoon, a boy named Ken wants to be friends. Your name is Yuki.
+N	こんにちは！ぼくはけんです。	こんにちは！ ぼく は けん です。	Konnichiwa! Boku wa ken desu.	Hello! I'm Ken.
+O	こんにちは、わたしはゆきです。	こんにちは、 わたし は ゆき です。	Konnichiwa, watashi wa yuki desu.	Hello, I'm Yuki.	1	Match the greeting: Ken said こんにちは, so you answer with the same.
+O	こんばんは、わたしはゆきです。	こんばんは、 わたし は ゆき です。	Konbanwa, watashi wa yuki desu.	Good evening, I'm Yuki.	0	こんばんは is for the evening. Ken said こんにちは (daytime).
+O	ありがとう、わたしはゆきです。	ありがとう、 わたし は ゆき です。	Arigatou, watashi wa yuki desu.	Thanks, I'm Yuki.	0	ありがとう is "thanks". Nobody has given you anything yet.
+N	しゅみはなんですか。	しゅみ は なん です か。	Shumi wa nan desu ka.	What's your hobby?
+O	しゅみはおんがくです。	しゅみ は おんがく です。	Shumi wa ongaku desu.	My hobby is music.	1	は marks the topic (my hobby), and です says what it is.
+O	しゅみはどこですか。	しゅみ は どこ です か。	Shumi wa doko desu ka.	Where is my hobby?	0	どこ means "where". Answer a "what" question with the thing itself.
+O	しゅみをおんがくです。	しゅみ を おんがく です。	Shumi o ongaku desu.	(My hobby) music is.	0	The topic of the sentence takes は, not を.
+N	ぼくもおんがくがすきです。	ぼく も おんがく が すき です。	Boku mo ongaku ga suki desu.	I like music too.
+O	いっしょにききましょう。	いっしょ に ききましょう。	Issho ni kikimashou.	Let's listen together.	1	〜ましょう means "let's ~".
+O	いっしょにききません。	いっしょ に ききません。	Issho ni kikimasen.	We won't listen together.	0	〜ません means "do not". It would turn down the idea.
+O	いっしょにききました。	いっしょ に ききました。	Issho ni kikimashita.	We listened together.	0	〜ました is the past tense. To make a suggestion use 〜ましょう.
+N	れんらくさきをおしえてください。	れんらくさき を おしえて ください。	Renrakusaki o oshiete kudasai.	Please tell me your contact details.
+O	はい、これがわたしのでんわばんごうです。	はい、 これ が わたし の でんわばんごう です。	Hai, kore ga watashi no denwabangou desu.	Sure, this is my phone number.	1	これ が わたし の でんわばんごう です is a clear, polite way to hand over your number.
+O	はい、ごちそうさまでした。	はい、 ごちそうさま でした。	Hai, gochisousama deshita.	Yes, thank you for the meal.	0	ごちそうさまでした is said after eating.
+O	はい、いってきます。	はい、 いってきます。	Hai, ittekimasu.	Yes, I'm off.	0	いってきます is what you say when leaving home.
+S	a_friends	friends	advanced	Chatting with a friend (casual speech)	🤝	You chat with a classmate your own age. Between friends, casual speech sounds natural.
+N	ねえ、昨日何してた？	ねえ、 きのう なに してた？	Nee, kinou nani shiteta?	Hey, what were you doing yesterday?
+O	映画見てた。そっちは？	えいが みてた。 そっち は？	Eiga miteta. Sotchi wa?	I was watching a movie. How about you?	1	Natural casual speech: the particle を is often dropped, and 〜てた is the casual 〜ていた.
+O	映画を見ていました。そちらはいかがでしたか。	えいが を みて いました。 そちら は いかが でした か。	Eiga o mite imashita. Sochira wa ikaga deshita ka.	I was watching a movie. How was it for you?	0	Not the best choice. It is correct, but this polite style sounds cold with a friend.
+O	映画を見る。	えいが を みる。	Eiga o miru.	I watch a movie.	0	見る is present tense. The question is about yesterday, so use the past: 見てた.
+N	おもしろかった？	おもしろかった？	Omoshirokatta?	Was it fun?
+O	うん、すごくおもしろかった！	うん、 すごく おもしろかった！	Un, sugoku omoshirokatta!	Yeah, it was really fun!	1	おもしろい is an い-adjective: its past is おもしろかった.
+O	うん、すごくおもしろいでした。	うん、 すごく おもしろい でした。	Un, sugoku omoshiroi deshita.	Yeah, it was really fun.	0	Never put でした after an い-adjective in its plain form. Change the adjective: おもしろかった(です).
+O	うん、すごくおもしろくなかった。	うん、 すごく おもしろくなかった。	Un, sugoku omoshirokunakatta.	Yeah, it was really not fun.	0	おもしろくなかった means "was not fun", which contradicts うん (yes).
+N	今度いっしょに行かない？	こんど いっしょ に いかない？	Kondo issho ni ikanai?	Want to go together next time?
+O	いいね、行こう！	いいね、 いこう！	Iine, ikou!	Sounds good, let's go!	1	行こう is the casual "let's go" (the plain form of 行きましょう).
+O	いいですね、行きましょう！	いい です ね、 いきましょう！	Ii desu ne, ikimashou!	That sounds nice, let's go!	0	Not wrong, but a bit stiff between friends. Casual: いいね、行こう.
+O	いや、行かないでした。	いや、 いかない でした。	Iya, ikanai deshita.	No, I didn't not go.	0	行かないでした is not grammatical. Past negative plain form is 行かなかった.
+S	b_food	food	beginner	Ordering food	🍜	You walk into a restaurant in Japan.
+N	いらっしゃいませ。なんめいさまですか。	いらっしゃいませ。 なんめいさま です か。	Irasshaimase. Nanmeisama desu ka.	Welcome. How many people?
+O	ふたりです。	ふたり です。	Futari desu.	Two people.	1	People are counted ひとり, ふたり, さんにん…
+O	にほんです。	にほん です。	Nihon desu.	Two (long thin things).	0	ほん is the counter for long, thin objects. It is not used for people.
+O	ふたつです。	ふたつ です。	Futatsu desu.	Two (things).	0	ふたつ counts objects. For people use ふたり.
+N	ごちゅうもんは？	ごちゅうもん は？	Gochuumon wa?	Your order, please?
+O	ラーメンをひとつください。	ラーメン を ひとつ ください。	Raamen o hitotsu kudasai.	One ramen, please.	1	[thing] を [number] ください is the pattern for ordering.
+O	ラーメンがください。	ラーメン が ください。	Raamen ga kudasai.	Give me ramen. (wrong particle)	0	ください goes with を: ラーメンを ください.
+O	ラーメンはおいしいです。	ラーメン は おいしい です。	Raamen wa oishii desu.	Ramen is delicious.	0	This comments on the taste. It does not place an order.
+N	おのみものは？	おのみもの は？	Onomimono wa?	Anything to drink?
+O	おちゃをおねがいします。	おちゃ を おねがいします。	Ocha o onegaishimasu.	Tea, please.	1	おねがいします is a polite way to ask for something.
+O	おちゃをいただきます。	おちゃ を いただきます。	Ocha o itadakimasu.	I will drink tea (before drinking).	0	いただきます is said just before eating or drinking, not to order.
+O	おちゃをごちそうさまでした。	おちゃ を ごちそうさま でした。	Ocha o gochisousama deshita.	Thank you for the tea.	0	ごちそうさまでした is said after a meal.
+T	After the meal, the staff member brings the bill.
+N	おかいけいはせんえんです。	おかいけい は せんえん です。	Okaikei wa sen'en desu.	The bill is 1,000 yen.
+O	はい、どうぞ。ごちそうさまでした。	はい、 どうぞ。 ごちそうさま でした。	Hai, douzo. Gochisousama deshita.	Here you are. Thank you for the meal.	1	どうぞ hands over the money, and ごちそうさまでした thanks them for the meal.
+O	はい、いただきます。	はい、 いただきます。	Hai, itadakimasu.	Yes, let's eat.	0	いただきます is said before eating. The meal is finished.
+O	はい、いらっしゃいませ。	はい、 いらっしゃいませ。	Hai, irasshaimase.	Yes, welcome.	0	いらっしゃいませ is what shop staff say to customers.
+S	a_food	food	advanced	At a restaurant (reservation and allergies)	🍜	You have a reservation under the name Yamada at a good restaurant.
+N	ご予約のお名前をお願いします。	ごよやく の おなまえ を おねがい します。	Goyoyaku no onamae o onegai shimasu.	Your name for the reservation, please.
+O	山田で予約しています。	やまだ で よやく して います。	Yamada de yoyaku shite imasu.	I have a reservation under Yamada.	1	〜で 予約しています names the person the booking is under.
+O	山田さんで予約しています。	やまだ さん で よやく して います。	Yamada san de yoyaku shite imasu.	I have a reservation under Mr. Yamada.	0	Do not add さん to your own name.
+O	山田に予約します。	やまだ に よやく します。	Yamada ni yoyaku shimasu.	I will make a reservation for Yamada.	0	The booking is already made. Say 予約しています (I have booked).
+N	本日のおすすめは刺身の盛り合わせです。いかがですか。	ほんじつ の おすすめ は さしみ の もりあわせ です。 いかが です か。	Honjitsu no osusume wa sashimi no moriawase desu. Ikaga desu ka.	Today's recommendation is the sashimi assortment. How about it?
+O	では、それをください。	では、 それ を ください。	Dewa, sore o kudasai.	Then I'll have that, please.	1	では means "in that case". それ points to the thing the staff just mentioned.
+O	それはいりません。	それ は いりません。	Sore wa irimasen.	I don't need that.	0	Not the best choice. It is blunt. A softer way to decline is ちょっと…, or けっこうです.
+O	それを食べろ。	それ を たべろ。	Sore o tabero.	Eat that!	0	食べろ is a rough command, never used with staff.
+N	苦手なものやアレルギーはありますか。	にがて な もの や アレルギー は あります か。	Nigate na mono ya arerugii wa arimasu ka.	Are there foods you dislike or allergies?
+O	えびにアレルギーがあります。	えび に アレルギー が あります。	Ebi ni arerugii ga arimasu.	I am allergic to shrimp.	1	〜に アレルギーが あります: allergic to ~.
+O	えびのアレルギーをあります。	えび の アレルギー を あります。	Ebi no arerugii o arimasu.	(I) have allergy of shrimp.	0	あります takes が for the thing that exists, not を.
+O	えびが好きでした。	えび が すき でした。	Ebi ga suki deshita.	I liked shrimp.	0	This says you liked shrimp in the past. It does not tell the staff about an allergy.
+S	b_shop	shop	beginner	Shopping	🛍️	You are looking at a shirt in a clothing shop.
+N	いらっしゃいませ。	いらっしゃいませ。	Irasshaimase.	Welcome.
+O	このシャツはいくらですか。	この シャツ は いくら です か。	Kono shatsu wa ikura desu ka.	How much is this shirt?	1	いくら asks for a price.
+O	このシャツはなんじですか。	この シャツ は なんじ です か。	Kono shatsu wa nanji desu ka.	What time is this shirt?	0	なんじ asks the time. Ask a price with いくら.
+O	このシャツはどこですか。	この シャツ は どこ です か。	Kono shatsu wa doko desu ka.	Where is this shirt?	0	どこ asks for a place.
+N	せんごひゃくえんです。	せんごひゃくえん です。	Sengohyakuen desu.	It is 1,500 yen.
+O	ちょっとたかいですね。もうすこしやすいのはありますか。	ちょっと たかい です ね。 もうすこし やすい の は あります か。	Chotto takai desu ne. Mousukoshi yasui no wa arimasu ka.	That's a bit expensive. Do you have a cheaper one?	1	やすい is "cheap". 〜は ありますか asks whether something exists.
+O	おいしいですね。	おいしい です ね。	Oishii desu ne.	That's delicious!	0	おいしい describes food, not clothes.
+O	いいえ、せんえんです。	いいえ、 せんえん です。	Iie, sen'en desu.	No, it's 1,000 yen.	0	Arguing with the price like this is rude, and it isn't polite to contradict the clerk.
+N	では、こちらはいかがですか。せんえんです。	では、 こちら は いかが です か。 せんえん です。	Dewa, kochira wa ikaga desu ka. Sen'en desu.	Then how about this one? It's 1,000 yen.
+O	それをください。	それ を ください。	Sore o kudasai.	I'll take that one.	1	それ is the thing near the listener, which is the clerk holding it.
+O	あれをください。	あれ を ください。	Are o kudasai.	I'll take that one over there.	0	あれ is far from both of you. The clerk is holding the shirt.
+O	どれをください。	どれ を ください。	Dore o kudasai.	Which one, please.	0	どれ means "which?". It's a question word.
+N	ふくろはいりますか。	ふくろ は いります か。	Fukuro wa irimasu ka.	Do you need a bag?
+O	いいえ、だいじょうぶです。	いいえ、 だいじょうぶ です。	Iie, daijoubu desu.	No, I'm fine.	1	いいえ、だいじょうぶです is a polite way to say "no, thank you".
+O	はい、いりません。	はい、 いりません。	Hai, irimasen.	Yes, I don't need one.	0	はい (yes) and いりません (don't need) contradict each other in Japanese answers.
+O	はい、ありがとうございました。	はい、 ありがとう ございました。	Hai, arigatou gozaimashita.	Yes, thank you (past).	0	This does not answer the question.
+S	a_shop	shop	advanced	Shopping at a department store	🛍️	You are looking for a sweater.
+N	何かお探しですか。	なに か おさがし です か。	Nani ka osagashi desu ka.	Are you looking for something?
+O	はい、赤いセーターを探しています。	はい、 あかい セーター を さがして います。	Hai, akai seetaa o sagashite imasu.	Yes, I'm looking for a red sweater.	1	探しています is "I am looking for". The staff used お探し, which is respectful.
+O	はい、赤いセーターを探していらっしゃいます。	はい、 あかい セーター を さがして いらっしゃいます。	Hai, akai seetaa o sagashite irasshaimasu.	Yes, (honorific) looking for a red sweater.	0	いらっしゃいます is honorific and only for others.
+O	はい、赤いセーターがほしいでしょう。	はい、 あかい セーター が ほしい でしょう。	Hai, akai seetaa ga hoshii deshou.	Yes, I probably want a red sweater.	0	でしょう means "probably". Do not guess about your own wishes.
+N	こちらは試着もできますよ。	こちら は しちゃく も できます よ。	Kochira wa shichaku mo dekimasu yo.	You can also try this on.
+O	では、試着してもいいですか。	では、 しちゃく して も いい です か。	Dewa, shichaku shite mo ii desu ka.	Then may I try it on?	1	〜てもいいですか asks permission.
+O	では、試着してはいけませんか。	では、 しちゃく して は いけません か。	Dewa, shichaku shite wa ikemasen ka.	Then must I not try it on?	0	〜てはいけません means "you must not". It is a prohibition.
+O	では、試着したほうがいいですよ。	では、 しちゃく した ほう が いい です よ。	Dewa, shichaku shita hou ga ii desu yo.	Then you should try it on.	0	This gives advice to someone else instead of asking for permission.
+N	いかがでしたか。少し大きいですか。	いかが でした か。 すこし おおきい です か。	Ikaga deshita ka. Sukoshi ookii desu ka.	How was it? Is it a little big?
+O	少し大きいようです。一つ小さいサイズはありますか。	すこし おおきい よう です。 ひとつ ちいさい サイズ は あります か。	Sukoshi ookii you desu. Hitotsu chiisai saizu wa arimasu ka.	It seems a little big. Do you have one size smaller?	1	〜ようです means "it seems". 一つ小さい is "one smaller".
+O	少し大きくないようです。	すこし おおきく ない よう です。	Sukoshi ookiku nai you desu.	It seems not big.	0	This says it is not big, the opposite of what you mean.
+O	少し大きかったですか。	すこし おおきかった です か。	Sukoshi ookikatta desu ka.	Was it a little big?	0	You are asked, so state your opinion instead of asking back in the past tense.
+S	b_dir	dir	beginner	Asking for directions	🧭	You are lost and want to find the station.
+N	どうしましたか。	どう しました か。	Dou shimashita ka.	Is something wrong? Can I help?
+O	すみません、えきはどこですか。	すみません、 えき は どこ です か。	Sumimasen, eki wa doko desu ka.	Excuse me, where is the station?	1	すみません gets attention. どこ asks "where".
+O	すみません、えきはいくらですか。	すみません、 えき は いくら です か。	Sumimasen, eki wa ikura desu ka.	Excuse me, how much is the station?	0	いくら is for prices.
+O	すみません、えきはだれですか。	すみません、 えき は だれ です か。	Sumimasen, eki wa dare desu ka.	Excuse me, who is the station?	0	だれ is for people.
+N	まっすぐいって、ふたつめのかどをみぎにまがってください。	まっすぐ いって、 ふたつめ の かど を みぎ に まがって ください。	Massugu itte, futatsume no kado o migi ni magatte kudasai.	Go straight and turn right at the second corner.
+O	まっすぐ、ふたつめのかどをみぎですね。	まっすぐ、 ふたつめ の かど を みぎ です ね。	Massugu, futatsume no kado o migi desu ne.	Straight, and right at the second corner, right?	1	Repeating back is a good habit. ね asks for confirmation.
+O	ひだりにまがりますか。	ひだり に まがります か。	Hidari ni magarimasu ka.	Do I turn left?	0	The person said みぎ (right). ひだり is left.
+O	うしろにいきますか。	うしろ に いきます か。	Ushiro ni ikimasu ka.	Do I go behind?	0	うしろ means "behind". The person said to go straight (まっすぐ).
+N	えきはぎんこうのとなりにあります。	えき は ぎんこう の となり に あります。	Eki wa ginkou no tonari ni arimasu.	The station is next to the bank.
+O	ぎんこうのとなりですね。ありがとうございます。	ぎんこう の となり です ね。 ありがとう ございます。	Ginkou no tonari desu ne. Arigatou gozaimasu.	Next to the bank. Thank you.	1	となり means "next to".
+O	ぎんこうのうえですね。	ぎんこう の うえ です ね。	Ginkou no ue desu ne.	On top of the bank, right?	0	うえ means "above". The person said となり (next to).
+O	ぎんこうのなかですね。	ぎんこう の なか です ね。	Ginkou no naka desu ne.	Inside the bank, right?	0	なか means "inside". The person said となり (next to).
+N	ほかにしつもんはありますか。	ほか に しつもん は あります か。	Hoka ni shitsumon wa arimasu ka.	Any other questions?
+O	ここからとおいですか。	ここ から とおい です か。	Koko kara tooi desu ka.	Is it far from here?	1	とおい is "far", ちかい is "near".
+O	ここはえきですか。	ここ は えき です か。	Koko wa eki desu ka.	Is this the station?	0	This does not ask about distance.
+O	ここからなにをたべますか。	ここ から なに を たべます か。	Koko kara nani o tabemasu ka.	What do you eat from here?	0	This asks about eating. Use とおい to ask about distance.
+S	a_dir	dir	advanced	Asking for directions (polite)	🧭	You are looking for Tokyo Station. Use polite speech with a stranger.
+N	どちらまで行かれますか。	どちら まで いかれます か。	Dochira made ikaremasu ka.	Where are you headed?
+O	東京駅まで行きたいのですが、道が分かりません。	とうきょうえき まで いきたい の です が、 みち が わかりません。	Toukyoueki made ikitai no desu ga, michi ga wakarimasen.	I would like to go to Tokyo Station, but I don't know the way.	1	〜のですが is a soft way to explain a situation before asking for help. 分かる takes が.
+O	東京駅まで行きたいですが、道を分かりません。	とうきょうえき まで いきたい です が、 みち を わかりません。	Toukyoueki made ikitai desu ga, michi o wakarimasen.	I want to go to Tokyo Station, but I don't understand the way.	0	分かる takes が for what is understood, not を.
+O	東京駅が行きます。	とうきょうえき が いきます。	Toukyoueki ga ikimasu.	Tokyo Station goes.	0	The particle is wrong: the destination takes まで, に or へ.
+N	ここから歩いて十分ほどですが、バスの方が楽ですよ。	ここ から あるいて じゅっぷん ほど です が、 バス の ほう が らく です よ。	Koko kara aruite juppun hodo desu ga, basu no hou ga raku desu yo.	It's about a ten-minute walk, but the bus is easier.
+O	では、バスで行くことにします。バス停はどこにありますか。	では、 バス で いく こと に します。 バスてい は どこ に あります か。	Dewa, basu de iku koto ni shimasu. Basutei wa doko ni arimasu ka.	Then I'll go by bus. Where is the bus stop?	1	〜ことにします means "I decide to ~". 〜で marks the means of transport.
+O	では、バスを歩きます。	では、 バス を あるきます。	Dewa, basu o arukimasu.	Then I'll walk the bus.	0	歩く means "walk". With a bus, use 乗る (ride) or バスで行く.
+O	では、バスに乗りました。	では、 バス に のりました。	Dewa, basu ni norimashita.	Then I rode the bus.	0	乗りました is past tense. You haven't boarded yet.
+N	あの信号を渡って、まっすぐ行くと右手にありますよ。	あの しんごう を わたって、 まっすぐ いく と みぎて に あります よ。	Ano shingou o watatte, massugu iku to migite ni arimasu yo.	Cross at that traffic light and go straight; it will be on your right.
+O	信号を渡って、まっすぐですね。ご親切にありがとうございます。	しんごう を わたって、 まっすぐ です ね。 ごしんせつ に ありがとう ございます。	Shingou o watatte, massugu desu ne. Goshinsetsu ni arigatou gozaimasu.	Cross at the light and straight on. Thank you for your kindness.	1	信号を渡る: を marks the place you cross. ご親切に is a polite thank-you.
+O	信号が渡って、まっすぐですね。	しんごう が わたって、 まっすぐ です ね。	Shingou ga watatte, massugu desu ne.	The traffic light crosses, and straight on.	0	The one who crosses is you, and the thing crossed takes を.
+O	信号を渡らないで、まっすぐですね。	しんごう を わたらない で、 まっすぐ です ね。	Shingou o wataranai de, massugu desu ne.	Without crossing the light, straight on.	0	渡らないで means "without crossing", the opposite of the advice.
+S	b_transit	transit	beginner	Public transportation	🚆	You are at a train station, buying a ticket to Kyoto.
+N	どちらまでですか。	どちら まで です か。	Dochira made desu ka.	Where to?
+O	きょうとまでいちまいください。	きょうと まで いちまい ください。	Kyouto made ichimai kudasai.	One ticket to Kyoto, please.	1	まで means "to / until". Tickets are counted with まい.
+O	きょうとからいちまいください。	きょうと から いちまい ください。	Kyouto kara ichimai kudasai.	One ticket from Kyoto, please.	0	から means "from". Use まで for the destination.
+O	きょうとまでいっぽんください。	きょうと まで いっぽん ください。	Kyouto made ippon kudasai.	One long thing to Kyoto, please.	0	ほん counts long thin things. Flat things such as tickets use まい.
+N	しんかんせんですか。ふつうのでんしゃですか。	しんかんせん です か。 ふつう の でんしゃ です か。	Shinkansen desu ka. Futsuu no densha desu ka.	Bullet train or a regular train?
+O	しんかんせんでおねがいします。	しんかんせん で おねがいします。	Shinkansen de onegaishimasu.	The bullet train, please.	1	で marks the means: しんかんせんで.
+O	しんかんせんをいきます。	しんかんせん を いきます。	Shinkansen o ikimasu.	I go the bullet train.	0	You do not go a train. Say しんかんせんで おねがいします.
+O	しんかんせんはおいしいです。	しんかんせん は おいしい です。	Shinkansen wa oishii desu.	The bullet train is delicious.	0	おいしい is for food.
+N	さんばんせんからごじにでます。	さんばんせん から ごじ に でます。	Sanbansen kara goji ni demasu.	It leaves from platform 3 at five o'clock.
+O	さんばんせんですね。ありがとうございます。	さんばんせん です ね。 ありがとう ございます。	Sanbansen desu ne. Arigatou gozaimasu.	Platform 3. Thank you.	1	Confirming the platform number avoids mistakes. -ばんせん is the counter for platforms.
+O	さんじですね。	さんじ です ね。	Sanji desu ne.	Three o'clock, right?	0	さんじ is the time 3:00. The platform is さんばんせん.
+O	ごばんせんですね。	ごばんせん です ね。	Gobansen desu ne.	Platform 5, right?	0	The 5 was the time (ごじ), not the platform.
+T	On the train, an elderly woman gets on and looks for a seat. You are sitting.
+O	どうぞ、すわってください。	どうぞ、 すわって ください。	Douzo, suwatte kudasai.	Please, sit down.	1	すわる is "to sit". 〜てください is a polite request.
+O	どうぞ、たべてください。	どうぞ、 たべて ください。	Douzo, tabete kudasai.	Please, eat.	0	たべる means "eat".
+O	どうぞ、おりてください。	どうぞ、 おりて ください。	Douzo, orite kudasai.	Please, get off.	0	おりる means "get off". It would sound rude here.
+S	a_transit	transit	advanced	Train disruption	🚆	A train accident has stopped your line. You speak to a station employee.
+N	ただいま事故のため、全線で運転を見合わせております。	ただいま じこ の ため、 ぜんせん で うんてん を みあわせて おります。	Tadaima jiko no tame, zensen de unten o miawasete orimasu.	Due to an accident, service on all lines is currently suspended.
+O	すみません、ほかの路線で行く方法はありますか。	すみません、 ほか の ろせん で いく ほうほう は あります か。	Sumimasen, hoka no rosen de iku houhou wa arimasu ka.	Excuse me, is there another route I can take?	1	〜方法はありますか asks if there is a way to do something.
+O	すみません、運転を見合わせてください。	すみません、 うんてん を みあわせて ください。	Sumimasen, unten o miawasete kudasai.	Excuse me, please suspend service.	0	That asks the staff to stop the trains, which has already happened.
+O	ほかの路線は運転しませんでした。	ほか の ろせん は うんてん しません でした。	Hoka no rosen wa unten shimasen deshita.	The other lines were not running.	0	This is a statement in the past. You need to ask what to do.
+N	地下鉄なら動いております。乗り換えは新宿です。	ちかてつ なら うごいて おります。 のりかえ は しんじゅく です。	Chikatetsu nara ugoite orimasu. Norikae wa shinjuku desu.	The subway is running. You transfer at Shinjuku.
+O	新宿で乗り換えればいいですね。ありがとうございます。	しんじゅく で のりかえれば いい です ね。 ありがとう ございます。	Shinjuku de norikaereba ii desu ne. Arigatou gozaimasu.	So I just transfer at Shinjuku. Thank you.	1	〜ばいい means "it's good if you ~". で marks the place of the action.
+O	新宿に乗り換えました。	しんじゅく に のりかえました。	Shinjuku ni norikaemashita.	I transferred to Shinjuku.	0	This is past tense, but you have not left yet.
+O	新宿を乗り換えます。	しんじゅく を のりかえます。	Shinjuku o norikaemasu.	I will transfer through Shinjuku.	0	The place where you change trains takes で, not を.
+N	切符の払い戻しもできます。	きっぷ の はらいもどし も できます。	Kippu no haraimodoshi mo dekimasu.	A ticket refund is also possible.
+O	では、払い戻しをお願いできますか。	では、 はらいもどし を おねがい できます か。	Dewa, haraimodoshi o onegai dekimasu ka.	Then could you refund it, please?	1	お願いできますか is a polite way to ask for a service.
+O	では、払い戻しがいりませんでした。	では、 はらいもどし が いりません でした。	Dewa, haraimodoshi ga irimasen deshita.	Then I didn't need a refund.	0	This is in the past tense and says you did not need one.
+O	では、切符を食べます。	では、 きっぷ を たべます。	Dewa, kippu o tabemasu.	Then I'll eat the ticket.	0	食べる means "to eat". Use お願いします to ask for something.
+S	b_hotel	hotel	beginner	Hotel check-in	🏨	You arrive at a hotel in the evening. Your name is Brown.
+N	いらっしゃいませ。	いらっしゃいませ。	Irasshaimase.	Welcome.
+O	チェックインをおねがいします。	チェックイン を おねがいします。	Chekkuin o onegaishimasu.	Check-in, please.	1	チェックイン is the English word "check-in" in katakana.
+O	チェックアウトをおねがいします。	チェックアウト を おねがいします。	Chekkuauto o onegaishimasu.	Check-out, please.	0	You have just arrived. チェックアウト is for leaving.
+O	ごちそうさまでした。	ごちそう さま でした。	Gochisou sama deshita.	Thank you for the meal.	0	ごちそうさまでした is said after eating.
+N	おなまえをおねがいします。	おなまえ を おねがいします。	Onamae o onegaishimasu.	Your name, please.
+O	ブラウンです。よやくしています。	ブラウン です。 よやく して います。	Buraun desu. Yoyaku shite imasu.	I'm Brown. I have a reservation.	1	よやくしています means "I have booked".
+O	ブラウンをください。	ブラウン を ください。	Buraun o kudasai.	Please give me Brown.	0	ください means "please give me". It does not give a name.
+O	ブラウンはさむいです。	ブラウン は さむい です。	Buraun wa samui desu.	Brown is cold.	0	This says that Brown is cold. To give your name say ブラウンです.
+N	へやはごかいのごひゃくにごうしつです。	へや は ごかい の ごひゃくにごう しつ です。	Heya wa gokai no gohyakunigou shitsu desu.	Your room is number 502 on the fifth floor.
+O	ごかいですね。エレベーターはどこですか。	ごかい です ね。 エレベーター は どこ です か。	Gokai desu ne. Erebeetaa wa doko desu ka.	The fifth floor. Where is the elevator?	1	どこ asks where something is.
+O	ごかいですね。エレベーターはいつですか。	ごかい です ね。 エレベーター は いつ です か。	Gokai desu ne. Erebeetaa wa itsu desu ka.	The fifth floor. When is the elevator?	0	いつ asks "when". To ask where, use どこ.
+O	ごかいですね。エレベーターはだれですか。	ごかい です ね。 エレベーター は だれ です か。	Gokai desu ne. Erebeetaa wa dare desu ka.	The fifth floor. Who is the elevator?	0	だれ asks "who". To ask where, use どこ.
+N	あさごはんはななじからくじまでです。	あさごはん は ななじ から くじ まで です。	Asagohan wa nanaji kara kuji made desu.	Breakfast is from seven to nine.
+O	ありがとうございます。わかりました。	ありがとう ございます。 わかりました。	Arigatou gozaimasu. Wakarimashita.	Thank you. I understand.	1	わかりました means "I understand".
+O	ごちそうさまでした。	ごちそうさま でした。	Gochisousama deshita.	Thank you for the meal.	0	ごちそうさまでした is only said after eating.
+O	いってきます。	いってきます。	Ittekimasu.	I'm off.	0	いってきます is said when leaving home. Use わかりました to show that you understood.
+S	a_hotel	hotel	advanced	Hotel: a problem in the room	🏨	The air conditioner in your room is not working. You call the front desk.
+N	フロントでございます。どうなさいましたか。	フロント で ございます。 どう なさいました か。	Furonto de gozaimasu. Dou nasaimashita ka.	Front desk. What seems to be the problem?
+O	エアコンが効かないのですが、見ていただけますか。	エアコン が きかない の です が、 みて いただけます か。	Eakon ga kikanai no desu ga, mite itadakemasu ka.	The air conditioner doesn't work. Could you take a look?	1	効かない means "doesn't work (take effect)". 〜ていただけますか is a very polite request.
+O	エアコンを壊れました。	エアコン を こわれました。	Eakon o kowaremashita.	The air conditioner broke (wrong particle).	0	壊れる does not take a direct object. Say エアコンが壊れました.
+O	エアコンを壊してください。	エアコン を こわして ください。	Eakon o kowashite kudasai.	Please break the air conditioner.	0	壊す is the transitive verb "to break". This asks them to break it.
+N	申し訳ございません。すぐに伺います。	もうしわけ ございません。 すぐ に うかがいます。	Moushiwake gozaimasen. Sugu ni ukagaimasu.	I'm very sorry. We'll come right away.
+O	ありがとうございます。それまで部屋で待っています。	ありがとう ございます。 それまで へや で まって います。	Arigatou gozaimasu. Soremade heya de matte imasu.	Thank you. I'll wait in my room until then.	1	それまで means "until then". 待っています is polite and gentle.
+O	ありがとう。早くしろ。	ありがとう。 はやく しろ。	Arigatou. Hayaku shiro.	Thanks. Hurry up!	0	早くしろ is a rude command.
+O	いいえ、結構です。自分で直します。	いいえ、 けっこう です。 じぶん で なおします。	Iie, kekkou desu. Jibun de naoshimasu.	No, thank you. I'll fix it myself.	0	Not the best choice: you called for help, so refusing contradicts your request.
+N	ほかにご用はございますか。	ほか に ごよう は ございます か。	Hoka ni goyou wa gozaimasu ka.	Is there anything else?
+O	明日の朝六時にモーニングコールをお願いできますか。	あした の あさ ろくじ に モーニングコール を おねがい できます か。	Ashita no asa rokuji ni mooningukooru o onegai dekimasu ka.	Could I request a wake-up call at six tomorrow morning?	1	に marks the time and を the thing requested. お願いできますか is polite.
+O	明日の朝六時にモーニングコールをお願いできません。	あした の あさ ろくじ に モーニングコール を おねがい できません。	Ashita no asa rokuji ni mooningukooru o onegai dekimasen.	I cannot request a wake-up call at six tomorrow.	0	できません means "cannot". It does not ask for anything.
+O	明日の朝六時をモーニングコールにお願いします。	あした の あさ ろくじ を モーニングコール に おねがいします。	Ashita no asa rokuji o mooningukooru ni onegaishimasu.	I request six o'clock at the wake-up call.	0	The particles are swapped. The time takes に; the wake-up call (the thing requested) takes を.
+S	b_school	school	beginner	School conversations	🏫	It is morning at your Japanese school. The teacher talks to you.
+N	おはようございます。しゅくだいはやりましたか。	おはよう ございます。 しゅくだい は やりました か。	Ohayou gozaimasu. Shukudai wa yarimashita ka.	Good morning. Did you do your homework?
+O	はい、やりました。	はい、 やりました。	Hai, yarimashita.	Yes, I did it.	1	やりました is past tense, matching やりましたか.
+O	はい、やります。	はい、 やります。	Hai, yarimasu.	Yes, I will do it.	0	やります is present or future. The teacher asked about something already done.
+O	いいえ、やりました。	いいえ、 やりました。	Iie, yarimashita.	No, I did it.	0	いいえ and やりました contradict each other.
+N	では、ほんのごページをひらいてください。	では、 ほん の ごページ を ひらいて ください。	Dewa, hon no gopeeji o hiraite kudasai.	Please open your book to page five.
+O	すみません、もういちどおねがいします。	すみません、 もう いちど おねがいします。	Sumimasen, mou ichido onegaishimasu.	Sorry, once more please.	1	もういちど おねがいします asks someone to repeat.
+O	ごちそうさまでした、せんせい。	ごちそう さま でした、 せんせい。	Gochisou sama deshita, sensei.	Thank you for the meal, teacher.	0	ごちそうさまでした is said after eating.
+O	いただきます、せんせい。	いただきます、 せんせい。	Itadakimasu, sensei.	Let's eat, teacher.	0	いただきます is said before eating.
+N	しつもんがありますか。	しつもん が あります か。	Shitsumon ga arimasu ka.	Do you have any questions?
+O	はい、このかんじのよみかたをおしえてください。	はい、 この かんじ の よみかた を おしえて ください。	Hai, kono kanji no yomikata o oshiete kudasai.	Yes, please tell me how to read this kanji.	1	〜を おしえて ください means "please teach me ~".
+O	はい、このかんじをたべてください。	はい、 この かんじ を たべて ください。	Hai, kono kanji o tabete kudasai.	Yes, please eat this kanji.	0	たべる means "to eat".
+O	いいえ、このかんじはしつもんです。	いいえ、 この かんじ は しつもん です。	Iie, kono kanji wa shitsumon desu.	No, this kanji is a question.	0	This does not make sense. A kanji cannot be a question.
+N	じゃあ、またあした。	じゃあ、 また あした。	Jaa, mata ashita.	See you tomorrow, then.
+O	さようなら。しつれいします。	さようなら。 しつれいします。	Sayounara. Shitsureishimasu.	Goodbye. Excuse me (I'm leaving).	1	しつれいします is polite when leaving a room with a teacher.
+O	いってきます。	いってきます。	Ittekimasu.	I'm off.	0	いってきます means "I'll go and come back" and is said when leaving home.
+O	ただいま。	ただいま。	Tadaima.	I'm home.	0	ただいま is said when you arrive home.
+S	a_school	school	advanced	Talking to a teacher	🏫	Your teacher notices that you look tired.
+N	どうしたの？顔色が悪いね。	どうした の？ かおいろ が わるい ね。	Doushita no? Kaoiro ga warui ne.	What's wrong? You look pale.
+O	実は、昨日あまり寝られなかったんです。	じつ は、 きのう あまり ねられなかった ん です。	Jitsu wa, kinou amari nerarenakatta n desu.	Actually, I couldn't sleep much last night.	1	寝られなかった is the negative past of the potential form (could not sleep). んです adds an explanation.
+O	実は、昨日あまり寝るでした。	じつ は、 きのう あまり ねる でした。	Jitsu wa, kinou amari neru deshita.	Actually, I slept not much last night.	0	寝る cannot take でした. Use 寝られなかった.
+O	実は、昨日寝ないでした。	じつ は、 きのう ねない でした。	Jitsu wa, kinou nenai deshita.	Actually, I didn't sleep last night.	0	ない + でした is not grammatical. The past negative is 寝なかった(です).
+N	宿題は？	しゅくだい は？	Shukudai wa?	How about the homework?
+O	申し訳ありません。明日まで待っていただけませんか。	もうしわけ ありません。 あした まで まって いただけません か。	Moushiwake arimasen. Ashita made matte itadakemasen ka.	I'm very sorry. Could you wait until tomorrow?	1	待っていただけませんか is a polite request to a teacher.
+O	申し訳ありません。明日まで待ってあげます。	もうしわけ ありません。 あした まで まって あげます。	Moushiwake arimasen. Ashita made matte agemasu.	I'm sorry. I'll wait for you until tomorrow.	0	〜てあげます means you do a favour for someone. The roles are reversed.
+O	ごめん、明日やるよ。	ごめん、 あした やる よ。	Gomen, ashita yaru yo.	Sorry, I'll do it tomorrow.	0	Too casual for a teacher.
+N	分かった。ちゃんとやってきなさい。	わかった。 ちゃんと やって きなさい。	Wakatta. Chanto yatte kinasai.	All right. Make sure you do it.
+O	はい、必ずやってきます。	はい、 かならず やって きます。	Hai, kanarazu yatte kimasu.	Yes, I will definitely do it.	1	やってきます means "do it and bring it". 必ず means "definitely".
+O	はい、必ずやっていらっしゃいます。	はい、 かならず やって いらっしゃいます。	Hai, kanarazu yatte irasshaimasu.	Yes, (honorific) will definitely do it.	0	いらっしゃいます is honorific, for others. Never use it for yourself.
+O	いや、やりたくない。	いや、 やりたくない。	Iya, yaritakunai.	No, I don't want to.	0	This refuses, and it is far too casual for a teacher.
+S	j_tokyo	journey	journey	Tokyo: finding your train	🗼	You are at Tokyo Station and want to go to Shinjuku.
+O	すみません、しんじゅくへいくでんしゃはどこですか。	すみません、 しんじゅく へ いく でんしゃ は どこ です か。	Sumimasen, shinjuku e iku densha wa doko desu ka.	Excuse me, where is the train that goes to Shinjuku?	1	〜へ いく でんしゃ means "the train that goes to ~". どこ asks the place.
+O	すみません、しんじゅくへいくでんしゃはいくつですか。	すみません、 しんじゅく へ いく でんしゃ は いくつ です か。	Sumimasen, shinjuku e iku densha wa ikutsu desu ka.	Excuse me, how many is the train to Shinjuku?	0	いくつ asks for a number. To ask where, use どこ.
+O	すみません、しんじゅくをたべます。	すみません、 しんじゅく を たべます。	Sumimasen, shinjuku o tabemasu.	Excuse me, I eat Shinjuku.	0	This is not a question and does not make sense.
+N	ちゅうおうせんのななばんせんです。ここからあるいてさんぷんです。	ちゅうおうせん の ななばんせん です。 ここ から あるいて さんぷん です。	Chuuousen no nanabansen desu. Koko kara aruite sanpun desu.	It's platform 7 of the Chuo Line. It is a three-minute walk from here.
+O	ちゅうおうせんのななばんせんですね。ありがとうございます。	ちゅうおうせん の ななばんせん です ね。 ありがとう ございます。	Chuuousen no nanabansen desu ne. Arigatou gozaimasu.	Platform 7 of the Chuo Line. Thank you.	1	Repeating back the platform helps you avoid mistakes.
+O	ちゅうおうせんのななじですね。	ちゅうおうせん の ななじ です ね。	Chuuousen no nanaji desu ne.	The Chuo Line at seven o'clock, right?	0	The 7 is a platform number, not a time.
+O	ありがとうございました。さようなら。	ありがとう ございました。 さようなら。	Arigatou gozaimashita. Sayounara.	Thank you very much. Goodbye.	0	Not the best choice. You have not confirmed where to go before leaving.
+N	しんじゅくまでじゅうごふんぐらいです。	しんじゅく まで じゅうごふん ぐらい です。	Shinjuku made juugofun gurai desu.	It takes about fifteen minutes to Shinjuku.
+O	わかりました。ありがとうございました。	わかりました。 ありがとう ございました。	Wakarimashita. Arigatou gozaimashita.	I understand. Thank you.	1	わかりました is a natural reply to directions.
+O	わかりません。もういちどたべます。	わかりません。 もう いちど たべます。	Wakarimasen. Mou ichido tabemasu.	I don't understand. I'll eat once more.	0	たべます means "I eat". Use おねがいします to ask for repeating.
+O	どういたしまして。	どう いたしまして。	Dou itashimashite.	You're welcome.	0	どういたしまして answers a thank-you. The person has not thanked you.
+S	j_fuji	journey	journey	Mount Fuji: shopping at the 5th Station	🗻	You are at a mountain hut shop at the Fuji 5th Station.
+N	いらっしゃいませ。	いらっしゃいませ。	Irasshaimase.	Welcome.
+O	みずをふたつください。	みず を ふたつ ください。	Mizu o futatsu kudasai.	Two bottles of water, please.	1	ふたつ is the counter for general things, and を goes with ください.
+O	みずをふたりください。	みず を ふたり ください。	Mizu o futari kudasai.	Two (people) of water, please.	0	ふたり counts people. Use ふたつ for things.
+O	みずがふたつください。	みず が ふたつ ください。	Mizu ga futatsu kudasai.	Water two give me.	0	ください goes with を: みずを ください.
+N	ぜんぶでさんびゃくえんです。	ぜんぶ で さんびゃくえん です。	Zenbu de sanbyakuen desu.	That's 300 yen in total.
+O	はい、どうぞ。	はい、 どうぞ。	Hai, douzo.	Here you are.	1	どうぞ is said when handing something over.
+O	はい、いただきます。	はい、 いただきます。	Hai, itadakimasu.	Yes, let's eat.	0	いただきます is said before eating or drinking.
+O	いいえ、ごひゃくえんです。	いいえ、 ごひゃくえん です。	Iie, gohyakuen desu.	No, it's 500 yen.	0	Contradicting the price makes no sense: the shop sets it.
+N	やまはさむいですから、きをつけてください。	やま は さむい です から、 き を つけて ください。	Yama wa samui desu kara, ki o tsukete kudasai.	It is cold on the mountain, so please be careful.
+O	はい、ありがとうございます。いってきます。	はい、 ありがとう ございます。 いって きます。	Hai, arigatou gozaimasu. Itte kimasu.	Yes, thank you. I'm off.	1	いってきます is said when leaving to come back later. It fits here.
+O	はい、ただいま。	はい、 ただいま。	Hai, tadaima.	Yes, I'm home.	0	ただいま is said when you arrive home.
+O	はい、ごちそうさまでした。	はい、 ごちそう さま でした。	Hai, gochisou sama deshita.	Yes, thank you for the meal.	0	ごちそうさまでした is said after eating.
+S	j_kyoto	journey	journey	Kyoto: a traditional tea house	🏯	You enter a quiet tea house near a temple in Kyoto.
+N	いらっしゃいませ。ごちゅうもんは？	いらっしゃいませ。 ごちゅうもん は？	Irasshaimase. Gochuumon wa?	Welcome. Your order, please?
+O	まっちゃとおかしをおねがいします。	まっちゃ と おかし を おねがいします。	Matcha to okashi o onegaishimasu.	Matcha and a sweet, please.	1	と joins two nouns: "A and B".
+O	まっちゃをいただきました。	まっちゃ を いただきました。	Matcha o itadakimashita.	I received (drank) the matcha.	0	いただきました is past tense. You haven't had anything yet.
+O	まっちゃがすきですか。	まっちゃ が すき です か。	Matcha ga suki desu ka.	Do you like matcha?	0	This turns the question around to the staff. You need to order.
+N	おまたせしました。あついですから、きをつけてください。	おまたせ しました。 あつい です から、 き を つけて ください。	Omatase shimashita. Atsui desu kara, ki o tsukete kudasai.	Thank you for waiting. It's hot, so please be careful.
+O	ありがとうございます。いただきます。	ありがとう ございます。 いただきます。	Arigatou gozaimasu. Itadakimasu.	Thank you. Let's eat.	1	いただきます is said before eating or drinking.
+O	ありがとうございます。ごちそうさまでした。	ありがとう ございます。 ごちそう さま でした。	Arigatou gozaimasu. Gochisou sama deshita.	Thank you. Thank you for the meal.	0	ごちそうさまでした is for after the meal. You haven't started.
+O	ありがとうございます。いってきます。	ありがとう ございます。 いって きます。	Arigatou gozaimasu. Itte kimasu.	Thank you. I'm off.	0	いってきます is said when leaving home.
+N	いかがですか。	いかが です か。	Ikaga desu ka.	How is it?
+O	とてもおいしいです。	とても おいしい です。	Totemo oishii desu.	It's very delicious.	1	おいしい is an い-adjective, followed by です.
+O	とてもおいしいでしたか。	とても おいしい でした か。	Totemo oishii deshita ka.	Was it very delicious?	0	You are asked for your opinion, so give it instead of asking a question back.
+O	とてもおいしいました。	とても おいしい ました。	Totemo oishii mashita.	It very delicioused.	0	い-adjectives do not take ました.
+S	j_nara	journey	journey	Nara: feeding the deer	🦌	You want to buy special crackers to feed the deer in Nara Park.
+N	こんにちは。しかのせんべいはにひゃくえんです。	こんにちは。 しか の せんべい は にひゃくえん です。	Konnichiwa. Shika no senbei wa nihyakuen desu.	Hello. Deer crackers are 200 yen.
+O	ひとつください。	ひとつ ください。	Hitotsu kudasai.	One, please.	1	ひとつ is "one (thing)". It is the counter for things.
+O	ひとりください。	ひとり ください。	Hitori kudasai.	One person, please.	0	ひとり counts people, not crackers.
+O	ひとつありがとう。	ひとつ ありがとう。	Hitotsu arigatou.	One thank you.	0	This does not ask for anything. Use ください.
+N	しかにせんべいをあげてください。	しか に せんべい を あげて ください。	Shika ni senbei o agete kudasai.	Please give the crackers to the deer.
+O	はい、しかにあげます。かわいいですね。	はい、 しか に あげます。 かわいい です ね。	Hai, shika ni agemasu. Kawaii desu ne.	Yes, I'll give them to the deer. They are cute!	1	〜に あげます means "give to ~".
+O	はい、しかをたべます。	はい、 しか を たべます。	Hai, shika o tabemasu.	Yes, I'll eat the deer.	0	たべます means "eat". The crackers are for the deer.
+O	はい、しかがあげます。	はい、 しか が あげます。	Hai, shika ga agemasu.	Yes, the deer will give.	0	が marks the giver. You are the one who gives.
+N	しかがおじぎしましたよ！	しか が おじぎ しました よ！	Shika ga ojigi shimashita yo!	The deer bowed!
+O	ほんとうですか！すごいです。	ほんとう です か！ すごい です。	Hontou desu ka! Sugoi desu.	Really?! That's amazing.	1	ほんとうですか is a natural reaction of surprise.
+O	ほんとうにごちそうさま。	ほんとう に ごちそう さま。	Hontou ni gochisou sama.	Really thank you for the meal.	0	ごちそうさま is said after eating.
+O	いいえ、ほんとうじゃありません。	いいえ、 ほんとう じゃ ありません。	Iie, hontou ja arimasen.	No, it isn't true.	0	It is rude to deny what the person has just seen.
+S	j_osaka	journey	journey	Osaka: ordering takoyaki	🏰	You are at a street stall in Dotonbori.
+N	いらっしゃい！なんこにしますか。	いらっしゃい！ なんこ に します か。	Irasshai! Nanko ni shimasu ka.	Welcome! How many pieces?
+O	ろっこください。	ろっこ ください。	Rokko kudasai.	Six pieces, please.	1	こ counts small round things. ろっこ = six pieces.
+O	ろくにんください。	ろくにん ください。	Rokunin kudasai.	Six people, please.	0	にん counts people.
+O	ろくじください。	ろくじ ください。	Rokuji kudasai.	Six o'clock, please.	0	じ is for the time.
+N	ソースとマヨネーズはかけますか。	ソース と マヨネーズ は かけます か。	Soosu to mayoneezu wa kakemasu ka.	Do you want sauce and mayonnaise on it?
+O	はい、おねがいします。	はい、 おねがいします。	Hai, onegaishimasu.	Yes, please.	1	はい + おねがいします accepts an offer politely.
+O	いいえ、おねがいします。	いいえ、 おねがいします。	Iie, onegaishimasu.	No, please.	0	いいえ (no) and おねがいします (please) contradict each other.
+O	はい、いりません。	はい、 いりません。	Hai, irimasen.	Yes, I don't need it.	0	はい (yes) contradicts いりません (don't need).
+N	あついですから、きをつけてね！	あつい です から、 き を つけて ね！	Atsui desu kara, ki o tsukete ne!	It's hot, so be careful!
+O	ありがとうございます。いただきます！	ありがとう ございます。 いただきます！	Arigatou gozaimasu. Itadakimasu!	Thank you. Let's eat!	1	いただきます is said right before you start eating.
+O	ありがとうございます。ごちそうさまでした！	ありがとう ございます。 ごちそう さま でした！	Arigatou gozaimasu. Gochisou sama deshita!	Thank you. Thank you for the meal!	0	ごちそうさまでした is said when the meal is over.
+O	ありがとうございます。いってきます！	ありがとう ございます。 いって きます！	Arigatou gozaimasu. Itte kimasu!	Thank you. I'm off!	0	いってきます is said when leaving home.
+S	j_hiroshima	journey	journey	Hiroshima: the ferry to Miyajima	⛩️	You are at the ferry ticket counter.
+N	いらっしゃいませ。	いらっしゃいませ。	Irasshaimase.	Welcome.
+O	みやじままでおとなふたりおねがいします。	みやじま まで おとな ふたり おねがいします。	Miyajima made otona futari onegaishimasu.	Two adults to Miyajima, please.	1	まで is "to". おとな ふたり is "two adults".
+O	みやじまからおとなふたりおねがいします。	みやじま から おとな ふたり おねがいします。	Miyajima kara otona futari onegaishimasu.	Two adults from Miyajima, please.	0	から means "from". You want to go to the island.
+O	みやじままでおとなふたつおねがいします。	みやじま まで おとな ふたつ おねがいします。	Miyajima made otona futatsu onegaishimasu.	Two (things) adults to Miyajima.	0	People are counted ひとり, ふたり, not ひとつ, ふたつ.
+N	おうふくですか。かたみちですか。	おうふく です か。 かたみち です か。	Oufuku desu ka. Katamichi desu ka.	Round trip or one way?
+O	おうふくでおねがいします。	おうふく で おねがいします。	Oufuku de onegaishimasu.	Round trip, please.	1	おうふく is "round trip".
+O	おうふくをいきます。	おうふく を いきます。	Oufuku o ikimasu.	I go the round trip.	0	いく (go) is not used with おうふく. Say おうふくで おねがいします.
+O	おうふくはおいしいです。	おうふく は おいしい です。	Oufuku wa oishii desu.	Round trip is delicious.	0	おいしい describes food.
+N	ふねはじゅうごふんごとにでています。	ふね は じゅうごふん ごと に でて います。	Fune wa juugofun goto ni dete imasu.	Boats leave every fifteen minutes.
+O	いいですね。ありがとうございます。	いい です ね。 ありがとう ございます。	Ii desu ne. Arigatou gozaimasu.	That's nice. Thank you.	1	いいですね is a natural reaction.
+O	ふねはおいしいですね。	ふね は おいしい です ね。	Fune wa oishii desu ne.	The boat is delicious.	0	おいしい is for food.
+O	さようなら。ふねはいりません。	さようなら。 ふね は いりません。	Sayounara. Fune wa irimasen.	Goodbye. I don't need a boat.	0	You came to buy a ticket, so this makes no sense.
+S	j_okinawa	journey	journey	Okinawa: at the aquarium	🐠	You are at the ticket counter of the Churaumi Aquarium.
+N	いらっしゃいませ。	いらっしゃいませ。	Irasshaimase.	Welcome.
+O	おとなふたりとこどもひとりください。	おとな ふたり と こども ひとり ください。	Otona futari to kodomo hitori kudasai.	Two adults and one child, please.	1	People are counted ひとり, ふたり. と joins the two groups.
+O	おとなふたつとこどもひとつください。	おとな ふたつ と こども ひとつ ください。	Otona futatsu to kodomo hitotsu kudasai.	Two adults and one child (wrong counter).	0	ふたつ and ひとつ count things. People are ふたり, ひとり.
+O	おとなふたりとこどもひとつください。	おとな ふたり と こども ひとつ ください。	Otona futari to kodomo hitotsu kudasai.	Two adults and one child (mixed counters).	0	Use ひとり for the child as well, because people are counted with the same counter.
+N	ぜんぶでさんぜんろっぴゃくえんです。	ぜんぶ で さんぜん ろっぴゃくえん です。	Zenbu de sanzen roppyakuen desu.	It's 3,600 yen in total.
+O	はい、どうぞ。	はい、 どうぞ。	Hai, douzo.	Here you are.	1	どうぞ is used when handing something over.
+O	はい、さようなら。	はい、 さようなら。	Hai, sayounara.	Yes, goodbye.	0	You have not got your tickets yet. Hand over the money first.
+O	いいえ、さんぜんえんです。	いいえ、 さんぜんえん です。	Iie, sanzen'en desu.	No, it's 3,000 yen.	0	You cannot decide the price.
+N	ジンベエザメはにかいでみられますよ。	ジンベエザメ は にかい で みられます よ。	Jinbeezame wa nikai de miraremasu yo.	You can see the whale sharks on the second floor.
+O	ありがとうございます。たのしみです。	ありがとう ございます。 たのしみ です。	Arigatou gozaimasu. Tanoshimi desu.	Thank you. I'm looking forward to it.	1	たのしみです means "I'm looking forward to it".
+O	ありがとうございます。たのしいでした。	ありがとう ございます。 たのしい でした。	Arigatou gozaimasu. Tanoshii deshita.	Thank you. It was fun.	0	You haven't seen them yet, so the past tense does not fit.
+O	ありがとうございました。さようなら。	ありがとう ございました。 さようなら。	Arigatou gozaimashita. Sayounara.	Thank you for everything. Goodbye.	0	This ends the conversation as if you were leaving.
+S	j_hokkaido	journey	journey	Hokkaido: miso ramen in Sapporo	🍜	You enter a small ramen shop in Sapporo.
+N	いらっしゃいませ。	いらっしゃいませ。	Irasshaimase.	Welcome.
+O	みそラーメンをひとつおねがいします。	みそ ラーメン を ひとつ おねがいします。	Miso raamen o hitotsu onegaishimasu.	One miso ramen, please.	1	[thing] を [number] おねがいします is a natural way to order.
+O	みそラーメンをひとりおねがいします。	みそ ラーメン を ひとり おねがいします。	Miso raamen o hitori onegaishimasu.	One (person) miso ramen, please.	0	ひとり counts people. Use ひとつ for things.
+O	みそラーメンにひとつおねがいします。	みそ ラーメン に ひとつ おねがいします。	Miso raamen ni hitotsu onegaishimasu.	To miso ramen one, please.	0	The ordered thing takes を, not に.
+N	トッピングはなににしますか。	トッピング は なに に します か。	Toppingu wa nani ni shimasu ka.	What toppings would you like?
+O	コーンとバターをおねがいします。	コーン と バター を おねがいします。	Koon to bataa o onegaishimasu.	Corn and butter, please.	1	と joins items: コーンと バター. Corn and butter are famous toppings in Sapporo miso ramen.
+O	コーンとバターをありがとう。	コーン と バター を ありがとう。	Koon to bataa o arigatou.	Corn and butter, thank you.	0	ありがとう does not order anything.
+O	コーンはバターです。	コーン は バター です。	Koon wa bataa desu.	Corn is butter.	0	This says that corn is butter, which is not what you mean.
+N	あついですから、ゆっくりどうぞ。	あつい です から、 ゆっくり どうぞ。	Atsui desu kara, yukkuri douzo.	It's hot, so take your time.
+O	いただきます！	いただきます！	Itadakimasu!	Let's eat!	1	いただきます is said before eating.
+O	ごちそうさまでした！	ごちそう さま でした！	Gochisou sama deshita!	Thank you for the meal!	0	ごちそうさまでした is said after the meal.
+O	ただいま！	ただいま！	Tadaima!	I'm home!	0	ただいま is said when coming home.

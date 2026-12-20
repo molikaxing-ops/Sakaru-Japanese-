@@ -1,0 +1,228 @@
+H	basic	0	0	あ	a	あめ	ame	rain
+H	basic	0	1	い	i	いぬ	inu	dog
+H	basic	0	2	う	u	うみ	umi	sea
+H	basic	0	3	え	e	えき	eki	station
+H	basic	0	4	お	o	おちゃ	ocha	tea
+H	basic	1	0	か	ka	かさ	kasa	umbrella
+H	basic	1	1	き	ki	き	ki	tree
+H	basic	1	2	く	ku	くつ	kutsu	shoes
+H	basic	1	3	け	ke	けしゴム	keshigomu	eraser
+H	basic	1	4	こ	ko	こども	kodomo	child
+H	basic	2	0	さ	sa	さかな	sakana	fish
+H	basic	2	1	し	shi	しお	shio	salt
+H	basic	2	2	す	su	すし	sushi	sushi
+H	basic	2	3	せ	se	せんせい	sensei	teacher
+H	basic	2	4	そ	so	そら	sora	sky
+H	basic	3	0	た	ta	たまご	tamago	egg
+H	basic	3	1	ち	chi	ちず	chizu	map
+H	basic	3	2	つ	tsu	つくえ	tsukue	desk
+H	basic	3	3	て	te	て	te	hand
+H	basic	3	4	と	to	とり	tori	bird
+H	basic	4	0	な	na	なつ	natsu	summer
+H	basic	4	1	に	ni	にく	niku	meat
+H	basic	4	2	ぬ	nu	ぬの	nuno	cloth
+H	basic	4	3	ね	ne	ねこ	neko	cat
+H	basic	4	4	の	no	のり	nori	seaweed
+H	basic	5	0	は	ha	はな	hana	flower
+H	basic	5	1	ひ	hi	ひと	hito	person
+H	basic	5	2	ふ	fu	ふね	fune	ship
+H	basic	5	3	へ	he	へや	heya	room
+H	basic	5	4	ほ	ho	ほん	hon	book
+H	basic	6	0	ま	ma	まど	mado	window
+H	basic	6	1	み	mi	みず	mizu	water
+H	basic	6	2	む	mu	むし	mushi	insect
+H	basic	6	3	め	me	め	me	eye
+H	basic	6	4	も	mo	もり	mori	forest
+H	basic	7	0	や	ya	やま	yama	mountain
+H	basic	7	2	ゆ	yu	ゆき	yuki	snow
+H	basic	7	4	よ	yo	よる	yoru	night
+H	basic	8	0	ら	ra	らいねん	rainen	next year
+H	basic	8	1	り	ri	りんご	ringo	apple
+H	basic	8	2	る	ru	るす	rusu	being away
+H	basic	8	3	れ	re	れきし	rekishi	history
+H	basic	8	4	ろ	ro	ろく	roku	six
+H	basic	9	0	わ	wa	わたし	watashi	I
+H	basic	9	4	を	wo	ほんをよむ	hon o yomu	read a book
+H	basic	10	0	ん	n	ぱん	pan	bread
+H	dakuten	0	0	が	ga			
+H	dakuten	0	1	ぎ	gi			
+H	dakuten	0	2	ぐ	gu			
+H	dakuten	0	3	げ	ge			
+H	dakuten	0	4	ご	go			
+H	dakuten	1	0	ざ	za			
+H	dakuten	1	1	じ	ji			
+H	dakuten	1	2	ず	zu			
+H	dakuten	1	3	ぜ	ze			
+H	dakuten	1	4	ぞ	zo			
+H	dakuten	2	0	だ	da			
+H	dakuten	2	1	ぢ	ji			
+H	dakuten	2	2	づ	zu			
+H	dakuten	2	3	で	de			
+H	dakuten	2	4	ど	do			
+H	dakuten	3	0	ば	ba			
+H	dakuten	3	1	び	bi			
+H	dakuten	3	2	ぶ	bu			
+H	dakuten	3	3	べ	be			
+H	dakuten	3	4	ぼ	bo			
+H	dakuten	4	0	ぱ	pa			
+H	dakuten	4	1	ぴ	pi			
+H	dakuten	4	2	ぷ	pu			
+H	dakuten	4	3	ぺ	pe			
+H	dakuten	4	4	ぽ	po			
+H	combo	0	0	きゃ	kya			
+H	combo	0	1	きゅ	kyu			
+H	combo	0	2	きょ	kyo			
+H	combo	1	0	しゃ	sha			
+H	combo	1	1	しゅ	shu			
+H	combo	1	2	しょ	sho			
+H	combo	2	0	ちゃ	cha			
+H	combo	2	1	ちゅ	chu			
+H	combo	2	2	ちょ	cho			
+H	combo	3	0	にゃ	nya			
+H	combo	3	1	にゅ	nyu			
+H	combo	3	2	にょ	nyo			
+H	combo	4	0	ひゃ	hya			
+H	combo	4	1	ひゅ	hyu			
+H	combo	4	2	ひょ	hyo			
+H	combo	5	0	みゃ	mya			
+H	combo	5	1	みゅ	myu			
+H	combo	5	2	みょ	myo			
+H	combo	6	0	りゃ	rya			
+H	combo	6	1	りゅ	ryu			
+H	combo	6	2	りょ	ryo			
+H	combo	7	0	ぎゃ	gya			
+H	combo	7	1	ぎゅ	gyu			
+H	combo	7	2	ぎょ	gyo			
+H	combo	8	0	じゃ	ja			
+H	combo	8	1	じゅ	ju			
+H	combo	8	2	じょ	jo			
+H	combo	9	0	びゃ	bya			
+H	combo	9	1	びゅ	byu			
+H	combo	9	2	びょ	byo			
+H	combo	10	0	ぴゃ	pya			
+H	combo	10	1	ぴゅ	pyu			
+H	combo	10	2	ぴょ	pyo			
+K	basic	0	0	ア	a	アイス	aisu	ice cream
+K	basic	0	1	イ	i	インク	inku	ink
+K	basic	0	2	ウ	u	ウール	uuru	wool
+K	basic	0	3	エ	e	エアコン	eakon	air conditioner
+K	basic	0	4	オ	o	オレンジ	orenji	orange
+K	basic	1	0	カ	ka	カメラ	kamera	camera
+K	basic	1	1	キ	ki	キロ	kiro	kilo
+K	basic	1	2	ク	ku	クラス	kurasu	class
+K	basic	1	3	ケ	ke	ケーキ	keeki	cake
+K	basic	1	4	コ	ko	コーヒー	koohii	coffee
+K	basic	2	0	サ	sa	サッカー	sakkaa	soccer
+K	basic	2	1	シ	shi	シャツ	shatsu	shirt
+K	basic	2	2	ス	su	スプーン	supuun	spoon
+K	basic	2	3	セ	se	セーター	seetaa	sweater
+K	basic	2	4	ソ	so	ソファ	sofa	sofa
+K	basic	3	0	タ	ta	タクシー	takushii	taxi
+K	basic	3	1	チ	chi	チーズ	chiizu	cheese
+K	basic	3	2	ツ	tsu	ツアー	tsuaa	tour
+K	basic	3	3	テ	te	テレビ	terebi	television
+K	basic	3	4	ト	to	トマト	tomato	tomato
+K	basic	4	0	ナ	na	ナイフ	naifu	knife
+K	basic	4	1	ニ	ni	ニュース	nyuusu	news
+K	basic	4	2	ヌ	nu	ヌードル	nuudoru	noodles
+K	basic	4	3	ネ	ne	ネクタイ	nekutai	necktie
+K	basic	4	4	ノ	no	ノート	nooto	notebook
+K	basic	5	0	ハ	ha	ハム	hamu	ham
+K	basic	5	1	ヒ	hi	ヒーター	hiitaa	heater
+K	basic	5	2	フ	fu	フォーク	fooku	fork
+K	basic	5	3	ヘ	he	ヘア	hea	hair
+K	basic	5	4	ホ	ho	ホテル	hoteru	hotel
+K	basic	6	0	マ	ma	マスク	masuku	mask
+K	basic	6	1	ミ	mi	ミルク	miruku	milk
+K	basic	6	2	ム	mu	ムード	muudo	mood
+K	basic	6	3	メ	me	メール	meeru	email
+K	basic	6	4	モ	mo	モデル	moderu	model
+K	basic	7	0	ヤ	ya	タイヤ	taiya	tire
+K	basic	7	2	ユ	yu	ユニフォーム	yunifoomu	uniform
+K	basic	7	4	ヨ	yo	ヨーグルト	yooguruto	yogurt
+K	basic	8	0	ラ	ra	ラジオ	rajio	radio
+K	basic	8	1	リ	ri	リボン	ribon	ribbon
+K	basic	8	2	ル	ru	ルール	ruuru	rule
+K	basic	8	3	レ	re	レストラン	resutoran	restaurant
+K	basic	8	4	ロ	ro	ロボット	robotto	robot
+K	basic	9	0	ワ	wa	ワイン	wain	wine
+K	basic	9	4	ヲ	wo			
+K	basic	10	0	ン	n	パン	pan	bread
+K	dakuten	0	0	ガ	ga			
+K	dakuten	0	1	ギ	gi			
+K	dakuten	0	2	グ	gu			
+K	dakuten	0	3	ゲ	ge			
+K	dakuten	0	4	ゴ	go			
+K	dakuten	1	0	ザ	za			
+K	dakuten	1	1	ジ	ji			
+K	dakuten	1	2	ズ	zu			
+K	dakuten	1	3	ゼ	ze			
+K	dakuten	1	4	ゾ	zo			
+K	dakuten	2	0	ダ	da			
+K	dakuten	2	1	ヂ	ji			
+K	dakuten	2	2	ヅ	zu			
+K	dakuten	2	3	デ	de			
+K	dakuten	2	4	ド	do			
+K	dakuten	3	0	バ	ba			
+K	dakuten	3	1	ビ	bi			
+K	dakuten	3	2	ブ	bu			
+K	dakuten	3	3	ベ	be			
+K	dakuten	3	4	ボ	bo			
+K	dakuten	4	0	パ	pa			
+K	dakuten	4	1	ピ	pi			
+K	dakuten	4	2	プ	pu			
+K	dakuten	4	3	ペ	pe			
+K	dakuten	4	4	ポ	po			
+K	combo	0	0	キャ	kya			
+K	combo	0	1	キュ	kyu			
+K	combo	0	2	キョ	kyo			
+K	combo	1	0	シャ	sha			
+K	combo	1	1	シュ	shu			
+K	combo	1	2	ショ	sho			
+K	combo	2	0	チャ	cha			
+K	combo	2	1	チュ	chu			
+K	combo	2	2	チョ	cho			
+K	combo	3	0	ニャ	nya			
+K	combo	3	1	ニュ	nyu			
+K	combo	3	2	ニョ	nyo			
+K	combo	4	0	ヒャ	hya			
+K	combo	4	1	ヒュ	hyu			
+K	combo	4	2	ヒョ	hyo			
+K	combo	5	0	ミャ	mya			
+K	combo	5	1	ミュ	myu			
+K	combo	5	2	ミョ	myo			
+K	combo	6	0	リャ	rya			
+K	combo	6	1	リュ	ryu			
+K	combo	6	2	リョ	ryo			
+K	combo	7	0	ギャ	gya			
+K	combo	7	1	ギュ	gyu			
+K	combo	7	2	ギョ	gyo			
+K	combo	8	0	ジャ	ja			
+K	combo	8	1	ジュ	ju			
+K	combo	8	2	ジョ	jo			
+K	combo	9	0	ビャ	bya			
+K	combo	9	1	ビュ	byu			
+K	combo	9	2	ビョ	byo			
+K	combo	10	0	ピャ	pya			
+K	combo	10	1	ピュ	pyu			
+K	combo	10	2	ピョ	pyo			
+K	extended	0	0	ファ	fa			
+K	extended	0	1	フィ	fi			
+K	extended	0	2	フェ	fe			
+K	extended	0	3	フォ	fo			
+K	extended	1	0	ティ	ti			
+K	extended	1	1	ディ	di			
+K	extended	1	2	トゥ	tu			
+K	extended	1	3	ドゥ	du			
+K	extended	2	0	ウィ	wi			
+K	extended	2	1	ウェ	we			
+K	extended	2	2	ウォ	wo			
+K	extended	2	3	デュ	dyu			
+K	extended	3	0	シェ	she			
+K	extended	3	1	ジェ	je			
+K	extended	3	2	チェ	che			
+K	extended	3	3	ツァ	tsa			
+K	extended	4	0	ヴァ	va			
+K	extended	4	1	ヴィ	vi			
+K	extended	4	2	ヴェ	ve			
+K	extended	4	3	ヴォ	vo			

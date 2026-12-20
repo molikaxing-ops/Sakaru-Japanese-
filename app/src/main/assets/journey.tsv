@@ -1,0 +1,128 @@
+D	tokyo	Tokyo	東京	とうきょう	Kanto	tokyo	139.69	35.68	🗼	Capital Explorer
+I	Japan's capital is one of the biggest cities in the world. Glass towers stand beside quiet shrines, and the trains run to the minute. Every journey in Japan starts somewhere, and for many travellers that is Tokyo.
+F	In 1868 the city of Edo was renamed Tokyo, which means "eastern capital".
+F	Shibuya Crossing is one of the busiest pedestrian crossings in the world. Crowds cross from every direction when the lights turn green.
+F	Tokyo Skytree is 634 metres tall. The numbers 6-3-4 can be read as む-さ-し, an old name for the region.
+F	Senso-ji in Asakusa is Tokyo's oldest temple. It is traditionally said to have been founded in the year 645.
+W	駅	えき	Eki	station
+W	電車	でんしゃ	Densha	train
+W	地下鉄	ちかてつ	Chikatetsu	subway
+W	切符	きっぷ	Kippu	ticket
+W	新宿	しんじゅく	Shinjuku	Shinjuku (district)
+W	人	ひと	Hito	person; people
+Q	駅 ___ 行きます。 (I go to the station.)	に	を	の	が	行きます (go) takes に (or へ) for the destination.
+Q	電車 ___ 会社へ 行きます。 (I go to the office by train.)	で	に	を	は	で marks the means of transport.
+Q	東京は 人 ___ 多いです。 (There are many people in Tokyo.)	が	を	に	で	多い (many) describes what exists, and its subject takes が.
+V	j_tokyo
+D	fuji	Mount Fuji	富士山	ふじさん	Chubu	fuji	138.73	35.36	🗻	Summit Seeker
+I	At 3,776 metres Mount Fuji is Japan's highest mountain. Its almost perfect cone has been painted and photographed for centuries. Many people climb it at dawn to watch the sunrise from the top.
+F	Mount Fuji is Japan's highest mountain at 3,776 metres. It is an active volcano, and its last eruption was in 1707.
+F	Fuji was added to the UNESCO World Heritage List in 2013 as a sacred place and a source of artistic inspiration.
+F	The climbing season is short, roughly July to early September, when the trails are free of snow.
+F	The artist Hokusai included Fuji in his series "Thirty-six Views of Mount Fuji", which also contains the famous Great Wave.
+W	山	やま	Yama	mountain
+W	雪	ゆき	Yuki	snow
+W	高い	たかい	Takai	tall; expensive
+W	登る	のぼる	Noboru	to climb
+W	湖	みずうみ	Mizuumi	lake
+W	富士山	ふじさん	Fujisan	Mount Fuji
+Q	富士山は 高く ___ 。 (Mt. Fuji is not tall.)	ないです	じゃありません	ません	でした	い-adjectives make the negative with くない, so 高くないです. じゃありません is for nouns and な-adjectives.
+Q	きのうは 寒 ___ です。 (Yesterday was cold.)	かった	い	く	かっ	The past of an い-adjective replaces い with かった: 寒かったです.
+Q	富士山は 日本 ___ いちばん 高い 山です。 (Fuji is the tallest mountain in Japan.)	で	に	を	が	〜で いちばん means "the most in ~"; で marks the range.
+V	j_fuji
+D	kyoto	Kyoto	京都	きょうと	Kansai	kyoto	135.77	35.01	⛩️	Temple Traveller
+I	For more than a thousand years Kyoto was Japan's capital. Its wooden temples, stone gardens and tea houses still feel like old Japan, and the seasons colour the whole city.
+F	Kyoto was the imperial capital from the year 794 until 1868, when the court moved to Tokyo.
+F	Fushimi Inari Shrine is famous for thousands of red torii gates that form tunnels up the mountain.
+F	Kinkaku-ji, the Golden Pavilion, has its upper floors covered in gold leaf and is reflected in a pond.
+F	The wooden stage of Kiyomizu-dera juts out over a hillside and, according to tradition, was built without nails.
+W	寺	てら	Tera	temple
+W	神社	じんじゃ	Jinja	shrine
+W	着物	きもの	Kimono	kimono
+W	抹茶	まっちゃ	Matcha	matcha (powdered green tea)
+W	古い	ふるい	Furui	old
+W	京都	きょうと	Kyouto	Kyoto
+Q	きのう お寺 ___ 行きました。 (Yesterday I went to a temple.)	に	を	で	が	The destination of 行く takes に.
+Q	京都で 抹茶を ___ 。 (I drank matcha in Kyoto.)	飲みました	飲みます	飲みません	飲みましょう	The past polite form ends in ました.
+Q	お寺は 古かった ___ 。 (The temple was old.)	です	ました	ません	でした	古かった is already past, so just add です. Do not add でした as well.
+V	j_kyoto
+D	nara	Nara	奈良	なら	Kansai	nara	135.80	34.69	🦌	Deer Friend
+I	Nara was Japan's first long-lasting capital. Today it is known for its giant bronze Buddha, ancient temples and the friendly deer that wander through the park.
+F	Nara was the capital from 710 to 784 and was then called Heijo-kyo.
+F	More than a thousand deer roam Nara Park. They are traditionally seen as messengers of the gods.
+F	The Great Buddha at Todai-ji is about 15 metres tall and sits in one of the largest wooden buildings in the world.
+F	Visitors can buy special deer crackers, called shika-senbei. Some deer bow their heads to ask for one.
+W	鹿	しか	Shika	deer
+W	大仏	だいぶつ	Daibutsu	Great Buddha
+W	公園	こうえん	Kouen	park
+W	動物	どうぶつ	Doubutsu	animal
+W	せんべい	せんべい	Senbei	rice cracker
+W	奈良	なら	Nara	Nara
+Q	鹿に せんべい ___ あげます。 (I give crackers to the deer.)	を	に	で	へ	The thing that is given takes を, and the receiver takes に.
+Q	公園 ___ 鹿が います。 (There are deer in the park.)	に	で	を	が	います (exist) takes に for the place.
+Q	奈良に 古い お寺 ___ たくさん あります。 (There are many old temples in Nara.)	が	を	に	で	あります (there is) marks the thing that exists with が.
+V	j_nara
+D	osaka	Osaka	大阪	おおさか	Kansai	osaka	135.50	34.69	🏰	Street Food Hero
+I	Osaka is Japan's food capital. People here say they eat until they drop, and the city is loud, funny and friendly. A grand castle watches over the busy streets.
+F	Osaka is nicknamed "the nation's kitchen" because it was once the centre of the rice trade.
+F	Takoyaki, balls of batter with octopus, and okonomiyaki, a savoury pancake, are Osaka favourites.
+F	Osaka Castle was first built by Toyotomi Hideyoshi, starting in 1583.
+F	People in Osaka speak Kansai dialect. For "thank you" they often say おおきに.
+W	食べる	たべる	Taberu	to eat
+W	美味しい	おいしい	Oishii	delicious
+W	たこ焼き	たこやき	Takoyaki	takoyaki (octopus balls)
+W	お好み焼き	おこのみやき	Okonomiyaki	okonomiyaki (savoury pancake)
+W	城	しろ	Shiro	castle
+W	大阪	おおさか	Oosaka	Osaka
+Q	たこ焼きを 食べ ___ です。 (I want to eat takoyaki.)	たい	ます	たく	ない	Verb stem + たい means "want to". 食べたいです.
+Q	大阪の 食べ物は とても ___ です。 (Osaka food is very delicious.)	おいしい	おいしく	おいしかった	おいしいの	An い-adjective in the present stays as it is before です.
+Q	大阪城に 行き ___ か。 (Won't you go to Osaka Castle?)	ません	ました	たい	ない	〜ませんか is a polite invitation: "Won't you ~?".
+V	j_osaka
+D	hiroshima	Hiroshima	広島	ひろしま	Chugoku	torii	132.45	34.39	🕊️	Peace Traveller
+I	Hiroshima is known around the world as a city of peace. Its Peace Memorial Park remembers the atomic bombing of 1945, and nearby Miyajima is home to the famous torii gate that seems to float on the sea.
+F	The Atomic Bomb Dome, left standing after August 6, 1945, is a UNESCO World Heritage Site and a symbol of peace.
+F	Itsukushima Shrine on Miyajima is also a World Heritage Site. Its big red torii seems to float at high tide.
+F	Hiroshima-style okonomiyaki is layered, with noodles in the middle, instead of being mixed like the Osaka style.
+F	Every year on August 6 a peace ceremony is held in the Peace Memorial Park.
+W	平和	へいわ	Heiwa	peace
+W	島	しま	Shima	island
+W	鳥居	とりい	Torii	torii gate
+W	海	うみ	Umi	sea
+W	船	ふね	Fune	boat; ship
+W	広島	ひろしま	Hiroshima	Hiroshima
+Q	広島へは 新幹線 ___ 行きます。 (I go to Hiroshima by bullet train.)	で	に	を	と	で marks the means of transport.
+Q	友達 ___ 一緒に 宮島へ 行きました。 (I went to Miyajima together with a friend.)	と	を	で	が	と means "with" a companion.
+Q	宮島の 鳥居は 海の 中 ___ あります。 (The torii of Miyajima is in the sea.)	に	を	が	へ	あります (exist) uses に for the place where something is.
+V	j_hiroshima
+D	okinawa	Okinawa	沖縄	おきなわ	Ryukyu	okinawa	127.68	26.21	🌺	Island Adventurer
+I	Okinawa is a chain of warm islands in the far south. It has turquoise water, its own music and food, and a long history as the independent Ryukyu Kingdom.
+F	Okinawa was the independent Ryukyu Kingdom until it became part of Japan in 1879.
+F	Shisa, lion-dog statues, guard the roofs and gates of Okinawan houses against evil.
+F	Karate was born in Okinawa. Okinawa is also known for the long lives of many of its people.
+F	Shuri Castle was heavily damaged in a fire in 2019 and is being rebuilt.
+W	沖縄	おきなわ	Okinawa	Okinawa
+W	青い	あおい	Aoi	blue
+W	魚	さかな	Sakana	fish
+W	暑い	あつい	Atsui	hot (weather)
+W	泳ぐ	およぐ	Oyogu	to swim
+W	水族館	すいぞくかん	Suizokukan	aquarium
+Q	沖縄の 海は きれい ___ ありません。 (The sea in Okinawa is not beautiful.)	じゃ	くは	ない	を	な-adjectives make the negative with じゃありません. (きれい is a な-adjective.)
+Q	きのうは とても 暑 ___ 。 (Yesterday was very hot.)	かったです	いです	くないです	かったでした	The past of 暑い is 暑かった; add です to be polite.
+Q	水族館で 大きい 魚 ___ 見ました。 (I saw a big fish at the aquarium.)	を	に	で	の	The thing seen takes を.
+V	j_okinawa
+D	hokkaido	Hokkaido	北海道	ほっかいどう	Hokkaido	hokkaido	141.35	43.06	❄️	Northern Explorer
+I	Hokkaido is Japan's big northern island, with cold winters, wide fields and fresh seafood. Lavender blooms in summer and snow festivals light up the winter.
+F	Hokkaido makes up about a fifth of Japan's land area.
+F	The Sapporo Snow Festival is held every February and features huge snow and ice sculptures.
+F	The lavender fields of Furano are in full bloom around July.
+F	Many place names in Hokkaido, including Sapporo, come from the language of the Ainu, the indigenous people of the north.
+W	北	きた	Kita	north
+W	寒い	さむい	Samui	cold
+W	冬	ふゆ	Fuyu	winter
+W	牛乳	ぎゅうにゅう	Gyuunyuu	milk
+W	ラーメン	ラーメン	Raamen	ramen
+W	札幌	さっぽろ	Sapporo	Sapporo
+Q	寒い ___ 、 コートを 着ます。 (Because it is cold, I wear a coat.)	から	を	に	で	から after a clause gives a reason: "because ~".
+Q	札幌は 東京 ___ 寒いです。 (Sapporo is colder than Tokyo.)	より	から	まで	と	AはBより〜 means "A is more ~ than B".
+Q	雪が 降って ___ 。 (It is snowing.)	います	ました	ません	ましょう	〜ています describes an action in progress.
+V	j_hokkaido
